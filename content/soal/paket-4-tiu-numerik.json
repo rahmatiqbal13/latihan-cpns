@@ -1,0 +1,1065 @@
+[
+  {
+    "id": "TIU-HIT-0001",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Berhitung",
+    "model_id": "NUM-HIT-01",
+    "tingkat": "mudah",
+    "teks": "Hasil dari 0,25 × 480 + 3/8 × 64 adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "144",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "136",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "148",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "124",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "154",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "0,25 × 480 = 480 ÷ 4 = 120. 3/8 × 64 = 64 ÷ 8 × 3 = 24. Jumlah 120 + 24 = 144.",
+    "cara_cepat": "1) 0,25 = 1/4 → bagi 4. 2) 3/8 × 64 → bagi 8 dulu baru kali 3. 3) Jumlahkan (±15 detik).",
+    "jebakan": "Menghitung 0,25 × 480 sebagai perkalian desimal panjang membuang waktu dan rawan salah koma.",
+    "waktu_target_detik": 30
+  },
+  {
+    "id": "TIU-HIT-0002",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Berhitung",
+    "model_id": "NUM-HIT-01",
+    "tingkat": "mudah",
+    "teks": "37,5% dari 96 adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "36",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "32",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "38",
+        "skor": 0,
+        "pengecoh_id": "salahPecahanPersen"
+      },
+      {
+        "id": "d",
+        "teks": "34",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "40",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "37,5% = 3/8. 96 ÷ 8 = 12, lalu 12 × 3 = 36.",
+    "cara_cepat": "1) Hafalkan 12,5% = 1/8 sehingga 37,5% = 3/8. 2) Bagi 8, kali 3 (±10 detik).",
+    "jebakan": "Menghitung 37% lalu menambah 0,5% secara terpisah lebih lama dan sering keliru.",
+    "waktu_target_detik": 25
+  },
+  {
+    "id": "TIU-HIT-0003",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Berhitung",
+    "model_id": "NUM-HIT-01",
+    "tingkat": "sedang",
+    "teks": "Hasil dari 999 × 25 adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "24.975",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "24.875",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "25.975",
+        "skor": 0,
+        "pengecoh_id": "lupaMengurangi"
+      },
+      {
+        "id": "d",
+        "teks": "24.995",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "23.975",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "999 × 25 = (1000 − 1) × 25 = 25.000 − 25 = 24.975.",
+    "cara_cepat": "1) Tulis 999 sebagai 1000 − 1. 2) 25.000 − 25 (±10 detik).",
+    "jebakan": "25.975 muncul jika menambahkan 25, bukan mengurangkan.",
+    "waktu_target_detik": 30
+  },
+  {
+    "id": "TIU-HIT-0004",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Berhitung",
+    "model_id": "NUM-HIT-01",
+    "tingkat": "sedang",
+    "teks": "Nilai dari √0,0144 + (1,2)² adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "1,56",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "2,64",
+        "skor": 0,
+        "pengecoh_id": "salahDesimalAkar"
+      },
+      {
+        "id": "c",
+        "teks": "1,452",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "0,156",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "1,46",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "√0,0144 = 0,12 (karena 0,12² = 0,0144). (1,2)² = 1,44. Jumlah 0,12 + 1,44 = 1,56.",
+    "cara_cepat": "1) Banyak angka di belakang koma hasil akar = setengah dari yang diakarkan (4 → 2). 2) √144 = 12 → 0,12. 3) Jumlahkan (±20 detik).",
+    "jebakan": "√0,0144 sering dianggap 1,2 sehingga hasilnya 2,64.",
+    "waktu_target_detik": 40
+  },
+  {
+    "id": "TIU-HIT-0005",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Berhitung",
+    "model_id": "NUM-HIT-01",
+    "tingkat": "sedang",
+    "teks": "Hasil dari (2/3 + 3/4) : 17/24 adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "2",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "1/2",
+        "skor": 0,
+        "pengecoh_id": "pembagianTidakDibalik"
+      },
+      {
+        "id": "c",
+        "teks": "17/18",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "3/2",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "289/288",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "2/3 + 3/4 = 8/12 + 9/12 = 17/12. Lalu 17/12 : 17/24 = 17/12 × 24/17 = 2.",
+    "cara_cepat": "1) Samakan penyebut jadi 12. 2) Pembagian = kali kebalikan. 3) 17 saling coret, 24/12 = 2 (±25 detik).",
+    "jebakan": "Jika pembagian tidak dibalik, hasilnya terbalik menjadi 1/2.",
+    "waktu_target_detik": 45
+  },
+  {
+    "id": "TIU-HIT-0006",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Berhitung",
+    "model_id": "NUM-HIT-01",
+    "tingkat": "sedang",
+    "teks": "Nilai dari 47² − 43² adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "360",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "16",
+        "skor": 0,
+        "pengecoh_id": "kuadratSelisih"
+      },
+      {
+        "id": "c",
+        "teks": "340",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "380",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "400",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "a² − b² = (a − b)(a + b) = (47 − 43)(47 + 43) = 4 × 90 = 360.",
+    "cara_cepat": "1) Kenali bentuk a² − b². 2) Kalikan selisih dengan jumlah (±10 detik).",
+    "jebakan": "16 muncul dari (47 − 43)², padahal a² − b² ≠ (a − b)².",
+    "waktu_target_detik": 30
+  },
+  {
+    "id": "TIU-DER-0001",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Deret",
+    "model_id": "NUM-DER-02",
+    "tingkat": "sedang",
+    "teks": "Suku berikutnya dari deret 3, 6, 18, 36, 108, … adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "216",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "324",
+        "skor": 0,
+        "pengecoh_id": "rasioDianggapTetap"
+      },
+      {
+        "id": "c",
+        "teks": "162",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "210",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "432",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Pengalinya bergantian: ×2, ×3, ×2, ×3. Setelah ×3 (36 → 108), berikutnya ×2: 108 × 2 = 216.",
+    "cara_cepat": "1) Bagi tiap suku dengan suku sebelumnya: 2, 3, 2, 3. 2) Pengali berikutnya 2 (±20 detik).",
+    "jebakan": "Melihat 36 → 108 (×3) lalu mengulang ×3 menghasilkan 324.",
+    "waktu_target_detik": 35
+  },
+  {
+    "id": "TIU-DER-0002",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Deret",
+    "model_id": "NUM-DER-05",
+    "tingkat": "sedang",
+    "teks": "Huruf berikutnya dari deret A, C, F, J, O, … adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "U",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "T",
+        "skor": 0,
+        "pengecoh_id": "selisihTerakhirDiulang"
+      },
+      {
+        "id": "c",
+        "teks": "V",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "S",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "P",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "A=1, C=3, F=6, J=10, O=15. Selisihnya +2, +3, +4, +5, sehingga berikutnya +6: 15 + 6 = 21 = U.",
+    "cara_cepat": "1) Ubah ke angka (J=10, O=15, T=20 sebagai patokan). 2) Cari pola selisih. 3) 21 = T + 1 = U (±25 detik).",
+    "jebakan": "T (20) muncul jika mengulang selisih +5.",
+    "waktu_target_detik": 40
+  },
+  {
+    "id": "TIU-DER-0003",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Deret",
+    "model_id": "NUM-DER-03",
+    "tingkat": "mudah",
+    "teks": "Suku berikutnya dari deret 2, 30, 5, 27, 8, 24, … adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "11",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "21",
+        "skor": 0,
+        "pengecoh_id": "salahSubDeret"
+      },
+      {
+        "id": "c",
+        "teks": "10",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "12",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "9",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Suku ganjil: 2, 5, 8 (+3). Suku genap: 30, 27, 24 (−3). Suku ke-7 adalah suku ganjil: 8 + 3 = 11.",
+    "cara_cepat": "1) Pisahkan suku ke-1, 3, 5 dan ke-2, 4, 6. 2) Suku ke-7 masuk deret ganjil (±15 detik).",
+    "jebakan": "21 adalah lanjutan deret genap (24 − 3), padahal yang ditanya suku ke-7.",
+    "waktu_target_detik": 30
+  },
+  {
+    "id": "TIU-DER-0004",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Deret",
+    "model_id": "NUM-DER-04",
+    "tingkat": "sulit",
+    "teks": "Suku berikutnya dari deret 1, 2, 6, 15, 31, … adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "56",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "47",
+        "skor": 0,
+        "pengecoh_id": "selisihTerakhirDiulang"
+      },
+      {
+        "id": "c",
+        "teks": "52",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "55",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "57",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Selisih: 1, 4, 9, 16 = 1², 2², 3², 4². Selisih berikutnya 5² = 25, sehingga 31 + 25 = 56.",
+    "cara_cepat": "1) Hitung selisih. 2) Kenali 1, 4, 9, 16 sebagai bilangan kuadrat. 3) Tambahkan 25 (±25 detik).",
+    "jebakan": "47 muncul jika mengulang selisih 16.",
+    "waktu_target_detik": 45
+  },
+  {
+    "id": "TIU-DER-0005",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Deret",
+    "model_id": "NUM-DER-06",
+    "tingkat": "mudah",
+    "teks": "Suku berikutnya dari deret 3, 4, 7, 11, 18, … adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "29",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "25",
+        "skor": 0,
+        "pengecoh_id": "selisihTerakhirDiulang"
+      },
+      {
+        "id": "c",
+        "teks": "27",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "30",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "36",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Setiap suku adalah jumlah dua suku sebelumnya: 3 + 4 = 7, 4 + 7 = 11, 7 + 11 = 18, maka 11 + 18 = 29.",
+    "cara_cepat": "1) Jika selisih (1, 3, 4, 7) tampak seperti deret itu sendiri, curigai Fibonacci. 2) Jumlahkan dua suku terakhir (±15 detik).",
+    "jebakan": "25 muncul jika menambahkan selisih terakhir (7) ke 18.",
+    "waktu_target_detik": 30
+  },
+  {
+    "id": "TIU-PK-0001",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Perbandingan kuantitatif",
+    "model_id": "NUM-PK-02",
+    "tingkat": "sedang",
+    "teks": "P = 3/8 dari 72\nQ = 72% dari 37,5\nHubungan yang benar antara P dan Q adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "P > Q",
+        "skor": 0,
+        "pengecoh_id": "persenDianggapBeda"
+      },
+      {
+        "id": "b",
+        "teks": "P < Q",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "P = Q",
+        "skor": 5
+      },
+      {
+        "id": "d",
+        "teks": "Hubungan P dan Q tidak dapat ditentukan",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "2P = Q",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "P = 72 ÷ 8 × 3 = 27. Q = 72/100 × 37,5 = 0,72 × 37,5 = 27. Jadi P = Q. Umumnya a% dari b = b% dari a; di sini 37,5% = 3/8, sehingga Q = 3/8 × 72 = P.",
+    "cara_cepat": "1) Ubah 37,5 menjadi 3/8 (sebagai persen). 2) Q = 37,5% dari 72 = P (±15 detik).",
+    "jebakan": "Menganggap angka yang berbeda bentuk (pecahan vs persen) pasti menghasilkan nilai berbeda.",
+    "waktu_target_detik": 40
+  },
+  {
+    "id": "TIU-PK-0002",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Perbandingan kuantitatif",
+    "model_id": "NUM-PK-02",
+    "tingkat": "mudah",
+    "teks": "P = 2¹⁰\nQ = 10³\nHubungan yang benar antara P dan Q adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "P > Q",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "P < Q",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "P = Q",
+        "skor": 0,
+        "pengecoh_id": "dianggapSama"
+      },
+      {
+        "id": "d",
+        "teks": "Hubungan P dan Q tidak dapat ditentukan",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "2P = Q",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "2¹⁰ = 1.024 dan 10³ = 1.000. Jadi P > Q.",
+    "cara_cepat": "Hafalkan 2¹⁰ = 1.024 (±5 detik).",
+    "jebakan": "Keduanya sering dibulatkan menjadi \"sekitar seribu\" sehingga dianggap sama.",
+    "waktu_target_detik": 25
+  },
+  {
+    "id": "TIU-PK-0003",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Perbandingan kuantitatif",
+    "model_id": "NUM-PK-02",
+    "tingkat": "sedang",
+    "teks": "P = luas lingkaran berjari-jari 7 cm (π = 22/7)\nQ = luas persegi bersisi 12 cm\nHubungan yang benar antara P dan Q adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "P > Q",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "P < Q",
+        "skor": 0,
+        "pengecoh_id": "salahRumusLuas"
+      },
+      {
+        "id": "c",
+        "teks": "P = Q",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "Hubungan P dan Q tidak dapat ditentukan",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "2P = Q",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "P = 22/7 × 7 × 7 = 154 cm². Q = 12 × 12 = 144 cm². Jadi P > Q.",
+    "cara_cepat": "1) Luas lingkaran r = 7 → 154 (hafalkan). 2) 12² = 144 (±15 detik).",
+    "jebakan": "Memakai keliling lingkaran (2πr = 44) atau diameter, bukan luas, sehingga hasilnya P < Q.",
+    "waktu_target_detik": 40
+  },
+  {
+    "id": "TIU-PK-0004",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Perbandingan kuantitatif",
+    "model_id": "NUM-PK-02",
+    "tingkat": "sedang",
+    "teks": "x adalah bilangan bulat dengan 3 < x < 7.\nP = x\nQ = 5\nHubungan yang benar antara P dan Q adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "P > Q",
+        "skor": 0,
+        "pengecoh_id": "nilaiTengahDiambil"
+      },
+      {
+        "id": "b",
+        "teks": "P < Q",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "P = Q",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "Hubungan P dan Q tidak dapat ditentukan",
+        "skor": 5
+      },
+      {
+        "id": "e",
+        "teks": "2P = Q",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "x bisa 4, 5, atau 6. Jika x = 4 maka P < Q; x = 5 maka P = Q; x = 6 maka P > Q. Karena hubungannya berubah, tidak dapat ditentukan.",
+    "cara_cepat": "1) Daftar semua nilai x yang mungkin. 2) Uji nilai terkecil dan terbesar. 3) Jika hasilnya berbeda → tidak dapat ditentukan (±15 detik).",
+    "jebakan": "Mengambil satu nilai saja (mis. nilai tengah 5 atau 6) lalu menyimpulkan.",
+    "waktu_target_detik": 35,
+    "kata_kunci": [
+      "3 < x < 7"
+    ]
+  },
+  {
+    "id": "TIU-KD-0001",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Kecukupan data",
+    "model_id": "NUM-KD-01",
+    "tingkat": "sedang",
+    "teks": "Berapakah nilai x?\n(1) 3x + 2y = 12\n(2) x − y = −1\nPilihan yang tepat adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup",
+        "skor": 0,
+        "pengecoh_id": "cukupSatuPersamaan"
+      },
+      {
+        "id": "b",
+        "teks": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "Dua pernyataan bersama-sama cukup, tetapi satu pernyataan saja tidak cukup",
+        "skor": 5
+      },
+      {
+        "id": "d",
+        "teks": "Masing-masing pernyataan saja sudah cukup",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Dua pernyataan bersama-sama tidak cukup",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "(1) saja: satu persamaan dua variabel → tak terhingga solusi, tidak cukup. (2) saja: juga tidak cukup. Gabungan: dari (2) x = y − 1, substitusi ke (1): 3y − 3 + 2y = 12 → y = 3, x = 2. Cukup bila bersama-sama.",
+    "cara_cepat": "1) Satu persamaan linear dengan dua variabel tidak pernah cukup sendiri. 2) Dua persamaan yang tidak sejajar pasti cukup. Tidak perlu menghitung x (±20 detik).",
+    "jebakan": "Menganggap persamaan (1) cukup karena \"bisa dicoba-coba\".",
+    "waktu_target_detik": 45
+  },
+  {
+    "id": "TIU-KD-0002",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Kecukupan data",
+    "model_id": "NUM-KD-01",
+    "tingkat": "sulit",
+    "teks": "Apakah bilangan bulat n merupakan bilangan genap?\n(1) n² adalah bilangan genap\n(2) n + 3 adalah bilangan ganjil\nPilihan yang tepat adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup",
+        "skor": 0
+      },
+      {
+        "id": "b",
+        "teks": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "Dua pernyataan bersama-sama cukup, tetapi satu pernyataan saja tidak cukup",
+        "skor": 0,
+        "pengecoh_id": "tidakCekMasingMasing"
+      },
+      {
+        "id": "d",
+        "teks": "Masing-masing pernyataan saja sudah cukup",
+        "skor": 5
+      },
+      {
+        "id": "e",
+        "teks": "Dua pernyataan bersama-sama tidak cukup",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "(1) Jika n ganjil maka n² ganjil; jadi n² genap berarti n genap, cukup. (2) n + 3 ganjil berarti n = ganjil − 3 = genap, cukup. Masing-masing sudah cukup.",
+    "cara_cepat": "1) Uji (1) sendiri. 2) Uji (2) sendiri. 3) Baru pertimbangkan gabungan bila keduanya tidak cukup (±30 detik).",
+    "jebakan": "Langsung memilih \"bersama-sama cukup\" tanpa menguji masing-masing pernyataan.",
+    "waktu_target_detik": 50
+  },
+  {
+    "id": "TIU-KD-0003",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Kecukupan data",
+    "model_id": "NUM-KD-01",
+    "tingkat": "mudah",
+    "teks": "Berapakah umur Ani sekarang?\n(1) Lima tahun yang lalu umur Ani 12 tahun.\n(2) Umur Ani dua kali umur adiknya.\nPilihan yang tepat adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Pernyataan (1) saja cukup, pernyataan (2) saja tidak cukup",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Pernyataan (2) saja cukup, pernyataan (1) saja tidak cukup",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "Dua pernyataan bersama-sama cukup, tetapi satu pernyataan saja tidak cukup",
+        "skor": 0,
+        "pengecoh_id": "tidakCekMasingMasing"
+      },
+      {
+        "id": "d",
+        "teks": "Masing-masing pernyataan saja sudah cukup",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Dua pernyataan bersama-sama tidak cukup",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "(1) saja: umur Ani = 12 + 5 = 17 tahun, cukup. (2) saja: umur adik tidak diketahui, tidak cukup. Jadi (1) saja cukup.",
+    "cara_cepat": "Begitu satu pernyataan cukup sendiri, cek yang lain sebentar, lalu pilih (±15 detik).",
+    "jebakan": "Memakai kedua pernyataan sekaligus padahal (1) sudah cukup.",
+    "waktu_target_detik": 35
+  },
+  {
+    "id": "TIU-SC-0001",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Soal cerita",
+    "model_id": "NUM-SC-02",
+    "tingkat": "mudah",
+    "teks": "Andi dapat menyelesaikan sebuah pekerjaan dalam 6 hari, sedangkan Budi dalam 12 hari. Jika mereka bekerja bersama, pekerjaan itu selesai dalam … hari.",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "4",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "9",
+        "skor": 0,
+        "pengecoh_id": "waktuDirataRata"
+      },
+      {
+        "id": "c",
+        "teks": "18",
+        "skor": 0,
+        "pengecoh_id": "waktuDijumlahkan"
+      },
+      {
+        "id": "d",
+        "teks": "3",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "5",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Kecepatan kerja: Andi 1/6, Budi 1/12 per hari. Bersama: 1/6 + 1/12 = 3/12 = 1/4 per hari, sehingga selesai dalam 4 hari.",
+    "cara_cepat": "Rumus cepat dua orang: (a × b) ÷ (a + b) = 72 ÷ 18 = 4 (±10 detik).",
+    "jebakan": "Merata-ratakan (9 hari) atau menjumlahkan (18 hari) waktu kerja; bekerja bersama pasti lebih cepat dari yang tercepat.",
+    "waktu_target_detik": 40
+  },
+  {
+    "id": "TIU-SC-0002",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Soal cerita",
+    "model_id": "NUM-SC-02",
+    "tingkat": "sulit",
+    "teks": "Pipa A dapat mengisi penuh sebuah kolam dalam 3 jam dan pipa B dalam 6 jam. Pipa C dapat mengosongkan kolam penuh dalam 4 jam. Jika kolam kosong dan ketiga pipa dibuka bersamaan, kolam akan penuh dalam …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "4 jam",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "1 jam 20 menit",
+        "skor": 0,
+        "pengecoh_id": "pengurasDitambahkan"
+      },
+      {
+        "id": "c",
+        "teks": "2 jam",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "3 jam",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "6 jam",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Per jam: A mengisi 1/3, B mengisi 1/6, C menguras 1/4. Total = 4/12 + 2/12 − 3/12 = 3/12 = 1/4 kolam per jam, sehingga penuh dalam 4 jam.",
+    "cara_cepat": "1) Samakan penyebut 12: +4 +2 −3 = 3/12. 2) Waktu = 12/3 = 4 jam (±30 detik).",
+    "jebakan": "Menjumlahkan pipa C seolah-olah ikut mengisi menghasilkan 1 jam 20 menit.",
+    "waktu_target_detik": 60,
+    "kata_kunci": [
+      "mengosongkan"
+    ]
+  },
+  {
+    "id": "TIU-SC-0003",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Soal cerita",
+    "model_id": "NUM-SC-03",
+    "tingkat": "mudah",
+    "teks": "Perbandingan umur ayah dan anaknya adalah 7 : 2. Jika selisih umur mereka 30 tahun, umur anak adalah … tahun.",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "12",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "42",
+        "skor": 0,
+        "pengecoh_id": "yangDitanyaTertukar"
+      },
+      {
+        "id": "c",
+        "teks": "8",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "10",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "15",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Selisih perbandingan 7 − 2 = 5 bagian = 30 tahun, sehingga 1 bagian = 6 tahun. Umur anak = 2 × 6 = 12 tahun (ayah 42 tahun).",
+    "cara_cepat": "1) Selisih bagian ↔ selisih nilai. 2) 1 bagian = 30 ÷ 5. 3) Kalikan bagian anak (±15 detik).",
+    "jebakan": "42 adalah umur ayah; soal menanyakan umur anak.",
+    "waktu_target_detik": 35,
+    "kata_kunci": [
+      "umur anak"
+    ]
+  },
+  {
+    "id": "TIU-SC-0004",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Soal cerita",
+    "model_id": "NUM-SC-03",
+    "tingkat": "sulit",
+    "teks": "Tiga tahun yang lalu umur Budi dua kali umur Cici. Lima tahun yang akan datang, umur Budi 1,5 kali umur Cici. Jumlah umur Budi dan Cici sekarang adalah … tahun.",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "30",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "24",
+        "skor": 0,
+        "pengecoh_id": "waktuTertukar"
+      },
+      {
+        "id": "c",
+        "teks": "40",
+        "skor": 0,
+        "pengecoh_id": "waktuTertukar"
+      },
+      {
+        "id": "d",
+        "teks": "32",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "28",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Misalkan umur sekarang B dan C. B − 3 = 2(C − 3) → B = 2C − 3. B + 5 = 1,5(C + 5) → 2C + 2 = 1,5C + 7,5 → C = 11, B = 19. Jumlah sekarang = 30.",
+    "cara_cepat": "1) Tulis semua dalam umur sekarang. 2) Substitusi B = 2C − 3. 3) Cek: 16 = 2 × 8 dan 24 = 1,5 × 16 (±60 detik).",
+    "jebakan": "24 adalah jumlah umur 3 tahun lalu (16 + 8) dan 40 adalah jumlah 5 tahun lagi (24 + 16).",
+    "waktu_target_detik": 80,
+    "kata_kunci": [
+      "sekarang"
+    ]
+  },
+  {
+    "id": "TIU-SC-0005",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Soal cerita",
+    "model_id": "NUM-SC-04",
+    "tingkat": "sedang",
+    "teks": "Sebuah barang dijual seharga Rp138.000 dan pedagang memperoleh untung 15%. Harga beli barang tersebut adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Rp120.000",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Rp117.300",
+        "skor": 0,
+        "pengecoh_id": "untungDariHargaJual"
+      },
+      {
+        "id": "c",
+        "teks": "Rp123.000",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "Rp115.000",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Rp125.000",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Untung 15% dihitung dari harga beli, sehingga harga jual = 115% × harga beli. Harga beli = 138.000 ÷ 1,15 = 120.000.",
+    "cara_cepat": "1) Harga jual = 115% beli. 2) 138.000 ÷ 115 × 100 = 1.200 × 100 (±20 detik).",
+    "jebakan": "Mengurangkan 15% dari harga jual (138.000 × 85% = 117.300) keliru karena persen untung berbasis harga beli.",
+    "waktu_target_detik": 45
+  },
+  {
+    "id": "TIU-SC-0006",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Soal cerita",
+    "model_id": "NUM-SC-01",
+    "tingkat": "sedang",
+    "teks": "Sebuah mobil menempuh jarak 150 km dalam waktu 2 jam 30 menit. Kecepatan rata-rata mobil tersebut adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "60 km/jam",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "65,2 km/jam",
+        "skor": 0,
+        "pengecoh_id": "menitDianggapDesimal"
+      },
+      {
+        "id": "c",
+        "teks": "50 km/jam",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "75 km/jam",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "62,5 km/jam",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "2 jam 30 menit = 2,5 jam. Kecepatan = 150 ÷ 2,5 = 60 km/jam.",
+    "cara_cepat": "1) 30 menit = 0,5 jam. 2) 150 ÷ 2,5 = 300 ÷ 5 = 60 (±10 detik).",
+    "jebakan": "Menulis 2 jam 30 menit sebagai 2,3 jam menghasilkan sekitar 65,2 km/jam.",
+    "waktu_target_detik": 30
+  },
+  {
+    "id": "TIU-SC-0007",
+    "versi": 1,
+    "subtes": "TIU",
+    "topik": "Numerik",
+    "subtopik": "Soal cerita",
+    "model_id": "NUM-SC-05",
+    "tingkat": "sedang",
+    "teks": "Rata-rata nilai 8 siswa adalah 75. Setelah nilai seorang siswa baru dimasukkan, rata-ratanya menjadi 76. Nilai siswa baru tersebut adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "84",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "76",
+        "skor": 0,
+        "pengecoh_id": "rataRataDianggapNilai"
+      },
+      {
+        "id": "c",
+        "teks": "77",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "83",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "85",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Jumlah awal = 8 × 75 = 600. Jumlah baru = 9 × 76 = 684. Nilai siswa baru = 684 − 600 = 84.",
+    "cara_cepat": "Cara cepat: nilai baru = rata-rata baru + (jumlah data lama × kenaikan) = 76 + 8 × 1 = 84 (±15 detik).",
+    "jebakan": "Menganggap nilai siswa baru sama dengan rata-rata baru (76).",
+    "waktu_target_detik": 40
+  }
+]

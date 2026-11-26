@@ -1,0 +1,29 @@
+{
+  "alokasi_waktu_ideal": { "TWK": 20, "TIU": 35, "TKP": 26 },
+  "versi": [
+    {
+      "versi": "A",
+      "komposisi": {
+        "TWK": { "Pilar Negara": 8, "Nasionalisme": 6, "Integritas": 5, "Bela Negara": 5, "Bahasa Negara": 6 },
+        "TIU": {
+          "Analogi verbal": 3, "Silogisme": 3, "Analitis": 4,
+          "Berhitung": 3, "Deret": 4, "Perbandingan kuantitatif": 4, "Soal cerita": 4,
+          "Analogi figural": 3, "Ketidaksamaan figural": 3, "Serial figural": 4
+        },
+        "TKP": { "Pelayanan Publik": 8, "Jejaring Kerja": 8, "Sosial Budaya": 8, "TIK": 7, "Profesionalisme": 7, "Anti Radikalisme": 7 }
+      }
+    },
+    {
+      "versi": "B",
+      "komposisi": {
+        "TWK": { "Pilar Negara": 8, "Nasionalisme": 6, "Integritas": 5, "Bela Negara": 5, "Bahasa Negara": 6 },
+        "TIU": {
+          "Analogi verbal": 3, "Silogisme": 3, "Analitis": 3,
+          "Berhitung": 3, "Deret": 3, "Perbandingan kuantitatif": 3, "Soal cerita": 3,
+          "Analogi figural": 4, "Ketidaksamaan figural": 4, "Serial figural": 6
+        },
+        "TKP": { "Pelayanan Publik": 8, "Jejaring Kerja": 8, "Sosial Budaya": 8, "TIK": 7, "Profesionalisme": 7, "Anti Radikalisme": 7 }
+      }
+    }
+  ]
+}

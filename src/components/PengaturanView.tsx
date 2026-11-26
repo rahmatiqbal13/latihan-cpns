@@ -1,0 +1,223 @@
+"use client";
+// Pengaturan (PRD §4.3 K, L, I): ambang batas, hari belajar, ekspor CSV, laporan soal, reset.
+import { useState } from "react";
+import { Check, Download } from "lucide-react";
+import { SOAL_BY_ID } from "@/lib/content";
+import { NILAI_MAKS } from "@/lib/scoring";
+import { answersCsv, store, useDb } from "@/lib/store";
+import { DEFAULT_SETTINGS, type Settings } from "@/lib/types";
+import { Card, H1, H2 } from "./ui";
+
+const ALASAN: Record<string, string> = {
+  kunci_salah: "Kunci salah",
+  pembahasan_tidak_jelas: "Pembahasan tidak jelas",
+  soal_ambigu: "Soal ambigu",
+  lainnya: "Lainnya",
+};
+
+export function PengaturanView() {
+  const db = useDb();
+  const [form, setForm] = useState<Settings>(db.settings);
+  const [tersimpan, setTersimpan] = useState(false);
+  const [resetLangkah, setResetLangkah] = useState(0);
+  const [ketik, setKetik] = useState("");
+
+  const ubah = (k: keyof Settings, v: string) => {
+    setForm({ ...form, [k]: Number(v) });
+    setTersimpan(false);
+  };
+  const valid =
+    form.ambang_twk >= 0 && form.ambang_twk <= NILAI_MAKS.TWK &&
+    form.ambang_tiu >= 0 && form.ambang_tiu <= NILAI_MAKS.TIU &&
+    form.ambang_tkp >= 0 && form.ambang_tkp <= NILAI_MAKS.TKP &&
+    form.ambang_hari_belajar_menit >= 1;
+
+  function unduh() {
+    const blob = new Blob([answersCsv(db.answers)], { type: "text/csv;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `riwayat-jawaban-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  const laporan = [...db.reports].sort((a, b) => b.created_at.localeCompare(a.created_at));
+  const baru = laporan.filter((r) => r.status === "baru");
+
+  return (
+    <div className="space-y-5">
+      <H1>Pengaturan</H1>
+
+      <Card>
+        <H2>Ambang batas</H2>
+        <p className="mb-3 text-sm text-muted">
+          Default KepmenPANRB 321/2024 (formasi umum). Perubahan langsung dipakai di semua hasil, termasuk tryout lama.
+        </p>
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (!valid) return;
+            store.saveSettings(form);
+            setTersimpan(true);
+          }}
+          className="space-y-3"
+        >
+          <div className="grid grid-cols-3 gap-3">
+            {(
+              [
+                ["ambang_twk", "TWK", NILAI_MAKS.TWK],
+                ["ambang_tiu", "TIU", NILAI_MAKS.TIU],
+                ["ambang_tkp", "TKP", NILAI_MAKS.TKP],
+              ] as const
+            ).map(([k, label, maks]) => (
+              <label key={k} className="text-sm">
+                <span className="mb-1 block font-medium">
+                  {label} <span className="font-normal text-muted">/ {maks}</span>
+                </span>
+                <input
+                  type="number"
+                  inputMode="numeric"
+                  min={0}
+                  max={maks}
+                  value={form[k]}
+                  onChange={(e) => ubah(k, e.target.value)}
+                  className="min-h-11 w-full rounded-xl border border-line-strong bg-background px-3 tabular"
+                />
+              </label>
+            ))}
+          </div>
+          <label className="block text-sm">
+            <span className="mb-1 block font-medium">Ambang hari belajar (menit per hari)</span>
+            <input
+              type="number"
+              inputMode="numeric"
+              min={1}
+              value={form.ambang_hari_belajar_menit}
+              onChange={(e) => ubah("ambang_hari_belajar_menit", e.target.value)}
+              className="min-h-11 w-32 rounded-xl border border-line-strong bg-background px-3 tabular"
+            />
+          </label>
+          <div className="flex flex-wrap items-center gap-3">
+            <button type="submit" disabled={!valid} className="min-h-11 rounded-lg bg-accent px-4 font-medium text-white disabled:opacity-40">
+              Simpan
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setForm(DEFAULT_SETTINGS);
+                setTersimpan(false);
+              }}
+              className="text-sm text-muted underline"
+            >
+              Kembalikan default
+            </button>
+            {tersimpan && (
+              <span className="inline-flex items-center gap-1 text-sm text-success">
+                <Check size={15} aria-hidden /> Tersimpan
+              </span>
+            )}
+          </div>
+        </form>
+      </Card>
+
+      <Card>
+        <H2>Ekspor data</H2>
+        <p className="mb-3 text-sm text-muted">
+          {db.answers.length} jawaban tercatat. CSV memuat model_id dan penyebab_salah; bisa dibuka di Excel.
+        </p>
+        <button
+          type="button"
+          onClick={unduh}
+          disabled={!db.answers.length}
+          className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-line-strong bg-surface px-4 font-medium disabled:opacity-40"
+        >
+          <Download size={16} aria-hidden /> Unduh CSV
+        </button>
+      </Card>
+
+      <Card>
+        <H2>Soal dilaporkan · perlu direvisi ({baru.length})</H2>
+        {!laporan.length ? (
+          <p className="text-sm text-muted">Belum ada laporan.</p>
+        ) : (
+          <ul className="divide-y divide-line text-sm">
+            {laporan.map((r) => (
+              <li key={r.id} className="flex flex-wrap items-start justify-between gap-2 py-2">
+                <div className="min-w-0 flex-1">
+                  <p className="font-medium">
+                    {r.question_id
+                      ? `${r.question_id} v${r.question_versi}`
+                      : `${r.template_id} v${r.template_versi} · seed ${r.seed}`}
+                    <span className="ml-2 font-normal text-muted">{ALASAN[r.alasan]}</span>
+                  </p>
+                  {r.question_id && <p className="line-clamp-1 text-muted">{SOAL_BY_ID.get(r.question_id)?.teks}</p>}
+                  {r.catatan && <p className="mt-0.5">“{r.catatan}”</p>}
+                </div>
+                {r.status === "baru" ? (
+                  <button
+                    type="button"
+                    onClick={() => store.updateReport(r.id, { status: "direvisi" })}
+                    className="min-h-9 rounded-lg border border-line-strong px-2.5"
+                  >
+                    Tandai direvisi
+                  </button>
+                ) : (
+                  <span className="inline-flex items-center gap-1 text-success">
+                    <Check size={14} aria-hidden /> Direvisi
+                  </span>
+                )}
+              </li>
+            ))}
+          </ul>
+        )}
+      </Card>
+
+      <Card className="border-danger/30">
+        <H2>Reset progres</H2>
+        <p className="mb-3 text-sm text-muted">Menghapus semua sesi, jawaban, dan laporan di perangkat ini. Pengaturan tetap. Unduh CSV dulu sebagai cadangan.</p>
+        {resetLangkah === 0 && (
+          <button type="button" onClick={() => setResetLangkah(1)} className="min-h-11 rounded-lg border border-danger/30 px-4 font-medium text-danger">
+            Reset progres…
+          </button>
+        )}
+        {resetLangkah === 1 && (
+          <div className="space-y-2">
+            <label className="block text-sm">
+              Ketik <b>RESET</b> untuk konfirmasi:
+              <input
+                value={ketik}
+                onChange={(e) => setKetik(e.target.value)}
+                className="mt-1 block min-h-11 w-40 rounded-xl border border-line-strong bg-background px-3"
+              />
+            </label>
+            <div className="flex gap-2">
+              <button
+                type="button"
+                disabled={ketik !== "RESET"}
+                onClick={() => {
+                  store.reset();
+                  setResetLangkah(0);
+                  setKetik("");
+                }}
+                className="min-h-11 rounded-lg bg-danger px-4 font-medium text-white disabled:opacity-40"
+              >
+                Hapus semua progres
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setResetLangkah(0);
+                  setKetik("");
+                }}
+                className="min-h-11 rounded-xl border border-line-strong px-4"
+              >
+                Batal
+              </button>
+            </div>
+          </div>
+        )}
+      </Card>
+    </div>
+  );
+}

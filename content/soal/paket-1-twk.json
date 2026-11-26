@@ -1,0 +1,1098 @@
+[
+  {
+    "id": "TWK-PAN-0001",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "Sejarah perumusan",
+    "model_id": "TWK-PAN-01",
+    "tingkat": "mudah",
+    "teks": "Ketua Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan Indonesia (BPUPKI) adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "dr. K.R.T. Radjiman Wedyodiningrat",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Ir. Soekarno",
+        "skor": 0,
+        "pengecoh_id": "tertukarBpupkiPpki"
+      },
+      {
+        "id": "c",
+        "teks": "R.P. Soeroso",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "Drs. Mohammad Hatta",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Ichibangase Yosio",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "BPUPKI (Dokuritsu Junbi Cosakai) dibentuk 29 April 1945 dan diketuai dr. Radjiman Wedyodiningrat, dengan wakil ketua Ichibangase Yosio dan R.P. Soeroso.",
+    "cara_cepat": "Ingat pasangan: BPUPKI → Radjiman; PPKI → Soekarno (wakil Hatta).",
+    "jebakan": "Soekarno adalah ketua PPKI, bukan BPUPKI. Ichibangase dan Soeroso adalah wakil ketua BPUPKI.",
+    "rujukan": "Risalah Sidang BPUPKI–PPKI 29 Mei 1945–19 Agustus 1945, Sekretariat Negara RI (1995)",
+    "waktu_target_detik": 25
+  },
+  {
+    "id": "TWK-PAN-0002",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "Sejarah perumusan",
+    "model_id": "TWK-PAN-01",
+    "tingkat": "mudah",
+    "teks": "Pidato yang pertama kali memperkenalkan istilah \"Pancasila\" sebagai dasar negara disampaikan Soekarno pada tanggal …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "1 Juni 1945",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "29 Mei 1945",
+        "skor": 0,
+        "pengecoh_id": "tertukarTanggalSidang"
+      },
+      {
+        "id": "c",
+        "teks": "31 Mei 1945",
+        "skor": 0,
+        "pengecoh_id": "tertukarTanggalSidang"
+      },
+      {
+        "id": "d",
+        "teks": "22 Juni 1945",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "18 Agustus 1945",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Soekarno menyampaikan pidato \"Lahirnya Pancasila\" pada hari terakhir sidang pertama BPUPKI, 1 Juni 1945. Tanggal ini ditetapkan sebagai Hari Lahir Pancasila.",
+    "cara_cepat": "Sidang I BPUPKI: 29 Mei (Yamin) → 31 Mei (Soepomo) → 1 Juni (Soekarno, istilah Pancasila).",
+    "jebakan": "29 dan 31 Mei adalah hari pidato tokoh lain; 22 Juni adalah Piagam Jakarta; 18 Agustus adalah pengesahan.",
+    "rujukan": "Keppres No. 24 Tahun 2016 tentang Hari Lahir Pancasila",
+    "waktu_target_detik": 25
+  },
+  {
+    "id": "TWK-PAN-0003",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "Pancasila",
+    "model_id": "TWK-PAN-03",
+    "tingkat": "sedang",
+    "teks": "Penetapan tanggal 1 Juni sebagai Hari Lahir Pancasila dan hari libur nasional didasarkan pada …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Keppres No. 24 Tahun 2016",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Perpres No. 7 Tahun 2018",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "Inpres No. 12 Tahun 1968",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "Tap MPR No. II/MPR/1978",
+        "skor": 0,
+        "pengecoh_id": "tertukarRegulasiPancasila"
+      },
+      {
+        "id": "e",
+        "teks": "UU No. 12 Tahun 2011",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Keputusan Presiden No. 24 Tahun 2016 menetapkan 1 Juni sebagai Hari Lahir Pancasila sekaligus hari libur nasional.",
+    "cara_cepat": "Kata kunci \"hari\" (penetapan hari) → Keputusan Presiden.",
+    "jebakan": "Perpres 7/2018 tentang BPIP; Inpres 12/1968 tentang tata urutan rumusan Pancasila; Tap MPR II/1978 tentang P4; UU 12/2011 tentang pembentukan peraturan.",
+    "rujukan": "Keppres No. 24 Tahun 2016",
+    "waktu_target_detik": 30
+  },
+  {
+    "id": "TWK-PAN-0004",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "Sejarah perumusan",
+    "model_id": "TWK-PAN-01",
+    "tingkat": "mudah",
+    "teks": "Rumusan dasar negara yang disepakati Panitia Sembilan pada 22 Juni 1945 dikenal dengan nama …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Piagam Jakarta",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Pembukaan UUD 1945",
+        "skor": 0,
+        "pengecoh_id": "tertukarPiagamPembukaan"
+      },
+      {
+        "id": "c",
+        "teks": "Naskah Proklamasi",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "Dekrit Presiden",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Ikrar Pemuda",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Panitia Sembilan menghasilkan rancangan pembukaan hukum dasar yang oleh Muhammad Yamin dinamai Piagam Jakarta (Jakarta Charter), 22 Juni 1945.",
+    "cara_cepat": "22 Juni = Piagam Jakarta; 18 Agustus = Pembukaan UUD 1945 disahkan.",
+    "jebakan": "Pembukaan UUD 1945 adalah hasil penyempurnaan Piagam Jakarta oleh PPKI pada 18 Agustus 1945, bukan hasil 22 Juni.",
+    "rujukan": "Risalah Sidang BPUPKI–PPKI 29 Mei 1945–19 Agustus 1945, Sekretariat Negara RI (1995)",
+    "waktu_target_detik": 25
+  },
+  {
+    "id": "TWK-PAN-0005",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "Sejarah perumusan",
+    "model_id": "TWK-PAN-01",
+    "tingkat": "sedang",
+    "teks": "Perubahan rumusan sila pertama dari Piagam Jakarta menjadi \"Ketuhanan Yang Maha Esa\" disahkan dalam …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Sidang PPKI 18 Agustus 1945",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Sidang kedua BPUPKI 10–17 Juli 1945",
+        "skor": 0,
+        "pengecoh_id": "tertukarBpupkiPpki"
+      },
+      {
+        "id": "c",
+        "teks": "Rapat Panitia Sembilan 22 Juni 1945",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "Sidang PPKI 19 Agustus 1945",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Sidang KNIP 16 Oktober 1945",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Tujuh kata \"dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya\" dihapus dan diganti \"Yang Maha Esa\". Rumusan ini disahkan bersama UUD 1945 dalam sidang PPKI 18 Agustus 1945, setelah Mohammad Hatta berkonsultasi dengan tokoh-tokoh Islam pagi harinya.",
+    "cara_cepat": "Semua yang berkaitan dengan pengesahan → PPKI 18 Agustus 1945.",
+    "jebakan": "Sidang PPKI 19 Agustus membahas pembagian provinsi dan kementerian, bukan rumusan dasar negara.",
+    "rujukan": "Risalah Sidang BPUPKI–PPKI 29 Mei 1945–19 Agustus 1945, Sekretariat Negara RI (1995)",
+    "waktu_target_detik": 35
+  },
+  {
+    "id": "TWK-PAN-0006",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "Sejarah perumusan",
+    "model_id": "TWK-PAN-01",
+    "tingkat": "sedang",
+    "teks": "Berikut ini yang BUKAN anggota Panitia Sembilan adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Mr. Soepomo",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Mr. A.A. Maramis",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "K.H. Wahid Hasyim",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "Mr. Achmad Subardjo",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Abikoesno Tjokrosoejoso",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Anggota Panitia Sembilan: Soekarno, Mohammad Hatta, A.A. Maramis, Abikoesno Tjokrosoejoso, Abdul Kahar Muzakkir, H. Agus Salim, Achmad Subardjo, Wahid Hasyim, dan Muhammad Yamin. Soepomo tidak termasuk; ia berperan besar di Panitia Perancang UUD pada sidang kedua BPUPKI.",
+    "cara_cepat": "Hafalkan lewat kelompok: nasionalis (Soekarno, Hatta, Yamin, Subardjo, Maramis) dan Islam (Agus Salim, Wahid Hasyim, Abikoesno, Kahar Muzakkir).",
+    "jebakan": "Soepomo terkenal karena pidato 31 Mei dan perancangan UUD, sehingga sering dikira anggota Panitia Sembilan.",
+    "rujukan": "Risalah Sidang BPUPKI–PPKI 29 Mei 1945–19 Agustus 1945, Sekretariat Negara RI (1995)",
+    "waktu_target_detik": 35,
+    "kata_kunci": [
+      "BUKAN"
+    ]
+  },
+  {
+    "id": "TWK-PAN-0007",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "Sejarah perumusan",
+    "model_id": "TWK-PAN-01",
+    "tingkat": "sulit",
+    "teks": "Dalam sidang BPUPKI 31 Mei 1945, Soepomo mengemukakan gagasan tentang bentuk negara yang menyatukan negara dengan seluruh rakyatnya, yang dikenal sebagai paham negara …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "integralistik",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "liberal-individualistik",
+        "skor": 0,
+        "pengecoh_id": "tertukarPahamDitolak"
+      },
+      {
+        "id": "c",
+        "teks": "federal",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "teokrasi",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "kelas (marxis)",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Soepomo mengusulkan paham negara integralistik (persatuan): negara tidak memihak golongan terkuat atau terbesar, tetapi mengatasi semua golongan. Ia justru menolak paham individualistik dan paham kelas.",
+    "cara_cepat": "Soepomo → integralistik/persatuan; tolak individualisme dan paham kelas.",
+    "jebakan": "Liberal-individualistik dan paham kelas disebut Soepomo sebagai paham yang tidak sesuai dengan Indonesia, sehingga sering dipilih karena kata-katanya muncul dalam pidato.",
+    "rujukan": "Risalah Sidang BPUPKI–PPKI 29 Mei 1945–19 Agustus 1945, Sekretariat Negara RI (1995)",
+    "waktu_target_detik": 40
+  },
+  {
+    "id": "TWK-PAN-0008",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "UUD 1945",
+    "model_id": "TWK-UUD-02",
+    "tingkat": "mudah",
+    "teks": "Undang-Undang Dasar 1945 pertama kali disahkan oleh …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "PPKI pada 18 Agustus 1945",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "BPUPKI pada 17 Juli 1945",
+        "skor": 0,
+        "pengecoh_id": "tertukarBpupkiPpki"
+      },
+      {
+        "id": "c",
+        "teks": "PPKI pada 17 Agustus 1945",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "KNIP pada 18 Agustus 1945",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "MPRS pada 5 Juli 1959",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "PPKI mengesahkan UUD 1945 (beserta Pembukaannya) dalam sidang 18 Agustus 1945, sehari setelah proklamasi.",
+    "cara_cepat": "BPUPKI merancang, PPKI mengesahkan, sehari setelah proklamasi.",
+    "jebakan": "17 Juli 1945 adalah akhir sidang kedua BPUPKI yang menerima rancangan UUD, belum mengesahkan.",
+    "rujukan": "Risalah Sidang BPUPKI–PPKI 29 Mei 1945–19 Agustus 1945, Sekretariat Negara RI (1995)",
+    "waktu_target_detik": 20
+  },
+  {
+    "id": "TWK-UUD-0001",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "UUD 1945",
+    "model_id": "TWK-UUD-02",
+    "tingkat": "sulit",
+    "teks": "Berikut merupakan isi Dekrit Presiden 5 Juli 1959, KECUALI …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Pembubaran DPR hasil Pemilu 1955",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Pembubaran Konstituante",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "Berlakunya kembali UUD 1945",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "Tidak berlakunya UUDS 1950",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Pembentukan MPRS dan DPAS",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Dekrit 5 Juli 1959 berisi: (1) pembubaran Konstituante, (2) berlakunya kembali UUD 1945 dan tidak berlakunya UUDS 1950, (3) pembentukan MPRS dan DPAS dalam waktu sesingkat-singkatnya. DPR hasil Pemilu 1955 baru dibubarkan pada 1960 melalui Penetapan Presiden No. 3 Tahun 1960.",
+    "cara_cepat": "Ingat 3 isi dekrit: bubarkan Konstituante – kembali ke UUD 1945 – bentuk MPRS & DPAS.",
+    "jebakan": "Pembubaran DPR terjadi setahun kemudian, sehingga mudah dianggap bagian dari dekrit.",
+    "rujukan": "Keppres No. 150 Tahun 1959 tentang Dekrit Presiden/Panglima Tertinggi Angkatan Perang tentang Kembali kepada UUD 1945",
+    "waktu_target_detik": 40,
+    "kata_kunci": [
+      "KECUALI"
+    ]
+  },
+  {
+    "id": "TWK-UUD-0002",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "UUD 1945",
+    "model_id": "TWK-UUD-01",
+    "tingkat": "mudah",
+    "teks": "Perubahan (amandemen) UUD 1945 dilakukan sebanyak …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "4 kali, pada 1999–2002",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "3 kali, pada 1999–2001",
+        "skor": 0,
+        "pengecoh_id": "salahHitungAmandemen"
+      },
+      {
+        "id": "c",
+        "teks": "4 kali, pada 1998–2001",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "5 kali, pada 1999–2003",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "2 kali, pada 2000–2002",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "MPR mengubah UUD 1945 empat kali: Perubahan Pertama (1999), Kedua (2000), Ketiga (2001), dan Keempat (2002).",
+    "cara_cepat": "Satu perubahan per tahun, 1999 sampai 2002 = 4 kali.",
+    "jebakan": "Opsi \"3 kali\" muncul karena melupakan Perubahan Keempat tahun 2002.",
+    "rujukan": "UUD NRI Tahun 1945 (Perubahan Pertama s.d. Keempat)",
+    "waktu_target_detik": 20
+  },
+  {
+    "id": "TWK-UUD-0003",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "UUD 1945",
+    "model_id": "TWK-UUD-01",
+    "tingkat": "sedang",
+    "teks": "Bunyi Pasal 1 ayat (2) UUD NRI 1945 setelah perubahan adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar.",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Kedaulatan adalah di tangan rakyat, dan dilakukan sepenuhnya oleh Majelis Permusyawaratan Rakyat.",
+        "skor": 0,
+        "pengecoh_id": "rumusanSebelumAmandemen"
+      },
+      {
+        "id": "c",
+        "teks": "Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "Negara Indonesia adalah negara hukum.",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Kedaulatan berada di tangan Presiden dan dilaksanakan menurut undang-undang.",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Perubahan Ketiga (2001) mengubah Pasal 1 ayat (2): MPR tidak lagi menjadi pelaksana kedaulatan rakyat sepenuhnya; kedaulatan dilaksanakan menurut UUD.",
+    "cara_cepat": "Setelah amandemen MPR bukan lagi lembaga tertinggi → kalimat yang menyebut \"sepenuhnya oleh MPR\" adalah versi lama.",
+    "jebakan": "Pengecoh utama adalah bunyi sebelum amandemen. Pasal 1 ayat (1) dan (3) adalah ayat tetangga.",
+    "rujukan": "UUD NRI Tahun 1945 Pasal 1 ayat (2)",
+    "waktu_target_detik": 35,
+    "kata_kunci": [
+      "setelah perubahan"
+    ]
+  },
+  {
+    "id": "TWK-UUD-0004",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "UUD 1945",
+    "model_id": "TWK-UUD-01",
+    "tingkat": "mudah",
+    "teks": "Pernyataan \"Negara Indonesia adalah negara hukum\" tercantum dalam UUD NRI 1945 …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Pasal 1 ayat (3)",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Pasal 1 ayat (1)",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "Pasal 1 ayat (2)",
+        "skor": 0,
+        "pengecoh_id": "tertukarAyat"
+      },
+      {
+        "id": "d",
+        "teks": "Pasal 27 ayat (1)",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Pasal 28D ayat (1)",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Pasal 1 ayat (3) hasil Perubahan Ketiga: \"Negara Indonesia adalah negara hukum.\"",
+    "cara_cepat": "Pasal 1: ayat (1) bentuk negara, (2) kedaulatan, (3) negara hukum.",
+    "jebakan": "Pasal 27 ayat (1) dan 28D ayat (1) membahas persamaan di hadapan hukum, bukan pernyataan negara hukum.",
+    "rujukan": "UUD NRI Tahun 1945 Pasal 1 ayat (3)",
+    "waktu_target_detik": 20
+  },
+  {
+    "id": "TWK-UUD-0005",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "UUD 1945",
+    "model_id": "TWK-UUD-01",
+    "tingkat": "sulit",
+    "teks": "Menurut Pasal 37 ayat (5) UUD NRI 1945, hal yang tidak dapat dilakukan perubahan adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Bentuk Negara Kesatuan Republik Indonesia",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Pembukaan UUD 1945",
+        "skor": 0,
+        "pengecoh_id": "kesepakatanMprBukanPasal"
+      },
+      {
+        "id": "c",
+        "teks": "Sistem pemerintahan presidensial",
+        "skor": 0,
+        "pengecoh_id": "kesepakatanMprBukanPasal"
+      },
+      {
+        "id": "d",
+        "teks": "Lambang negara Garuda Pancasila",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Bahasa Indonesia sebagai bahasa negara",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Pasal 37 ayat (5): \"Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.\" Tidak mengubah Pembukaan dan mempertegas sistem presidensial adalah kesepakatan dasar MPR sebelum amandemen, bukan isi Pasal 37 ayat (5).",
+    "cara_cepat": "Pasal 37 ayat (5) hanya menyebut satu hal: bentuk NKRI.",
+    "jebakan": "Pembukaan dan sistem presidensial termasuk 5 kesepakatan dasar MPR, sehingga terasa benar, tetapi soal menanyakan bunyi pasal.",
+    "rujukan": "UUD NRI Tahun 1945 Pasal 37 ayat (5)",
+    "waktu_target_detik": 40,
+    "kata_kunci": [
+      "Pasal 37 ayat (5)"
+    ]
+  },
+  {
+    "id": "TWK-UUD-0006",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "UUD 1945",
+    "model_id": "TWK-UUD-01",
+    "tingkat": "sulit",
+    "teks": "Usul perubahan pasal-pasal UUD dapat diagendakan dalam sidang MPR apabila diajukan oleh sekurang-kurangnya … dari jumlah anggota MPR.",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "1/3",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "2/3",
+        "skor": 0,
+        "pengecoh_id": "tertukarKuorum"
+      },
+      {
+        "id": "c",
+        "teks": "1/2",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "50% ditambah satu",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "3/4",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Pasal 37: ayat (1) usul diajukan sekurang-kurangnya 1/3 anggota MPR; ayat (3) sidang dihadiri sekurang-kurangnya 2/3 anggota; ayat (4) putusan disetujui sekurang-kurangnya 50% ditambah satu anggota dari seluruh anggota MPR.",
+    "cara_cepat": "Urutan Pasal 37: usul 1/3 → hadir 2/3 → setuju 50% + 1.",
+    "jebakan": "2/3 adalah syarat kehadiran sidang, dan 50% + 1 adalah syarat putusan. Keduanya angka dari pasal yang sama.",
+    "rujukan": "UUD NRI Tahun 1945 Pasal 37 ayat (1), (3), (4)",
+    "waktu_target_detik": 40,
+    "kata_kunci": [
+      "diagendakan",
+      "diajukan"
+    ]
+  },
+  {
+    "id": "TWK-UUD-0007",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "UUD 1945",
+    "model_id": "TWK-UUD-01",
+    "tingkat": "sedang",
+    "teks": "Pembatasan masa jabatan Presiden dan Wakil Presiden hanya untuk satu kali masa jabatan berikutnya diatur dalam UUD NRI 1945 …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Pasal 7",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Pasal 6",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "Pasal 6A",
+        "skor": 0,
+        "pengecoh_id": "tertukarPasalPresiden"
+      },
+      {
+        "id": "d",
+        "teks": "Pasal 8",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Pasal 4",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Pasal 7 (Perubahan Pertama, 1999): Presiden dan Wakil Presiden memegang jabatan selama lima tahun dan sesudahnya dapat dipilih kembali dalam jabatan yang sama, hanya untuk satu kali masa jabatan.",
+    "cara_cepat": "Pasal 4 kekuasaan, 6 syarat, 6A pemilihan, 7 masa jabatan, 8 penggantian.",
+    "jebakan": "Pasal 6A mengatur pemilihan langsung, sehingga mudah tertukar dengan masa jabatan.",
+    "rujukan": "UUD NRI Tahun 1945 Pasal 7",
+    "waktu_target_detik": 30
+  },
+  {
+    "id": "TWK-UUD-0008",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "UUD 1945",
+    "model_id": "TWK-UUD-01",
+    "tingkat": "sedang",
+    "teks": "Ketentuan \"Negara berdasar atas Ketuhanan Yang Maha Esa\" tercantum dalam UUD NRI 1945 …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Pasal 29 ayat (1)",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Pasal 29 ayat (2)",
+        "skor": 0,
+        "pengecoh_id": "tertukarAyat"
+      },
+      {
+        "id": "c",
+        "teks": "Pasal 28E ayat (1)",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "Pasal 28I ayat (1)",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Pasal 31 ayat (5)",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Pasal 29 ayat (1): \"Negara berdasar atas Ketuhanan Yang Maha Esa.\" Ayat (2) mengatur jaminan kemerdekaan memeluk agama dan beribadat.",
+    "cara_cepat": "Pasal 29: ayat (1) dasar Ketuhanan, ayat (2) jaminan kebebasan beragama.",
+    "jebakan": "Pasal 29 ayat (2) dan 28E ayat (1) sama-sama tentang agama, tetapi isinya kebebasan beragama, bukan dasar negara.",
+    "rujukan": "UUD NRI Tahun 1945 Pasal 29 ayat (1)",
+    "waktu_target_detik": 30
+  },
+  {
+    "id": "TWK-UUD-0009",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "UUD 1945",
+    "model_id": "TWK-UUD-01",
+    "tingkat": "sedang",
+    "teks": "Menurut Pasal 31 ayat (4) UUD NRI 1945, negara memprioritaskan anggaran pendidikan sekurang-kurangnya …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "20% dari APBN serta dari APBD",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "20% dari APBN saja",
+        "skor": 0,
+        "pengecoh_id": "lupaApbd"
+      },
+      {
+        "id": "c",
+        "teks": "25% dari APBN serta dari APBD",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "15% dari APBN serta dari APBD",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "10% dari APBD",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Pasal 31 ayat (4): negara memprioritaskan anggaran pendidikan sekurang-kurangnya 20% dari APBN serta dari APBD untuk penyelenggaraan pendidikan nasional.",
+    "cara_cepat": "Angka 20% berlaku untuk dua sumber: APBN dan APBD.",
+    "jebakan": "Opsi \"APBN saja\" memakai angka yang benar tetapi melupakan APBD.",
+    "rujukan": "UUD NRI Tahun 1945 Pasal 31 ayat (4)",
+    "waktu_target_detik": 30
+  },
+  {
+    "id": "TWK-UUD-0010",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "UUD 1945",
+    "model_id": "TWK-UUD-01",
+    "tingkat": "mudah",
+    "teks": "\"Bumi dan air dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat.\" Ketentuan ini terdapat dalam UUD NRI 1945 …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Pasal 33 ayat (3)",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Pasal 33 ayat (1)",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "Pasal 33 ayat (2)",
+        "skor": 0,
+        "pengecoh_id": "tertukarAyat"
+      },
+      {
+        "id": "d",
+        "teks": "Pasal 33 ayat (4)",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Pasal 34 ayat (1)",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Pasal 33: ayat (1) perekonomian sebagai usaha bersama berdasar asas kekeluargaan; ayat (2) cabang produksi penting dikuasai negara; ayat (3) bumi, air, dan kekayaan alam; ayat (4) demokrasi ekonomi.",
+    "cara_cepat": "Pasal 33 ayat 1-2-3: usaha bersama → cabang produksi → bumi dan air.",
+    "jebakan": "Ayat (2) juga menyebut \"dikuasai oleh negara\", tetapi objeknya cabang-cabang produksi.",
+    "rujukan": "UUD NRI Tahun 1945 Pasal 33 ayat (3)",
+    "waktu_target_detik": 25
+  },
+  {
+    "id": "TWK-UUD-0011",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "UUD 1945",
+    "model_id": "TWK-UUD-02",
+    "tingkat": "sedang",
+    "teks": "Alinea kedua Pembukaan UUD 1945 berisi …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Perjuangan pergerakan kemerdekaan Indonesia yang telah sampai mengantarkan rakyat ke depan pintu gerbang kemerdekaan",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Pernyataan bahwa kemerdekaan adalah hak segala bangsa dan penjajahan harus dihapuskan",
+        "skor": 0,
+        "pengecoh_id": "tertukarAlinea"
+      },
+      {
+        "id": "c",
+        "teks": "Pernyataan kemerdekaan atas berkat rahmat Allah Yang Maha Kuasa",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "Tujuan negara dan dasar negara Pancasila",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Bentuk negara kesatuan yang berbentuk republik",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Alinea 1: kemerdekaan hak segala bangsa; alinea 2: perjuangan pergerakan sampai ke depan pintu gerbang kemerdekaan; alinea 3: pernyataan kemerdekaan atas berkat rahmat Allah; alinea 4: tujuan negara dan dasar negara.",
+    "cara_cepat": "Alinea 1 alasan, 2 perjuangan, 3 pernyataan, 4 tujuan & dasar.",
+    "jebakan": "Isi alinea pertama dan ketiga paling sering tertukar dengan alinea kedua.",
+    "rujukan": "UUD NRI Tahun 1945 Pembukaan alinea kedua",
+    "waktu_target_detik": 30
+  },
+  {
+    "id": "TWK-PAN-0009",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "Pancasila",
+    "model_id": "TWK-PAN-02",
+    "tingkat": "mudah",
+    "teks": "Sikap mengutamakan musyawarah dalam mengambil keputusan untuk kepentingan bersama merupakan pengamalan sila …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "keempat",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "ketiga",
+        "skor": 0,
+        "pengecoh_id": "tertukarPersatuan"
+      },
+      {
+        "id": "c",
+        "teks": "kedua",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "kelima",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "pertama",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Musyawarah untuk mufakat adalah inti sila keempat, Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan.",
+    "cara_cepat": "Kata kunci musyawarah/mufakat/keputusan bersama → sila 4.",
+    "jebakan": "Sila ketiga (persatuan) sering dipilih karena \"kepentingan bersama\" terdengar seperti persatuan.",
+    "rujukan": "Butir pengamalan Pancasila (Tap MPR No. II/MPR/1978, kini tidak berlaku, tetap dipakai sebagai acuan nilai); Pembukaan UUD NRI 1945 alinea keempat",
+    "waktu_target_detik": 20
+  },
+  {
+    "id": "TWK-PAN-0010",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "Pancasila",
+    "model_id": "TWK-PAN-02",
+    "tingkat": "sedang",
+    "teks": "Tidak bersikap boros, tidak bergaya hidup mewah, dan suka bekerja keras merupakan pengamalan sila …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "kelima",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "kedua",
+        "skor": 0
+      },
+      {
+        "id": "c",
+        "teks": "keempat",
+        "skor": 0,
+        "pengecoh_id": "tertukarSila"
+      },
+      {
+        "id": "d",
+        "teks": "ketiga",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "pertama",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Butir pengamalan sila kelima (Keadilan Sosial bagi Seluruh Rakyat Indonesia) mencakup tidak bersifat boros, tidak bergaya hidup mewah, suka bekerja keras, dan menghargai hasil karya orang lain.",
+    "cara_cepat": "Hal yang menyangkut ekonomi sehari-hari (boros, kerja keras, hak milik) → sila 5.",
+    "jebakan": "Sikap personal seperti ini sering dikira sila kedua (kemanusiaan).",
+    "rujukan": "Butir pengamalan Pancasila sila kelima (Tap MPR No. II/MPR/1978, kini tidak berlaku, tetap dipakai sebagai acuan nilai)",
+    "waktu_target_detik": 30
+  },
+  {
+    "id": "TWK-PAN-0011",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "Lambang negara",
+    "model_id": "TWK-PAN-03",
+    "tingkat": "mudah",
+    "teks": "Lambang sila keempat pada perisai Garuda Pancasila adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Kepala banteng",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Pohon beringin",
+        "skor": 0,
+        "pengecoh_id": "tertukarSilaKetiga"
+      },
+      {
+        "id": "c",
+        "teks": "Rantai",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "Padi dan kapas",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Bintang",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Lambang sila: 1 bintang, 2 rantai, 3 pohon beringin, 4 kepala banteng, 5 padi dan kapas.",
+    "cara_cepat": "Urutan: bintang – rantai – beringin – banteng – padi kapas.",
+    "jebakan": "Pohon beringin (sila 3) dan kepala banteng (sila 4) paling sering tertukar.",
+    "rujukan": "UU No. 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan, Pasal 48 ayat (2)",
+    "waktu_target_detik": 20
+  },
+  {
+    "id": "TWK-PAN-0012",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "Lambang negara",
+    "model_id": "TWK-PAN-03",
+    "tingkat": "sedang",
+    "teks": "Jumlah bulu pada pangkal ekor (di bawah perisai) Garuda Pancasila adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "19",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "17",
+        "skor": 0,
+        "pengecoh_id": "tertukarBagianBulu"
+      },
+      {
+        "id": "c",
+        "teks": "8",
+        "skor": 0,
+        "pengecoh_id": "tertukarBagianBulu"
+      },
+      {
+        "id": "d",
+        "teks": "45",
+        "skor": 0,
+        "pengecoh_id": "tertukarBagianBulu"
+      },
+      {
+        "id": "e",
+        "teks": "5",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Jumlah bulu melambangkan tanggal proklamasi 17-8-1945: tiap sayap 17, ekor 8, pangkal ekor 19, leher 45.",
+    "cara_cepat": "Urutan dari atas ke bawah tidak penting; cukup ingat: sayap 17, ekor 8, pangkal ekor 19, leher 45.",
+    "jebakan": "Semua angka 17, 8, dan 45 benar untuk bagian lain, sehingga mudah tertukar.",
+    "rujukan": "UU No. 24 Tahun 2009 Bab IV tentang Lambang Negara (Pasal 46–48); PP No. 66 Tahun 1951 tentang Lambang Negara",
+    "waktu_target_detik": 25
+  },
+  {
+    "id": "TWK-PAN-0013",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "Sumber hukum",
+    "model_id": "TWK-PAN-03",
+    "tingkat": "sedang",
+    "teks": "Berdasarkan UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan, Pancasila berkedudukan sebagai …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Sumber segala sumber hukum negara",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Hukum dasar tertulis dalam peraturan perundang-undangan",
+        "skor": 0,
+        "pengecoh_id": "tertukarUud"
+      },
+      {
+        "id": "c",
+        "teks": "Peraturan perundang-undangan tertinggi",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "Sumber hukum tidak tertulis",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Dasar pembentukan Ketetapan MPR saja",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Pasal 2 UU No. 12 Tahun 2011: \"Pancasila merupakan sumber segala sumber hukum negara.\" Adapun UUD NRI 1945 adalah hukum dasar dalam peraturan perundang-undangan (Pasal 3 ayat (1)).",
+    "cara_cepat": "Pancasila = sumber segala sumber hukum; UUD = hukum dasar.",
+    "jebakan": "Opsi \"hukum dasar\" adalah kedudukan UUD 1945, bukan Pancasila.",
+    "rujukan": "UU No. 12 Tahun 2011 Pasal 2 dan Pasal 3 ayat (1)",
+    "waktu_target_detik": 30
+  },
+  {
+    "id": "TWK-PAN-0014",
+    "versi": 1,
+    "subtes": "TWK",
+    "topik": "Pilar Negara",
+    "subtopik": "Sumber hukum",
+    "model_id": "TWK-PAN-03",
+    "tingkat": "sulit",
+    "teks": "Berdasarkan Pasal 7 ayat (1) UU No. 12 Tahun 2011, jenis peraturan yang berada tepat di bawah UUD NRI 1945 adalah …",
+    "opsi": [
+      {
+        "id": "a",
+        "teks": "Ketetapan Majelis Permusyawaratan Rakyat",
+        "skor": 5
+      },
+      {
+        "id": "b",
+        "teks": "Undang-Undang/Peraturan Pemerintah Pengganti Undang-Undang",
+        "skor": 0,
+        "pengecoh_id": "lupaTapMpr"
+      },
+      {
+        "id": "c",
+        "teks": "Peraturan Pemerintah",
+        "skor": 0
+      },
+      {
+        "id": "d",
+        "teks": "Peraturan Presiden",
+        "skor": 0
+      },
+      {
+        "id": "e",
+        "teks": "Peraturan Daerah Provinsi",
+        "skor": 0
+      }
+    ],
+    "pembahasan": "Hierarki menurut Pasal 7 ayat (1) UU 12/2011: UUD NRI 1945 → Ketetapan MPR → UU/Perppu → Peraturan Pemerintah → Peraturan Presiden → Perda Provinsi → Perda Kabupaten/Kota.",
+    "cara_cepat": "Ingat urutan: UUD – Tap MPR – UU/Perppu – PP – Perpres – Perda Prov – Perda Kab/Kota.",
+    "jebakan": "UU 10/2004 (aturan lama) tidak memuat Tap MPR, sehingga banyak yang langsung menyebut UU/Perppu.",
+    "rujukan": "UU No. 12 Tahun 2011 Pasal 7 ayat (1)",
+    "waktu_target_detik": 35,
+    "kata_kunci": [
+      "tepat di bawah"
+    ]
+  }
+]

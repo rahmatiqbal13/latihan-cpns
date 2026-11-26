@@ -1,26 +1,92 @@
 @import "tailwindcss";
 
+/*
+  Arah visual: "Lembar Jawaban".
+  Kertas hangat, tinta gelap, satu aksen biru pulpen. Opsi jawaban = bulatan LJK.
+  Hijau/merah/kuning hanya untuk status (benar/salah/ragu), tidak pernah untuk dekorasi.
+*/
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --background: #f5f4ef;       /* kertas */
+  --surface: #fffefb;          /* lembar */
+  --surface-2: #efeee8;        /* blok sekunder, kolom isian */
+  --foreground: #18191b;       /* tinta */
+  --muted: #5f605b;            /* 5.9:1 di kertas */
+  --line: #e1dfd7;
+  --line-strong: #cdcbc1;
+  --accent: #1d3f7c;           /* biru pulpen, 9.6:1 di putih */
+  --accent-hover: #17336a;
+  --accent-soft: #e7edf7;
+  --success: #1f6b3d;
+  --success-soft: #e8f3ec;
+  --danger: #a3261c;
+  --danger-soft: #fbecea;
+  --warn: #8a5a00;
+  --warn-soft: #fbf1dc;
+
+  --shadow-card: 0 1px 0 rgb(24 25 27 / 0.03), 0 1px 2px rgb(60 52 30 / 0.05), 0 8px 24px -16px rgb(60 52 30 / 0.18);
+  --shadow-raise: 0 1px 0 rgb(24 25 27 / 0.04), 0 2px 6px rgb(60 52 30 / 0.08), 0 18px 40px -20px rgb(60 52 30 / 0.28);
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
   --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --shadow-card: var(--shadow-card);
+  --shadow-raise: var(--shadow-raise);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+
+.tabular { font-variant-numeric: tabular-nums; }
+
+/* Fokus keyboard yang jelas, tidak muncul saat klik mouse. */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Umpan balik tekan: halus, bisa diinterupsi. */
+:where(button, a[data-press]) {
+  transition-property: scale, background-color, border-color, color, box-shadow, opacity;
+  transition-duration: 160ms;
+  transition-timing-function: var(--ease-out);
+}
+:where(button:not(:disabled), a[data-press]):active { scale: 0.97; }
+
+::selection { background: var(--accent-soft); color: var(--accent); }
+
+/* Elemen yang dianimasikan GSAP saat masuk: tetap terlihat bila JS mati. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
