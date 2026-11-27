@@ -24,9 +24,12 @@ export function Reveal({
   const ref = useRef<HTMLDivElement>(null);
   useGSAP(
     () => {
+      // Tidak semua halaman punya elemen [data-reveal]; lewati agar GSAP tidak memberi peringatan.
+      const targets = ref.current?.querySelectorAll("[data-reveal]");
+      if (!targets?.length) return;
       const mm = gsap.matchMedia();
       mm.add("(prefers-reduced-motion: no-preference)", () => {
-        gsap.from("[data-reveal]", {
+        gsap.from(targets, {
           y: 14,
           autoAlpha: 0,
           duration: 0.55,
