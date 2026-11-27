@@ -1,0 +1,1087 @@
+[
+ {
+  "id": "TIU-ANA-0001",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi verbal",
+  "model_id": "VER-ANA-01",
+  "tingkat": "mudah",
+  "teks": "PENA : MENULIS = GUNTING : …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "MEMOTONG",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "PENJAHIT",
+    "skor": 0,
+    "pengecoh_id": "hubunganBeda"
+   },
+   {
+    "id": "c",
+    "teks": "KAIN",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "KERTAS",
+    "skor": 0,
+    "pengecoh_id": "hubunganBeda"
+   },
+   {
+    "id": "e",
+    "teks": "TAJAM",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Hubungan: pena adalah alat untuk menulis. Gunting adalah alat untuk memotong.",
+  "cara_cepat": "Buat kalimat: 'A adalah alat untuk B', lalu isi dengan gunting (±10 detik).",
+  "jebakan": "Kertas, kain, dan penjahit berkaitan dengan gunting, tetapi hubungannya objek atau pelaku, bukan fungsi alat.",
+  "waktu_target_detik": 25
+ },
+ {
+  "id": "TIU-ANA-0002",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi verbal",
+  "model_id": "VER-ANA-01",
+  "tingkat": "mudah",
+  "teks": "DOKTER : RUMAH SAKIT = GURU : …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "BUKU",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "SEKOLAH",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "PAPAN TULIS",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "MURID",
+    "skor": 0,
+    "pengecoh_id": "hubunganBeda"
+   },
+   {
+    "id": "e",
+    "teks": "MENGAJAR",
+    "skor": 0,
+    "pengecoh_id": "hubunganBeda"
+   }
+  ],
+  "pembahasan": "Hubungan: dokter bekerja di rumah sakit (profesi → tempat kerja). Guru bekerja di sekolah.",
+  "cara_cepat": "Kalimat uji: 'A bekerja di B' (±10 detik).",
+  "jebakan": "Murid adalah pihak yang dilayani dan mengajar adalah kegiatannya; keduanya bukan tempat kerja.",
+  "waktu_target_detik": 25
+ },
+ {
+  "id": "TIU-ANA-0003",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi verbal",
+  "model_id": "VER-ANA-01",
+  "tingkat": "sedang",
+  "teks": "BENANG : KAIN = …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "kayu : meja",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "meja : kayu",
+    "skor": 0,
+    "pengecoh_id": "urutanTerbalik"
+   },
+   {
+    "id": "c",
+    "teks": "jarum : benang",
+    "skor": 0,
+    "pengecoh_id": "hubunganBeda"
+   },
+   {
+    "id": "d",
+    "teks": "meja : ruang makan",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "tukang : meja",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Hubungan: benang adalah bahan untuk membuat kain (bahan → hasil). Kayu adalah bahan untuk membuat meja.",
+  "cara_cepat": "Kalimat uji 'A adalah bahan untuk membuat B', cek urutan (±15 detik).",
+  "jebakan": "'meja : kayu' memakai hubungan yang sama tetapi urutannya terbalik (hasil → bahan).",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TIU-ANA-0004",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi verbal",
+  "model_id": "VER-ANA-01",
+  "tingkat": "sedang",
+  "teks": "PANAS : DINGIN = …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "air : es",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "hangat : panas",
+    "skor": 0,
+    "pengecoh_id": "hubunganBeda"
+   },
+   {
+    "id": "c",
+    "teks": "siang : sore",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "terang : gelap",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "terang : lampu",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Hubungan: panas dan dingin adalah antonim (berlawanan makna). Terang dan gelap juga antonim.",
+  "cara_cepat": "Tentukan jenis hubungan (antonim), lalu cari pasangan berlawanan penuh (±10 detik).",
+  "jebakan": "Hangat dan panas hanya bertingkat (gradasi), bukan berlawanan. Siang dan sore berurutan, bukan berlawanan.",
+  "waktu_target_detik": 30
+ },
+ {
+  "id": "TIU-ANA-0005",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi verbal",
+  "model_id": "VER-ANA-01",
+  "tingkat": "sedang",
+  "teks": "RODA : MOBIL = …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "bensin : mobil",
+    "skor": 0,
+    "pengecoh_id": "hubunganBeda"
+   },
+   {
+    "id": "b",
+    "teks": "pohon : daun",
+    "skor": 0,
+    "pengecoh_id": "urutanTerbalik"
+   },
+   {
+    "id": "c",
+    "teks": "daun : pohon",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "mobil : jalan",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "sopir : mobil",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Hubungan: roda adalah bagian dari mobil (bagian → keseluruhan). Daun adalah bagian dari pohon.",
+  "cara_cepat": "Kalimat uji 'A adalah bagian dari B' (±15 detik).",
+  "jebakan": "'pohon : daun' hubungannya sama tetapi terbalik. Bensin adalah bahan bakar, bukan bagian mobil.",
+  "waktu_target_detik": 30
+ },
+ {
+  "id": "TIU-ANA-0006",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi verbal",
+  "model_id": "VER-ANA-01",
+  "tingkat": "sulit",
+  "teks": "KEMARAU : KEKERINGAN = …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "awan : langit",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "petani : sawah",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "hujan deras : banjir",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "banjir : hujan deras",
+    "skor": 0,
+    "pengecoh_id": "urutanTerbalik"
+   },
+   {
+    "id": "e",
+    "teks": "musim : tahun",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Hubungan: kemarau menyebabkan kekeringan (sebab → akibat). Hujan deras menyebabkan banjir.",
+  "cara_cepat": "Kalimat uji 'A menyebabkan B', perhatikan arah sebab-akibat (±15 detik).",
+  "jebakan": "'banjir : hujan deras' memakai pasangan yang benar tetapi arahnya akibat → sebab.",
+  "waktu_target_detik": 40
+ },
+ {
+  "id": "TIU-ANA-0007",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi verbal",
+  "model_id": "VER-ANA-02",
+  "tingkat": "sulit",
+  "teks": "Pernyataan \"Karena rajin menabung, Sinta dapat membeli laptop sendiri\" memiliki pola yang sama dengan …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Sinta membeli laptop meskipun tidak pernah menabung",
+    "skor": 0,
+    "pengecoh_id": "polaBeda"
+   },
+   {
+    "id": "b",
+    "teks": "Raka lolos seleksi tim nasional sehingga ia makin tekun berlatih",
+    "skor": 0,
+    "pengecoh_id": "urutanTerbalik"
+   },
+   {
+    "id": "c",
+    "teks": "Sinta menabung lagi karena laptopnya rusak",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Karena tekun berlatih, Raka lolos seleksi tim nasional",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Karena hujan deras, Raka tidak dapat berlatih",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Pola pernyataan: usaha pribadi yang konsisten (sebab) menghasilkan pencapaian (akibat). Opsi 'tekun berlatih → lolos seleksi' memiliki pola usaha → hasil yang sama.",
+  "cara_cepat": "Rumuskan pola: [usaha] → [hasil baik]. Uji setiap opsi apakah sebabnya usaha pribadi dan akibatnya pencapaian (±25 detik).",
+  "jebakan": "Opsi hujan juga sebab-akibat, tetapi sebabnya kejadian luar dan akibatnya kegagalan. Opsi 'lolos sehingga tekun' membalik urutan.",
+  "waktu_target_detik": 50
+ },
+ {
+  "id": "TIU-ANA-0008",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi verbal",
+  "model_id": "VER-ANA-02",
+  "tingkat": "sedang",
+  "teks": "Pernyataan \"Meskipun gajinya kecil, Pak Darto tetap bersedekah setiap bulan\" memiliki pola yang sama dengan …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Meskipun lelah setelah lembur, Rina tetap mengantar ibunya ke pasar",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Karena gajinya besar, Pak Darto bersedekah setiap bulan",
+    "skor": 0,
+    "pengecoh_id": "polaBeda"
+   },
+   {
+    "id": "c",
+    "teks": "Pak Darto bersedekah agar rezekinya bertambah",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Jika gajinya naik, Pak Darto akan bersedekah",
+    "skor": 0,
+    "pengecoh_id": "polaBeda"
+   },
+   {
+    "id": "e",
+    "teks": "Rina lelah sehingga tidak mengantar ibunya ke pasar",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Pola pernyataan: kondisi yang tidak mendukung (gaji kecil), tetapi tindakan baik tetap dilakukan (hubungan konsesif, ditandai 'meskipun … tetap'). Opsi Rina memiliki pola yang sama.",
+  "cara_cepat": "Cari kata penanda 'meskipun … tetap' atau padanannya di opsi (±15 detik).",
+  "jebakan": "Opsi lain tetap tentang Pak Darto atau Rina, tetapi polanya sebab-akibat, syarat, atau tujuan.",
+  "kata_kunci": [
+   "meskipun"
+  ],
+  "waktu_target_detik": 40
+ },
+ {
+  "id": "TIU-ANA-0009",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi verbal",
+  "model_id": "VER-ANA-02",
+  "tingkat": "sedang",
+  "teks": "Pernyataan \"Ayah memperbaiki genteng yang bocor agar rumah tidak kebanjiran saat hujan\" memiliki pola yang sama dengan …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Ibu membeli tudung saji baru di pasar",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Ibu menutup makanan dengan tudung saji agar tidak dihinggapi lalat",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "Lalat hinggap karena makanan tidak ditutup",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Ayah memperbaiki genteng setelah rumah kebanjiran",
+    "skor": 0,
+    "pengecoh_id": "polaBeda"
+   },
+   {
+    "id": "e",
+    "teks": "Rumah kebanjiran karena genteng bocor",
+    "skor": 0,
+    "pengecoh_id": "polaBeda"
+   }
+  ],
+  "pembahasan": "Pola pernyataan: tindakan pencegahan dilakukan sebelum masalah terjadi agar masalah itu tidak terjadi (tindakan → tujuan mencegah). Menutup makanan agar tidak dihinggapi lalat memiliki pola yang sama.",
+  "cara_cepat": "Rumuskan: [tindakan sekarang] agar [masalah] tidak terjadi (±15 detik).",
+  "jebakan": "'Memperbaiki setelah kebanjiran' adalah perbaikan sesudah kejadian, bukan pencegahan.",
+  "waktu_target_detik": 40
+ },
+ {
+  "id": "TIU-SIL-0001",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Silogisme",
+  "model_id": "VER-SIL-01",
+  "tingkat": "mudah",
+  "teks": "Semua pegawai Dinas X wajib mengikuti apel pagi.\nRudi adalah pegawai Dinas X.\nSimpulan yang tepat adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Semua yang mengikuti apel pagi adalah pegawai Dinas X",
+    "skor": 0,
+    "pengecoh_id": "konversiSemua"
+   },
+   {
+    "id": "b",
+    "teks": "Rudi kadang-kadang mengikuti apel pagi",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Rudi wajib mengikuti apel pagi",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "Rudi tidak wajib mengikuti apel pagi",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Tidak dapat ditarik simpulan yang pasti",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Rudi termasuk himpunan pegawai Dinas X, dan semua anggota himpunan itu wajib apel. Maka Rudi wajib mengikuti apel pagi.",
+  "cara_cepat": "Semua A adalah B; x adalah A → x adalah B (±10 detik).",
+  "jebakan": "'Semua yang apel adalah pegawai Dinas X' membalik premis; orang dari dinas lain bisa saja ikut apel.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TIU-SIL-0002",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Silogisme",
+  "model_id": "VER-SIL-01",
+  "tingkat": "sedang",
+  "teks": "Semua perawat adalah tenaga kesehatan.\nSebagian tenaga kesehatan bekerja di puskesmas.\nSimpulan yang tepat adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Tidak ada perawat yang bekerja di puskesmas",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Sebagian perawat bekerja di puskesmas",
+    "skor": 0,
+    "pengecoh_id": "sebagianKeliru"
+   },
+   {
+    "id": "c",
+    "teks": "Semua perawat bekerja di puskesmas",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Tidak dapat ditarik simpulan yang pasti tentang perawat yang bekerja di puskesmas",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Semua yang bekerja di puskesmas adalah perawat",
+    "skor": 0,
+    "pengecoh_id": "konversiSemua"
+   }
+  ],
+  "pembahasan": "Tenaga kesehatan yang bekerja di puskesmas bisa saja bukan perawat (misalnya bidan atau dokter). Karena 'sebagian tenaga kesehatan' tidak pasti mencakup perawat, tidak ada simpulan pasti tentang perawat.",
+  "cara_cepat": "Gambar Venn: lingkaran perawat di dalam tenaga kesehatan; lingkaran puskesmas cukup memotong tenaga kesehatan tanpa menyentuh perawat. Jika bisa digambar begitu, tidak ada simpulan (±25 detik).",
+  "jebakan": "'Sebagian perawat bekerja di puskesmas' terdengar wajar, tetapi tidak pasti benar berdasarkan premis.",
+  "waktu_target_detik": 50
+ },
+ {
+  "id": "TIU-SIL-0003",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Silogisme",
+  "model_id": "VER-SIL-01",
+  "tingkat": "sedang",
+  "teks": "Tidak ada pegawai yang malas mendapat promosi.\nSebagian pegawai divisi A malas.\nSimpulan yang tepat adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Semua pegawai yang tidak mendapat promosi adalah pegawai malas",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Sebagian pegawai divisi A mendapat promosi",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Semua pegawai divisi A tidak mendapat promosi",
+    "skor": 0,
+    "pengecoh_id": "semuaDariSebagian"
+   },
+   {
+    "id": "d",
+    "teks": "Sebagian pegawai divisi A tidak mendapat promosi",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Tidak ada pegawai divisi A yang mendapat promosi",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Pegawai divisi A yang malas pasti tidak mendapat promosi. Karena yang malas hanya sebagian, simpulannya: sebagian pegawai divisi A tidak mendapat promosi.",
+  "cara_cepat": "Tidak ada M adalah P; sebagian S adalah M → sebagian S bukan P (±20 detik).",
+  "jebakan": "Premis 'sebagian' hanya menghasilkan simpulan 'sebagian'; opsi 'semua' dan 'tidak ada' terlalu kuat.",
+  "waktu_target_detik": 45
+ },
+ {
+  "id": "TIU-SIL-0004",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Silogisme",
+  "model_id": "VER-SIL-01",
+  "tingkat": "sulit",
+  "teks": "Semua anggota tim inti adalah pemain senior.\nSemua pemain senior telah mengikuti pelatihan khusus.\nTidak ada peserta pelatihan khusus yang berusia di bawah 20 tahun.\nSimpulan yang tepat adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Semua pemain berusia 20 tahun ke atas adalah anggota tim inti",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Tidak ada anggota tim inti yang berusia di bawah 20 tahun",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "Sebagian anggota tim inti berusia di bawah 20 tahun",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Semua peserta pelatihan khusus adalah anggota tim inti",
+    "skor": 0,
+    "pengecoh_id": "konversiSemua"
+   },
+   {
+    "id": "e",
+    "teks": "Sebagian pemain senior berusia di bawah 20 tahun",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Rantai: tim inti ⊂ pemain senior ⊂ peserta pelatihan khusus, dan peserta pelatihan khusus tidak ada yang di bawah 20 tahun. Maka tidak ada anggota tim inti yang berusia di bawah 20 tahun.",
+  "cara_cepat": "Rangkai himpunan dari yang terkecil: tim inti → senior → pelatihan → bukan < 20 tahun (±20 detik).",
+  "jebakan": "Opsi 'semua peserta pelatihan adalah tim inti' membalik arah himpunan.",
+  "waktu_target_detik": 55
+ },
+ {
+  "id": "TIU-SIL-0005",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Silogisme",
+  "model_id": "VER-SIL-02",
+  "tingkat": "mudah",
+  "teks": "Jika hujan turun, halaman kantor tergenang.\nHari ini hujan turun.\nSimpulan yang tepat adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Halaman kantor tergenang karena saluran tersumbat",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Besok halaman kantor tergenang",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Tidak dapat ditarik simpulan yang pasti",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Hari ini halaman kantor tergenang",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Hari ini halaman kantor tidak tergenang",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Modus ponens: jika p maka q; p terjadi → q terjadi. Hujan turun, maka halaman tergenang.",
+  "cara_cepat": "p → q, p ✓ → q ✓ (±10 detik).",
+  "jebakan": "Opsi 'saluran tersumbat' menambah alasan yang tidak ada di premis.",
+  "waktu_target_detik": 30
+ },
+ {
+  "id": "TIU-SIL-0006",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Silogisme",
+  "model_id": "VER-SIL-02",
+  "tingkat": "sedang",
+  "teks": "Jika Dina lulus ujian, ia mendapat beasiswa.\nDina tidak mendapat beasiswa.\nSimpulan yang tepat adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Dina lulus ujian",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Tidak dapat ditarik simpulan yang pasti",
+    "skor": 0,
+    "pengecoh_id": "tollensDiragukan"
+   },
+   {
+    "id": "c",
+    "teks": "Dina mendapat beasiswa dari lembaga lain",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Dina tidak mengikuti ujian",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Dina tidak lulus ujian",
+    "skor": 5
+   }
+  ],
+  "pembahasan": "Modus tollens: jika p maka q; q tidak terjadi → p tidak terjadi. Karena Dina tidak mendapat beasiswa, Dina tidak lulus ujian.",
+  "cara_cepat": "p → q, q ✗ → p ✗ (±15 detik).",
+  "jebakan": "Banyak orang ragu dan memilih 'tidak dapat disimpulkan', padahal tollens selalu sah. 'Tidak mengikuti ujian' terlalu jauh: yang pasti hanya tidak lulus.",
+  "waktu_target_detik": 40
+ },
+ {
+  "id": "TIU-SIL-0007",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Silogisme",
+  "model_id": "VER-SIL-02",
+  "tingkat": "sedang",
+  "teks": "Jika lampu indikator menyala merah, mesin sedang terlalu panas.\nMesin sedang terlalu panas.\nSimpulan yang tepat adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Mesin harus segera dimatikan",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Tidak dapat ditarik simpulan yang pasti tentang lampu indikator",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "Lampu indikator tidak menyala merah",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Lampu indikator rusak",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Lampu indikator menyala merah",
+    "skor": 0,
+    "pengecoh_id": "menegaskanKonsekuen"
+   }
+  ],
+  "pembahasan": "Premis hanya menyatakan: lampu merah → mesin panas. Mesin panas bisa terjadi tanpa lampu merah (misalnya lampunya mati). Menegaskan konsekuen (q, maka p) tidak sah.",
+  "cara_cepat": "p → q, q ✓ → tidak ada simpulan tentang p (±15 detik).",
+  "jebakan": "'Lampu indikator menyala merah' adalah kesalahan menegaskan konsekuen yang paling sering dipilih.",
+  "waktu_target_detik": 45
+ },
+ {
+  "id": "TIU-SIL-0008",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Silogisme",
+  "model_id": "VER-SIL-02",
+  "tingkat": "sulit",
+  "teks": "Jika anggaran disetujui, proyek dimulai bulan depan.\nJika proyek dimulai bulan depan, tim baru direkrut.\nTim baru tidak direkrut.\nSimpulan yang tepat adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Anggaran tidak disetujui",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Proyek dimulai bulan depan",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Anggaran disetujui, tetapi proyek ditunda",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Proyek dikerjakan oleh tim lama",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Tidak dapat ditarik simpulan yang pasti tentang anggaran",
+    "skor": 0,
+    "pengecoh_id": "tollensDiragukan"
+   }
+  ],
+  "pembahasan": "Rantai: anggaran disetujui → proyek dimulai → tim direkrut. Tim tidak direkrut → proyek tidak dimulai bulan depan → anggaran tidak disetujui (tollens dua kali).",
+  "cara_cepat": "Gabungkan dulu p → q → r menjadi p → r, lalu r ✗ → p ✗ (±20 detik).",
+  "jebakan": "'Anggaran disetujui tetapi proyek ditunda' bertentangan dengan premis pertama.",
+  "waktu_target_detik": 55
+ },
+ {
+  "id": "TIU-ANL-0001",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analitis",
+  "model_id": "VER-ANL-01",
+  "tingkat": "sedang",
+  "teks": "Lima pegawai (A, B, C, D, E) duduk berderet di kursi 1–5 dari kiri ke kanan.\n• B duduk di kursi 3.\n• A duduk tepat di sebelah kiri B.\n• E tidak duduk di kursi paling ujung.\n• D duduk di sebelah kanan C.\nPegawai yang duduk di kursi paling kanan adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "B",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "A",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "E",
+    "skor": 0,
+    "pengecoh_id": "tidakDiuji"
+   },
+   {
+    "id": "d",
+    "teks": "D",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "C",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "B = 3, A = 2. Sisa kursi 1, 4, 5. E tidak di ujung → E = 4. C dan D di kursi 1 dan 5 dengan D di kanan C → C = 1, D = 5. Susunan: C, A, B, E, D.",
+  "cara_cepat": "1) Isi yang pasti (B, A). 2) Isi E dari syarat 'tidak di ujung'. 3) Sisa dua kursi untuk C dan D (±40 detik).",
+  "jebakan": "'D di sebelah kanan C' tidak berarti tepat bersebelahan; cukup posisinya lebih kanan.",
+  "kata_kunci": [
+   "tepat di sebelah kiri",
+   "tidak"
+  ],
+  "waktu_target_detik": 75
+ },
+ {
+  "id": "TIU-ANL-0002",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analitis",
+  "model_id": "VER-ANL-01",
+  "tingkat": "mudah",
+  "teks": "Rina lebih tinggi daripada Sari. Tono lebih pendek daripada Sari. Umar lebih tinggi daripada Rina. Vina lebih pendek daripada Tono.\nOrang yang tertinggi ketiga adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Tono",
+    "skor": 0,
+    "pengecoh_id": "salahHitungUrutan"
+   },
+   {
+    "id": "b",
+    "teks": "Rina",
+    "skor": 0,
+    "pengecoh_id": "salahHitungUrutan"
+   },
+   {
+    "id": "c",
+    "teks": "Sari",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "Umar",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Vina",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Urutan dari tertinggi: Umar > Rina > Sari > Tono > Vina. Tertinggi ketiga adalah Sari.",
+  "cara_cepat": "Tulis satu garis: U > R > S > T > V, lalu hitung dari kiri (±20 detik).",
+  "jebakan": "Menghitung dari yang terpendek akan memberi Sari juga, tetapi mudah tergelincir ke Rina atau Tono bila garis tidak ditulis.",
+  "waktu_target_detik": 45
+ },
+ {
+  "id": "TIU-ANL-0003",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analitis",
+  "model_id": "VER-ANL-01",
+  "tingkat": "sulit",
+  "teks": "Lima orang (P, Q, R, S, T) mengantre di satu loket.\n• P berada di depan Q.\n• R berada tepat di belakang S.\n• T berada di urutan ketiga.\n• Q tidak berada di urutan terakhir.\nPernyataan berikut yang pasti benar adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "P berada tepat di depan T",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "T berada tepat di depan R",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Q berada tepat di depan S",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "S berada di urutan pertama",
+    "skor": 0,
+    "pengecoh_id": "satuSusunan"
+   },
+   {
+    "id": "e",
+    "teks": "R berada di urutan terakhir",
+    "skor": 5
+   }
+  ],
+  "pembahasan": "T = 3. Pasangan S-R harus berurutan: (1, 2) atau (4, 5). Jika S = 1, R = 2, maka P dan Q di 4 dan 5 dengan Q terakhir, padahal Q tidak boleh terakhir. Jadi S = 4, R = 5, P = 1, Q = 2. Susunan: P, Q, T, S, R.",
+  "cara_cepat": "Uji pasangan S-R di dua kemungkinan tempat; coret yang membuat Q terakhir (±50 detik).",
+  "jebakan": "Kemungkinan S = 1 tampak sah sampai syarat Q diperiksa; jangan berhenti sebelum semua syarat diuji.",
+  "kata_kunci": [
+   "tepat di belakang",
+   "pasti benar"
+  ],
+  "waktu_target_detik": 100
+ },
+ {
+  "id": "TIU-ANL-0004",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analitis",
+  "model_id": "VER-ANL-01",
+  "tingkat": "mudah",
+  "teks": "Empat divisi (A, B, C, D) mengadakan rapat pada empat hari berurutan, satu divisi per hari.\n• Divisi D rapat paling awal.\n• Divisi A rapat sebelum divisi B.\n• Divisi C rapat setelah divisi B.\nDivisi yang rapat pada hari ketiga adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "A",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "C",
+    "skor": 0,
+    "pengecoh_id": "salahHitungUrutan"
+   },
+   {
+    "id": "c",
+    "teks": "B",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "Tidak dapat ditentukan",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "D",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "D pertama. A sebelum B dan B sebelum C, maka urutannya D, A, B, C. Hari ketiga adalah divisi B.",
+  "cara_cepat": "Tulis rantai A < B < C, letakkan D di depan (±20 detik).",
+  "jebakan": "C adalah divisi terakhir; memilih C berarti salah menghitung posisi.",
+  "waktu_target_detik": 45
+ },
+ {
+  "id": "TIU-ANL-0005",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analitis",
+  "model_id": "VER-ANL-02",
+  "tingkat": "sedang",
+  "teks": "Lima pegawai (F, G, H, J, K) mendapat jadwal piket Senin–Jumat, satu orang per hari.\n• G piket hari Rabu.\n• F piket sehari sebelum H.\n• K tidak piket hari Senin maupun Jumat.\n• J piket setelah G.\nPegawai yang piket hari Kamis adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "J",
+    "skor": 0,
+    "pengecoh_id": "satuSusunan"
+   },
+   {
+    "id": "b",
+    "teks": "K",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "H",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "G",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "F",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "G = Rabu. J setelah G → Kamis atau Jumat. F-H berurutan: Senin-Selasa atau Kamis-Jumat. Jika F-H Kamis-Jumat, J tidak punya tempat. Jadi F = Senin, H = Selasa. K tidak Jumat → K = Kamis, J = Jumat.",
+  "cara_cepat": "Tempatkan pasangan F-H dulu karena paling mengikat, lalu K, lalu J (±45 detik).",
+  "jebakan": "J memang piket setelah Rabu, tetapi syarat K memaksanya ke Jumat.",
+  "kata_kunci": [
+   "sehari sebelum",
+   "tidak"
+  ],
+  "waktu_target_detik": 90
+ },
+ {
+  "id": "TIU-ANL-0006",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analitis",
+  "model_id": "VER-ANL-02",
+  "tingkat": "sulit",
+  "teks": "Enam pegawai (L, M, N, O, P, Q) dibagi ke Tim 1 dan Tim 2, masing-masing tepat tiga orang.\n• L dan M tidak boleh satu tim.\n• N harus satu tim dengan O.\n• P berada di Tim 2.\n• Jika L berada di Tim 1, maka Q juga berada di Tim 1.\nJika N berada di Tim 1, anggota Tim 2 adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "M, N, dan O",
+    "skor": 0,
+    "pengecoh_id": "timTertukar"
+   },
+   {
+    "id": "b",
+    "teks": "L, P, dan Q",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "L, O, dan P",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "L, M, dan P",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "M, P, dan Q",
+    "skor": 0,
+    "pengecoh_id": "syaratTerlewat"
+   }
+  ],
+  "pembahasan": "N dan O di Tim 1, jadi Tim 1 tinggal satu tempat untuk L atau M (keduanya harus terpisah). Jika L di Tim 1, Q harus ikut sehingga Tim 1 berisi 4 orang, tidak mungkin. Maka M di Tim 1 dan L di Tim 2. Tim 1 = M, N, O; Tim 2 = L, P, Q.",
+  "cara_cepat": "Hitung kapasitas tim: syarat 'jika L di Tim 1 maka Q juga' melanggar batas tiga orang (±50 detik).",
+  "jebakan": "'M, N, dan O' adalah anggota Tim 1, bukan Tim 2. 'M, P, Q' muncul bila syarat L-M terlewat.",
+  "kata_kunci": [
+   "tepat tiga",
+   "jika"
+  ],
+  "waktu_target_detik": 110
+ },
+ {
+  "id": "TIU-ANL-0007",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analitis",
+  "model_id": "VER-ANL-02",
+  "tingkat": "sedang",
+  "teks": "Empat materi pelatihan (W, X, Y, Z) dijadwalkan pada sesi 1–4, satu materi per sesi.\n• X dijadwalkan sebelum Y.\n• Z berada di sesi 2.\n• W tidak berada di sesi 1.\nPernyataan berikut yang pasti benar adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "W berada di sesi 3",
+    "skor": 0,
+    "pengecoh_id": "satuSusunan"
+   },
+   {
+    "id": "b",
+    "teks": "W berada sebelum X",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Y berada sebelum Z",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "X berada di sesi 1",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Y berada di sesi 4",
+    "skor": 0,
+    "pengecoh_id": "satuSusunan"
+   }
+  ],
+  "pembahasan": "Z = 2. Sesi 1 tidak boleh W dan tidak boleh Y (Y harus setelah X), jadi X = 1. Sisa sesi 3 dan 4 untuk W dan Y dalam urutan apa pun. Yang pasti hanya X di sesi 1.",
+  "cara_cepat": "Cari siapa yang mungkin di sesi 1; jika hanya satu, itulah yang pasti (±35 detik).",
+  "jebakan": "'Y di sesi 4' dan 'W di sesi 3' memang mungkin, tetapi tidak pasti; ada susunan lain yang sah.",
+  "kata_kunci": [
+   "pasti benar"
+  ],
+  "waktu_target_detik": 80
+ },
+ {
+  "id": "TIU-ANL-0008",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analitis",
+  "model_id": "VER-ANL-02",
+  "tingkat": "mudah",
+  "teks": "Ani, Bayu, dan Citra memakai tiga ruang rapat berbeda: Melati, Mawar, dan Anggrek.\n• Ani tidak memakai ruang Melati.\n• Bayu memakai ruang Anggrek.\nRuang yang dipakai Citra adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Anggrek",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Melati atau Mawar",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Mawar",
+    "skor": 0,
+    "pengecoh_id": "syaratTerlewat"
+   },
+   {
+    "id": "d",
+    "teks": "Melati",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Tidak dapat ditentukan",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Bayu = Anggrek. Ani tidak di Melati dan Anggrek sudah dipakai, jadi Ani = Mawar. Citra mendapat ruang tersisa, Melati.",
+  "cara_cepat": "Isi yang pasti (Bayu), lalu Ani, sisanya Citra (±15 detik).",
+  "jebakan": "Memilih Mawar berarti syarat Ani belum dipakai.",
+  "kata_kunci": [
+   "tidak"
+  ],
+  "waktu_target_detik": 40
+ }
+]

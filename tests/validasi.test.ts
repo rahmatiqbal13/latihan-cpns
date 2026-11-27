@@ -4,8 +4,8 @@ import { QuestionZ } from "@/lib/schema";
 import models from "@content/model-soal.json";
 import paket from "@content/paket.json";
 import blueprint from "@content/blueprint.json";
+import { FILE_SOAL } from "@content/soal";
 import twk from "@content/soal/paket-1-twk.json";
-import tiu from "@content/soal/paket-4-tiu-numerik.json";
 import type { z } from "zod";
 
 type Q = z.infer<typeof QuestionZ>;
@@ -22,10 +22,7 @@ describe("konten nyata", () => {
   it("semua file konten lolos", () => {
     const r = validasiSemua({
       models: models as never,
-      soal: [
-        { file: "twk", items: twk as Q[] },
-        { file: "tiu", items: tiu as Q[] },
-      ],
+      soal: Object.entries(FILE_SOAL).map(([file, items]) => ({ file, items: items as Q[] })),
       paket: paket as never,
       blueprint: blueprint as never,
     });

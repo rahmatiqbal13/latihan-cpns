@@ -1,63 +1,621 @@
 [
-  { "id": "TWK-PAN-01", "subtes": "TWK", "aspek": "Pilar Negara", "nama": "Sejarah perumusan Pancasila (BPUPKI, Panitia Sembilan, PPKI)", "sumber": "FR",
+  {
+    "id": "TWK-PAN-01",
+    "subtes": "TWK",
+    "aspek": "Pilar Negara",
+    "nama": "Sejarah perumusan Pancasila (BPUPKI, Panitia Sembilan, PPKI)",
+    "sumber": "FR",
     "cara_cepat_inti": "Hafalkan garis waktu: 29 Mei–1 Juni 1945 sidang I BPUPKI → 22 Juni Piagam Jakarta → 10–17 Juli sidang II BPUPKI → 18 Agustus PPKI mengesahkan UUD 1945. BPUPKI merumuskan, PPKI mengesahkan.",
-    "jebakan_umum": ["Tertukar BPUPKI (merumuskan) dan PPKI (mengesahkan)", "Tertukar tanggal pidato Yamin, Soepomo, Soekarno"], "punya_generator": false },
-  { "id": "TWK-PAN-02", "subtes": "TWK", "aspek": "Pilar Negara", "nama": "Nilai dan pengamalan sila Pancasila", "sumber": "R",
+    "jebakan_umum": [
+      "Tertukar BPUPKI (merumuskan) dan PPKI (mengesahkan)",
+      "Tertukar tanggal pidato Yamin, Soepomo, Soekarno"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TWK-PAN-02",
+    "subtes": "TWK",
+    "aspek": "Pilar Negara",
+    "nama": "Nilai dan pengamalan sila Pancasila",
+    "sumber": "R",
     "cara_cepat_inti": "Cari kata kunci: Tuhan/ibadah → sila 1; HAM/tenggang rasa → sila 2; persatuan/cinta tanah air → sila 3; musyawarah/mufakat → sila 4; adil/kerja keras/tidak boros → sila 5.",
-    "jebakan_umum": ["Musyawarah (sila 4) tertukar dengan persatuan (sila 3)", "Gotong royong bisa sila 3 atau 5: lihat apakah konteksnya persatuan atau keadilan sosial"], "punya_generator": false },
-  { "id": "TWK-PAN-03", "subtes": "TWK", "aspek": "Pilar Negara", "nama": "Pancasila sebagai dasar negara, sumber hukum, dan lambang negara", "sumber": "R",
+    "jebakan_umum": [
+      "Musyawarah (sila 4) tertukar dengan persatuan (sila 3)",
+      "Gotong royong bisa sila 3 atau 5: lihat apakah konteksnya persatuan atau keadilan sosial"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TWK-PAN-03",
+    "subtes": "TWK",
+    "aspek": "Pilar Negara",
+    "nama": "Pancasila sebagai dasar negara, sumber hukum, dan lambang negara",
+    "sumber": "R",
     "cara_cepat_inti": "UU 12/2011: Pancasila = sumber segala sumber hukum negara (Pasal 2); hierarki Pasal 7: UUD → Tap MPR → UU/Perppu → PP → Perpres → Perda Prov → Perda Kab/Kota.",
-    "jebakan_umum": ["Lupa Tap MPR di hierarki", "Pancasila tertukar dengan UUD sebagai 'hukum dasar tertulis'"], "punya_generator": false },
-  { "id": "TWK-UUD-01", "subtes": "TWK", "aspek": "Pilar Negara", "nama": "Pasal kunci UUD NRI 1945 dan hasil amandemen", "sumber": "R",
+    "jebakan_umum": [
+      "Lupa Tap MPR di hierarki",
+      "Pancasila tertukar dengan UUD sebagai 'hukum dasar tertulis'"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TWK-UUD-01",
+    "subtes": "TWK",
+    "aspek": "Pilar Negara",
+    "nama": "Pasal kunci UUD NRI 1945 dan hasil amandemen",
+    "sumber": "R",
     "cara_cepat_inti": "Kelompokkan pasal per tema (Pasal 1 bentuk & kedaulatan, 7 masa jabatan, 29 agama, 31 pendidikan, 33 ekonomi, 37 perubahan UUD). Bedakan bunyi sebelum dan sesudah amandemen.",
-    "jebakan_umum": ["Opsi berisi bunyi pasal sebelum amandemen", "Ayat yang bertetangga (Pasal 1 ayat 1/2/3)"], "punya_generator": false },
-  { "id": "TWK-UUD-02", "subtes": "TWK", "aspek": "Pilar Negara", "nama": "Pembukaan UUD 1945 dan sejarah konstitusi", "sumber": "R",
+    "jebakan_umum": [
+      "Opsi berisi bunyi pasal sebelum amandemen",
+      "Ayat yang bertetangga (Pasal 1 ayat 1/2/3)"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TWK-UUD-02",
+    "subtes": "TWK",
+    "aspek": "Pilar Negara",
+    "nama": "Pembukaan UUD 1945 dan sejarah konstitusi",
+    "sumber": "R",
     "cara_cepat_inti": "Alinea 1: anti penjajahan; 2: perjuangan sampai gerbang kemerdekaan; 3: pernyataan kemerdekaan; 4: tujuan negara + dasar negara.",
-    "jebakan_umum": ["Isi alinea yang tertukar", "Isi Dekrit 5 Juli 1959 dicampur peristiwa sesudahnya"], "punya_generator": false },
-
-  { "id": "NUM-HIT-01", "subtes": "TIU", "aspek": "Numerik", "nama": "Berhitung cepat (pecahan, desimal, persen, akar)", "sumber": "R",
+    "jebakan_umum": [
+      "Isi alinea yang tertukar",
+      "Isi Dekrit 5 Juli 1959 dicampur peristiwa sesudahnya"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "NUM-HIT-01",
+    "subtes": "TIU",
+    "aspek": "Numerik",
+    "nama": "Berhitung cepat (pecahan, desimal, persen, akar)",
+    "sumber": "R",
     "cara_cepat_inti": "Ubah persen/desimal ke pecahan sederhana (12,5% = 1/8, 37,5% = 3/8), pakai a² − b² = (a − b)(a + b), dan 999 × n = 1000n − n.",
-    "jebakan_umum": ["Salah letak koma desimal saat mengakarkan", "Pembagian pecahan tidak dibalik"], "punya_generator": false },
-  { "id": "NUM-DER-01", "subtes": "TIU", "aspek": "Numerik", "nama": "Deret aritmetika bertingkat", "sumber": "R",
+    "jebakan_umum": [
+      "Salah letak koma desimal saat mengakarkan",
+      "Pembagian pecahan tidak dibalik"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "NUM-DER-01",
+    "subtes": "TIU",
+    "aspek": "Numerik",
+    "nama": "Deret aritmetika bertingkat",
+    "sumber": "R",
     "cara_cepat_inti": "Tulis selisih; jika belum tetap, cari selisih dari selisih; jumlahkan dari bawah ke atas.",
-    "jebakan_umum": ["Mengulang selisih terakhir padahal selisihnya bertambah"], "punya_generator": true },
-  { "id": "NUM-DER-02", "subtes": "TIU", "aspek": "Numerik", "nama": "Deret geometri dan pengali berpola", "sumber": "R",
+    "jebakan_umum": [
+      "Mengulang selisih terakhir padahal selisihnya bertambah"
+    ],
+    "punya_generator": true
+  },
+  {
+    "id": "NUM-DER-02",
+    "subtes": "TIU",
+    "aspek": "Numerik",
+    "nama": "Deret geometri dan pengali berpola",
+    "sumber": "R",
     "cara_cepat_inti": "Jika suku naik cepat, bagi suku dengan suku sebelumnya; pengali bisa tetap atau berpola (×2, ×3, ×2, …).",
-    "jebakan_umum": ["Menganggap pengali selalu tetap"], "punya_generator": false },
-  { "id": "NUM-DER-03", "subtes": "TIU", "aspek": "Numerik", "nama": "Deret selang-seling", "sumber": "FR",
+    "jebakan_umum": [
+      "Menganggap pengali selalu tetap"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "NUM-DER-03",
+    "subtes": "TIU",
+    "aspek": "Numerik",
+    "nama": "Deret selang-seling",
+    "sumber": "FR",
     "cara_cepat_inti": "Lompati satu suku: suku ke-1, 3, 5 dan ke-2, 4, 6 adalah dua deret terpisah. Tentukan suku berikut milik deret mana.",
-    "jebakan_umum": ["Deret tidak dipisah", "Melanjutkan deret yang salah"], "punya_generator": true },
-  { "id": "NUM-DER-04", "subtes": "TIU", "aspek": "Numerik", "nama": "Deret campuran (×a+b, n²±k, selisih berpola)", "sumber": "FR",
+    "jebakan_umum": [
+      "Deret tidak dipisah",
+      "Melanjutkan deret yang salah"
+    ],
+    "punya_generator": true
+  },
+  {
+    "id": "NUM-DER-04",
+    "subtes": "TIU",
+    "aspek": "Numerik",
+    "nama": "Deret campuran (×a+b, n²±k, selisih berpola)",
+    "sumber": "FR",
     "cara_cepat_inti": "Bandingkan dengan bilangan kuadrat/kubik terdekat; jika naik ±2–3×, coba ×a lalu cari sisa +b; jika selisihnya bukan konstan, cek apakah selisih membentuk kuadrat.",
-    "jebakan_umum": ["Lupa ± k atau + b", "Mengulang selisih terakhir"], "punya_generator": true },
-  { "id": "NUM-DER-05", "subtes": "TIU", "aspek": "Numerik", "nama": "Deret huruf", "sumber": "R",
+    "jebakan_umum": [
+      "Lupa ± k atau + b",
+      "Mengulang selisih terakhir"
+    ],
+    "punya_generator": true
+  },
+  {
+    "id": "NUM-DER-05",
+    "subtes": "TIU",
+    "aspek": "Numerik",
+    "nama": "Deret huruf",
+    "sumber": "R",
     "cara_cepat_inti": "Ubah huruf ke angka (A=1 … Z=26; hafalkan E=5, J=10, O=15, T=20, Y=25), kerjakan sebagai deret angka.",
-    "jebakan_umum": ["Salah hitung posisi huruf di sekitar J/O/T"], "punya_generator": false },
-  { "id": "NUM-DER-06", "subtes": "TIU", "aspek": "Numerik", "nama": "Deret Fibonacci dan penjumlahan suku", "sumber": "A",
+    "jebakan_umum": [
+      "Salah hitung posisi huruf di sekitar J/O/T"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "NUM-DER-06",
+    "subtes": "TIU",
+    "aspek": "Numerik",
+    "nama": "Deret Fibonacci dan penjumlahan suku",
+    "sumber": "A",
     "cara_cepat_inti": "Jika selisih tidak berpola, cek apakah tiap suku = jumlah dua suku sebelumnya.",
-    "jebakan_umum": ["Mencari selisih bertingkat yang tidak ada"], "punya_generator": false },
-  { "id": "NUM-PK-01", "subtes": "TIU", "aspek": "Numerik", "nama": "Perbandingan kuantitatif aljabar", "sumber": "R",
+    "jebakan_umum": [
+      "Mencari selisih bertingkat yang tidak ada"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "NUM-PK-01",
+    "subtes": "TIU",
+    "aspek": "Numerik",
+    "nama": "Perbandingan kuantitatif aljabar",
+    "sumber": "R",
     "cara_cepat_inti": "Hitung P − Q secara simbolik; cek batasan tanda variabel. Akar dari kuadrat punya dua kemungkinan.",
-    "jebakan_umum": ["Mengambil akar positif saja", "(x + y)² dianggap x² + y²"], "punya_generator": true },
-  { "id": "NUM-PK-02", "subtes": "TIU", "aspek": "Numerik", "nama": "Perbandingan kuantitatif bilangan dan geometri", "sumber": "R",
+    "jebakan_umum": [
+      "Mengambil akar positif saja",
+      "(x + y)² dianggap x² + y²"
+    ],
+    "punya_generator": true
+  },
+  {
+    "id": "NUM-PK-02",
+    "subtes": "TIU",
+    "aspek": "Numerik",
+    "nama": "Perbandingan kuantitatif bilangan dan geometri",
+    "sumber": "R",
     "cara_cepat_inti": "Sederhanakan kedua sisi ke bentuk yang sama (pecahan atau bilangan bulat) sebelum membandingkan. Jika variabel punya lebih dari satu nilai, uji nilai ekstrem.",
-    "jebakan_umum": ["a% dari b = b% dari a dianggap berbeda", "Variabel dengan rentang dianggap satu nilai"], "punya_generator": false },
-  { "id": "NUM-KD-01", "subtes": "TIU", "aspek": "Numerik", "nama": "Kecukupan data", "sumber": "FR",
+    "jebakan_umum": [
+      "a% dari b = b% dari a dianggap berbeda",
+      "Variabel dengan rentang dianggap satu nilai"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "NUM-KD-01",
+    "subtes": "TIU",
+    "aspek": "Numerik",
+    "nama": "Kecukupan data",
+    "sumber": "FR",
     "cara_cepat_inti": "Uji pernyataan (1) sendiri, lalu (2) sendiri, baru gabungan. Tidak perlu menghitung jawabannya, cukup tahu apakah bisa dihitung.",
-    "jebakan_umum": ["Langsung menggabungkan tanpa menguji masing-masing", "Menganggap satu persamaan dua variabel cukup"], "punya_generator": false },
-  { "id": "NUM-SC-01", "subtes": "TIU", "aspek": "Numerik", "nama": "Jarak–kecepatan–waktu", "sumber": "R",
+    "jebakan_umum": [
+      "Langsung menggabungkan tanpa menguji masing-masing",
+      "Menganggap satu persamaan dua variabel cukup"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "NUM-SC-01",
+    "subtes": "TIU",
+    "aspek": "Numerik",
+    "nama": "Jarak–kecepatan–waktu",
+    "sumber": "R",
     "cara_cepat_inti": "Berpapasan: sisa jarak ÷ (v1 + v2). Menyusul: jarak tertinggal ÷ (v2 − v1). Ubah menit ke jam sebagai pecahan.",
-    "jebakan_umum": ["Mengabaikan selisih waktu berangkat", "Menit dianggap desimal (2 jam 30 menit ≠ 2,3 jam)"], "punya_generator": true },
-  { "id": "NUM-SC-02", "subtes": "TIU", "aspek": "Numerik", "nama": "Pekerjaan bersama dan pipa", "sumber": "R",
+    "jebakan_umum": [
+      "Mengabaikan selisih waktu berangkat",
+      "Menit dianggap desimal (2 jam 30 menit ≠ 2,3 jam)"
+    ],
+    "punya_generator": true
+  },
+  {
+    "id": "NUM-SC-02",
+    "subtes": "TIU",
+    "aspek": "Numerik",
+    "nama": "Pekerjaan bersama dan pipa",
+    "sumber": "R",
     "cara_cepat_inti": "Jumlahkan kecepatan kerja (1/a + 1/b); pipa penguras dikurangkan. Waktu bersama = 1 ÷ total kecepatan.",
-    "jebakan_umum": ["Waktu dijumlahkan atau dirata-rata", "Pipa penguras ikut ditambahkan"], "punya_generator": false },
-  { "id": "NUM-SC-03", "subtes": "TIU", "aspek": "Numerik", "nama": "Perbandingan dan umur", "sumber": "R",
+    "jebakan_umum": [
+      "Waktu dijumlahkan atau dirata-rata",
+      "Pipa penguras ikut ditambahkan"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "NUM-SC-03",
+    "subtes": "TIU",
+    "aspek": "Numerik",
+    "nama": "Perbandingan dan umur",
+    "sumber": "R",
     "cara_cepat_inti": "Pakai satuan bagian: selisih perbandingan = selisih nilai. Untuk umur, tulis semua dalam umur sekarang.",
-    "jebakan_umum": ["Menjawab nilai pihak yang lain", "Umur 'dulu' dan 'nanti' tertukar"], "punya_generator": false },
-  { "id": "NUM-SC-04", "subtes": "TIU", "aspek": "Numerik", "nama": "Diskon bertingkat dan untung-rugi", "sumber": "R",
+    "jebakan_umum": [
+      "Menjawab nilai pihak yang lain",
+      "Umur 'dulu' dan 'nanti' tertukar"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "NUM-SC-04",
+    "subtes": "TIU",
+    "aspek": "Numerik",
+    "nama": "Diskon bertingkat dan untung-rugi",
+    "sumber": "R",
     "cara_cepat_inti": "Ubah persen jadi pengali (diskon 20% → ×0,8; untung 15% → ×1,15) dan kalikan berurutan. Harga beli = harga jual ÷ pengali.",
-    "jebakan_umum": ["Diskon dijumlahkan", "Untung dihitung dari harga jual, bukan harga beli"], "punya_generator": true },
-  { "id": "NUM-SC-05", "subtes": "TIU", "aspek": "Numerik", "nama": "Rata-rata gabungan", "sumber": "R",
+    "jebakan_umum": [
+      "Diskon dijumlahkan",
+      "Untung dihitung dari harga jual, bukan harga beli"
+    ],
+    "punya_generator": true
+  },
+  {
+    "id": "NUM-SC-05",
+    "subtes": "TIU",
+    "aspek": "Numerik",
+    "nama": "Rata-rata gabungan",
+    "sumber": "R",
     "cara_cepat_inti": "Bekerja dengan jumlah total, bukan rata-rata: total baru − total lama = nilai yang ditambahkan.",
-    "jebakan_umum": ["Merata-rata dua rata-rata tanpa bobot"], "punya_generator": false }
+    "jebakan_umum": [
+      "Merata-rata dua rata-rata tanpa bobot"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TWK-NKR-01",
+    "subtes": "TWK",
+    "aspek": "Pilar Negara",
+    "nama": "NKRI, wilayah negara, dan Bhinneka Tunggal Ika",
+    "sumber": "R",
+    "cara_cepat_inti": "Hafalkan pasal identitas negara: Pasal 1 (bentuk, kedaulatan, negara hukum), Pasal 18 (pembagian daerah), Pasal 25A (negara kepulauan), Pasal 37 ayat (5) (bentuk NKRI tidak dapat diubah). Bhinneka Tunggal Ika: Kitab Sutasoma, Mpu Tantular.",
+    "jebakan_umum": [
+      "Tertukar Pasal 1 ayat (2) kedaulatan rakyat dengan ayat (3) negara hukum",
+      "Mengira Bhinneka Tunggal Ika berasal dari Negarakertagama (karya Mpu Prapanca)"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TWK-NAS-01",
+    "subtes": "TWK",
+    "aspek": "Nasionalisme",
+    "nama": "Sejarah pergerakan nasional dan relevansinya kini",
+    "sumber": "FR",
+    "cara_cepat_inti": "Hafalkan garis waktu: Budi Utomo 1908 → Sarekat Islam 1912 → Indische Partij 1912 → Manifesto Politik PI 1925 → PNI 1927 → Sumpah Pemuda 1928 → Proklamasi 1945. Tiap organisasi punya satu ciri khas (pendiri, asas, tujuan).",
+    "jebakan_umum": [
+      "Tertukar Kongres Pemuda I (1926) dan II (1928)",
+      "Tertukar pendiri Indische Partij dan Budi Utomo"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TWK-NAS-02",
+    "subtes": "TWK",
+    "aspek": "Nasionalisme",
+    "nama": "Sikap nasionalisme dalam situasi kontemporer (era digital, konten kreator)",
+    "sumber": "FR",
+    "cara_cepat_inti": "Pilih sikap yang mengutamakan kepentingan bangsa tanpa merendahkan bangsa lain (bukan chauvinisme), aktif, dan konstruktif. Nasionalisme modern = karya, produk dalam negeri, menjaga persatuan di ruang digital.",
+    "jebakan_umum": [
+      "Memilih opsi yang terdengar patriotik tapi chauvinistik atau merendahkan bangsa lain",
+      "Memilih opsi pasif yang tidak salah tapi tidak menunjukkan tindakan"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TWK-INT-01",
+    "subtes": "TWK",
+    "aspek": "Integritas",
+    "nama": "Antikorupsi: gratifikasi, konflik kepentingan, dan regulasinya",
+    "sumber": "R",
+    "cara_cepat_inti": "Gratifikasi terkait jabatan wajib dilaporkan ke KPK paling lambat 30 hari kerja (UU 20/2001 Pasal 12C). Kunci: hubungan dengan jabatan, bukan besarnya nilai. Konflik kepentingan → menyatakan diri dan mundur dari keputusan.",
+    "jebakan_umum": [
+      "Mengira gratifikasi kecil atau 'tanda terima kasih' boleh diterima",
+      "Tertukar batas waktu lapor gratifikasi (30 hari kerja, bukan 7 hari)"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TWK-INT-02",
+    "subtes": "TWK",
+    "aspek": "Integritas",
+    "nama": "Nilai dasar ASN (BerAKHLAK) dan sikap berintegritas",
+    "sumber": "R",
+    "cara_cepat_inti": "BerAKHLAK = Berorientasi pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif. Dalam soal sikap, pilih opsi yang jujur, konsisten antara ucapan dan tindakan, dan siap bertanggung jawab.",
+    "jebakan_umum": [
+      "Tertukar akuntabel (bertanggung jawab atas amanah) dengan kompeten (terus belajar)",
+      "Memilih opsi yang menutupi kesalahan demi menjaga nama baik"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TWK-BEL-01",
+    "subtes": "TWK",
+    "aspek": "Bela Negara",
+    "nama": "Dasar hukum dan bentuk keikutsertaan bela negara",
+    "sumber": "R",
+    "cara_cepat_inti": "Pasal 27 ayat (3): hak dan wajib bela negara. Pasal 30 ayat (1): hak dan wajib pertahanan-keamanan; ayat (2): sishankamrata, TNI–Polri kekuatan utama, rakyat pendukung. UU 3/2002 Pasal 9 ayat (2): pendidikan kewarganegaraan, pelatihan dasar kemiliteran, pengabdian prajurit TNI, pengabdian sesuai profesi.",
+    "jebakan_umum": [
+      "Tertukar Pasal 27 ayat (3) (bela negara) dengan Pasal 30 ayat (1) (pertahanan dan keamanan)",
+      "Mengira bela negara hanya berupa kegiatan militer"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TWK-BEL-02",
+    "subtes": "TWK",
+    "aspek": "Bela Negara",
+    "nama": "Nilai dasar bela negara dalam kehidupan sehari-hari",
+    "sumber": "R",
+    "cara_cepat_inti": "Lima nilai dasar (UU 23/2019 Pasal 7 ayat (3)): cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban, kemampuan awal bela negara. Hari Bela Negara 19 Desember (PDRI 1948).",
+    "jebakan_umum": [
+      "Memasukkan 'disiplin' atau 'cinta damai' sebagai salah satu dari lima nilai dasar UU 23/2019",
+      "Tertukar Hari Bela Negara (19 Desember) dengan Hari Pahlawan (10 November)"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TWK-BHS-01",
+    "subtes": "TWK",
+    "aspek": "Bahasa Negara",
+    "nama": "Kedudukan bahasa negara, kata baku, dan EYD Edisi V",
+    "sumber": "R",
+    "cara_cepat_inti": "Pasal 36 UUD: Bahasa Negara ialah Bahasa Indonesia; diatur rinci di UU 24/2009. Kata baku dicek di KBBI: analisis, risiko, praktik, apotek, zaman, nasihat, objek. Ejaan mengikuti EYD Edisi V (2022): di- awalan disambung, di depan tempat dipisah.",
+    "jebakan_umum": [
+      "Tertukar di- sebagai awalan (disambung) dan di sebagai kata depan (dipisah)",
+      "Mengira bentuk serapan yang populer (analisa, resiko, praktek) adalah bentuk baku"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TWK-BHS-02",
+    "subtes": "TWK",
+    "aspek": "Bahasa Negara",
+    "nama": "Kalimat efektif dan unsur kalimat (SPOK)",
+    "sumber": "FR",
+    "cara_cepat_inti": "Kalimat efektif: punya subjek dan predikat jelas, tidak ada kata mubazir (para + jamak, sangat + -sekali), tidak ada preposisi di depan subjek ('Bagi para peserta diharapkan…' → salah).",
+    "jebakan_umum": [
+      "Preposisi (bagi, kepada, dalam) di depan subjek membuat kalimat tanpa subjek",
+      "Pemborosan kata yang terdengar wajar: 'para hadirin', 'naik ke atas', 'agar supaya'"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TWK-BHS-03",
+    "subtes": "TWK",
+    "aspek": "Bahasa Negara",
+    "nama": "Ide pokok dan simpulan paragraf",
+    "sumber": "FR",
+    "cara_cepat_inti": "Temukan kalimat utama (biasanya awal atau akhir paragraf, bersifat umum); kalimat lain merinci. Ide pokok harus mencakup seluruh paragraf, tidak lebih sempit dan tidak lebih luas.",
+    "jebakan_umum": [
+      "Memilih rincian yang menarik tapi hanya ada di satu kalimat",
+      "Memilih simpulan yang lebih luas dari isi paragraf"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "VER-ANA-01",
+    "subtes": "TIU",
+    "aspek": "Verbal",
+    "nama": "Analogi kata (hubungan makna)",
+    "sumber": "R",
+    "cara_cepat_inti": "Rumuskan hubungan pasangan pertama dalam satu kalimat ('A adalah alat untuk B', 'A bagian dari B'), lalu uji ke setiap opsi dengan kalimat yang sama, termasuk urutannya.",
+    "jebakan_umum": [
+      "Hubungan benar tapi urutan terbalik",
+      "Opsi berhubungan topik yang sama tapi jenis hubungannya berbeda"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "VER-ANA-02",
+    "subtes": "TIU",
+    "aspek": "Verbal",
+    "nama": "Analogi kalimat dan padanan pernyataan",
+    "sumber": "A",
+    "cara_cepat_inti": "Ubah pernyataan menjadi pola umum (sebab → akibat, syarat → hasil, sifat → konsekuensi) lalu cari opsi dengan pola yang sama, bukan topik yang sama.",
+    "jebakan_umum": [
+      "Memilih opsi dengan topik mirip tapi pola logika berbeda",
+      "Mengabaikan kata penanda seperti 'meskipun' atau 'karena'"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "VER-SIL-01",
+    "subtes": "TIU",
+    "aspek": "Verbal",
+    "nama": "Silogisme kategorik (semua, sebagian, tidak ada)",
+    "sumber": "R",
+    "cara_cepat_inti": "Gambar diagram Venn singkat. 'Semua A adalah B' + 'Semua B adalah C' → 'Semua A adalah C'. Premis dengan 'sebagian' hanya menghasilkan simpulan 'sebagian'. Dua premis negatif → tidak ada simpulan.",
+    "jebakan_umum": [
+      "Membalik 'semua A adalah B' menjadi 'semua B adalah A'",
+      "Menarik simpulan 'semua' dari premis 'sebagian'"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "VER-SIL-02",
+    "subtes": "TIU",
+    "aspek": "Verbal",
+    "nama": "Silogisme kondisional (modus ponens, tollens, silogisme hipotetis)",
+    "sumber": "R",
+    "cara_cepat_inti": "Jika p maka q: p benar → q (ponens); q salah → p salah (tollens). q benar atau p salah → tidak ada simpulan pasti. Rantai p→q, q→r menghasilkan p→r.",
+    "jebakan_umum": [
+      "Menyimpulkan p dari q (menegaskan konsekuen)",
+      "Menyimpulkan tidak-q dari tidak-p (menyangkal anteseden)"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "VER-ANL-01",
+    "subtes": "TIU",
+    "aspek": "Verbal",
+    "nama": "Penalaran analitis: urutan dan posisi",
+    "sumber": "R",
+    "cara_cepat_inti": "Tulis syarat sebagai simbol (A < B, C tepat di kanan D), letakkan syarat paling mengikat dulu, lalu uji opsi satu per satu dan coret yang melanggar.",
+    "jebakan_umum": [
+      "Mengira 'A di kiri B' berarti 'A tepat di kiri B'",
+      "Berhenti setelah menemukan satu susunan, padahal soal menanyakan yang pasti benar"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "VER-ANL-02",
+    "subtes": "TIU",
+    "aspek": "Verbal",
+    "nama": "Penalaran analitis: penjadwalan dan pengelompokan bersyarat",
+    "sumber": "A",
+    "cara_cepat_inti": "Buat tabel (hari × orang atau kelompok × anggota), isi syarat pasti dulu, lalu syarat 'tidak boleh bersama'. Untuk pertanyaan 'pasti benar', cari fakta yang berlaku di semua susunan yang mungkin.",
+    "jebakan_umum": [
+      "Menganggap satu susunan contoh sebagai satu-satunya susunan",
+      "Melupakan syarat jumlah (mis. tiap hari tepat dua orang)"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "FIG-ANA-01",
+    "subtes": "TIU",
+    "aspek": "Figural",
+    "nama": "Analogi figural (rotasi, cermin, ubah elemen)",
+    "sumber": "R",
+    "cara_cepat_inti": "Tentukan satu perubahan dari gambar 1 ke gambar 2 (rotasi berapa derajat dan arahnya, cermin, warna ditukar, elemen ditambah), lalu terapkan perubahan yang sama ke gambar 3.",
+    "jebakan_umum": [
+      "Rotasi dengan arah terbalik",
+      "Mencerminkan padahal yang terjadi adalah rotasi 180°"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "FIG-BED-01",
+    "subtes": "TIU",
+    "aspek": "Figural",
+    "nama": "Ketidaksamaan figural (cari yang berbeda)",
+    "sumber": "R",
+    "cara_cepat_inti": "Cari sifat yang dimiliki empat gambar: rotasi dari bentuk yang sama, jumlah sisi/titik genap, arsiran di posisi yang sama. Gambar cermin dari bentuk lain adalah ciri paling sering yang membedakan.",
+    "jebakan_umum": [
+      "Terpaku pada bentuk luar padahal yang berbeda adalah jumlah elemen",
+      "Mengira gambar yang diputar berbeda, padahal bentuknya sama"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "FIG-SER-01",
+    "subtes": "TIU",
+    "aspek": "Figural",
+    "nama": "Serial figural (perubahan bertahap)",
+    "sumber": "FR",
+    "cara_cepat_inti": "Amati satu elemen per putaran: posisi (berputar berapa langkah), jumlah (bertambah berapa), warna (bergantian). Pola biasanya tetap per langkah; tuliskan langkah berikutnya sebelum melihat opsi.",
+    "jebakan_umum": [
+      "Menghitung rotasi 45° sebagai 90°",
+      "Mengikuti satu elemen tapi lupa elemen kedua yang juga berubah"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "FIG-MAT-01",
+    "subtes": "TIU",
+    "aspek": "Figural",
+    "nama": "Matriks figural 3×3",
+    "sumber": "FR",
+    "cara_cepat_inti": "Cek pola per baris dulu, lalu per kolom: elemen bertambah, setiap bentuk muncul tepat sekali per baris (Latin square), atau kolom 3 = gabungan kolom 1 dan 2.",
+    "jebakan_umum": [
+      "Hanya mengecek baris, padahal pola ada di kolom",
+      "Melupakan bahwa setiap bentuk muncul tepat sekali per baris"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TKP-PEL",
+    "subtes": "TKP",
+    "aspek": "Pelayanan Publik",
+    "nama": "Pelayanan publik: cepat, ramah, sesuai prosedur",
+    "sumber": "R",
+    "cara_cepat_inti": "Skor 5: melayani langsung dan tuntas sesuai prosedur, ramah, dan memberi solusi meski di luar kebiasaan. Mengalihkan ke petugas lain tanpa membantu atau meminta imbalan bernilai rendah.",
+    "jebakan_umum": [
+      "Opsi 'menyarankan datang besok' terlihat sopan tapi menunda layanan",
+      "Opsi melanggar prosedur demi cepat tampak solutif padahal skornya rendah"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TKP-JEJ",
+    "subtes": "TKP",
+    "aspek": "Jejaring Kerja",
+    "nama": "Jejaring kerja dan kolaborasi lintas unit",
+    "sumber": "R",
+    "cara_cepat_inti": "Skor 5: membangun komunikasi dan kerja sama aktif, berbagi informasi, menyelesaikan masalah bersama tanpa menyalahkan.",
+    "jebakan_umum": [
+      "Opsi 'mengerjakan sendiri agar cepat' terlihat bertanggung jawab tapi tidak kolaboratif",
+      "Opsi melapor ke atasan sebelum mencoba berkomunikasi langsung"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TKP-SOS",
+    "subtes": "TKP",
+    "aspek": "Sosial Budaya",
+    "nama": "Sosial budaya: toleransi dan adaptasi lingkungan",
+    "sumber": "R",
+    "cara_cepat_inti": "Skor 5: menghormati perbedaan, beradaptasi aktif, dan menjembatani perbedaan tanpa memaksakan kebiasaan sendiri.",
+    "jebakan_umum": [
+      "Opsi menghindari lingkungan baru terlihat aman tapi pasif",
+      "Opsi meluruskan kebiasaan orang lain secara terbuka terlihat tegas tapi tidak menghormati"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TKP-TIK",
+    "subtes": "TKP",
+    "aspek": "TIK",
+    "nama": "Adaptasi dan pemanfaatan teknologi informasi",
+    "sumber": "FR",
+    "cara_cepat_inti": "Skor 5: mempelajari dan memakai teknologi baru secara aktif untuk meningkatkan layanan, sambil membantu rekan yang kesulitan.",
+    "jebakan_umum": [
+      "Opsi 'tetap memakai cara lama karena sudah terbiasa'",
+      "Opsi menunggu pelatihan resmi tanpa mencoba belajar"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TKP-INF",
+    "subtes": "TKP",
+    "aspek": "TIK",
+    "nama": "Keamanan informasi dan kerahasiaan data",
+    "sumber": "FR",
+    "cara_cepat_inti": "Skor 5: menjaga kerahasiaan data sesuai aturan, memverifikasi permintaan informasi lewat jalur resmi, dan melaporkan insiden keamanan segera.",
+    "jebakan_umum": [
+      "Opsi memberi data karena peminta mengaku atasan atau teman",
+      "Opsi mengabaikan tautan mencurigakan tanpa melapor"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TKP-PRO",
+    "subtes": "TKP",
+    "aspek": "Profesionalisme",
+    "nama": "Profesionalisme: tanggung jawab, disiplin, keseimbangan kerja",
+    "sumber": "R",
+    "cara_cepat_inti": "Skor 5: menyelesaikan tugas sesuai standar dan tenggat, mengakui kesalahan dan memperbaikinya, memisahkan urusan pribadi dan pekerjaan.",
+    "jebakan_umum": [
+      "Opsi lembur terus-menerus terlihat berdedikasi tapi tidak berkelanjutan",
+      "Opsi menyalahkan pihak lain saat target tidak tercapai"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TKP-NET",
+    "subtes": "TKP",
+    "aspek": "Profesionalisme",
+    "nama": "Netralitas ASN (Pilkada, pemilu, media sosial)",
+    "sumber": "FR",
+    "cara_cepat_inti": "ASN wajib netral: tidak ikut kampanye, tidak mengunggah atau menyukai konten dukungan calon, tidak memakai fasilitas negara. Skor 5: menolak dengan sopan dan tetap melayani semua pihak secara setara.",
+    "jebakan_umum": [
+      "Opsi 'hanya menyukai unggahan' dianggap tidak apa-apa padahal termasuk pelanggaran netralitas",
+      "Opsi diam saja saat diajak kampanye dianggap netral"
+    ],
+    "punya_generator": false
+  },
+  {
+    "id": "TKP-RAD",
+    "subtes": "TKP",
+    "aspek": "Anti Radikalisme",
+    "nama": "Anti radikalisme dan moderasi",
+    "sumber": "R",
+    "cara_cepat_inti": "Skor 5: menolak paham yang bertentangan dengan Pancasila, mengajak dialog dengan data yang benar, dan melapor ke pihak berwenang bila ada ancaman nyata.",
+    "jebakan_umum": [
+      "Opsi memusuhi atau mengucilkan orang yang terpapar terlihat tegas tapi kontraproduktif",
+      "Opsi tidak ikut campur karena urusan pribadi"
+    ],
+    "punya_generator": false
+  }
 ]

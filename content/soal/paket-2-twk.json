@@ -1,0 +1,1124 @@
+[
+ {
+  "id": "TWK-NAS-0001",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Nasionalisme",
+  "subtopik": "Sejarah pergerakan",
+  "model_id": "TWK-NAS-01",
+  "tingkat": "mudah",
+  "teks": "Organisasi pergerakan yang berdiri pada 20 Mei 1908 dan tanggal berdirinya diperingati sebagai Hari Kebangkitan Nasional adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Budi Utomo",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Indische Partij",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Perhimpunan Indonesia",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Taman Siswa",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Sarekat Islam",
+    "skor": 0,
+    "pengecoh_id": "tertukarOrganisasi"
+   }
+  ],
+  "pembahasan": "Budi Utomo didirikan 20 Mei 1908 oleh dr. Soetomo dan pelajar STOVIA atas gagasan dr. Wahidin Sudirohusodo. Tanggal ini diperingati sebagai Hari Kebangkitan Nasional.",
+  "cara_cepat": "Kaitkan angka: 20 Mei 1908 = Budi Utomo = Kebangkitan Nasional (±10 detik).",
+  "jebakan": "Sarekat Islam (1912) dan Indische Partij (1912) sama-sama organisasi awal, tetapi berdiri setelah Budi Utomo.",
+  "rujukan": "Poesponegoro & Notosusanto, Sejarah Nasional Indonesia Jilid V, Balai Pustaka",
+  "waktu_target_detik": 25
+ },
+ {
+  "id": "TWK-NAS-0002",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Nasionalisme",
+  "subtopik": "Sejarah pergerakan",
+  "model_id": "TWK-NAS-01",
+  "tingkat": "mudah",
+  "teks": "Anggota Tiga Serangkai pendiri Indische Partij yang kemudian dikenal sebagai Ki Hajar Dewantara adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Tjipto Mangoenkoesoemo",
+    "skor": 0,
+    "pengecoh_id": "tertukarTokoh"
+   },
+   {
+    "id": "b",
+    "teks": "Suwardi Suryaningrat",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "Wahidin Sudirohusodo",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Ernest Douwes Dekker",
+    "skor": 0,
+    "pengecoh_id": "tertukarTokoh"
+   },
+   {
+    "id": "e",
+    "teks": "Soetomo",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Tiga Serangkai pendiri Indische Partij (1912): Ernest Douwes Dekker (Danudirja Setiabudi), dr. Tjipto Mangoenkoesoemo, dan Suwardi Suryaningrat. Suwardi kemudian memakai nama Ki Hajar Dewantara dan mendirikan Taman Siswa (1922).",
+  "cara_cepat": "Ingat pasangan nama: Suwardi → Ki Hajar Dewantara; Douwes Dekker → Danudirja Setiabudi (±10 detik).",
+  "jebakan": "Douwes Dekker dan Tjipto juga anggota Tiga Serangkai, tetapi bukan Ki Hajar Dewantara. Soetomo dan Wahidin adalah tokoh Budi Utomo.",
+  "rujukan": "Poesponegoro & Notosusanto, Sejarah Nasional Indonesia Jilid V, Balai Pustaka",
+  "waktu_target_detik": 25
+ },
+ {
+  "id": "TWK-NAS-0003",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Nasionalisme",
+  "subtopik": "Sumpah Pemuda",
+  "model_id": "TWK-NAS-01",
+  "tingkat": "sedang",
+  "teks": "Ikrar Sumpah Pemuda dihasilkan dalam …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Kongres Pemuda II tahun 1928",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Kongres Pemuda I tahun 1928",
+    "skor": 0,
+    "pengecoh_id": "tertukarKongres"
+   },
+   {
+    "id": "c",
+    "teks": "Kongres Indonesia Raya tahun 1931",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Kongres Pemuda II tahun 1926",
+    "skor": 0,
+    "pengecoh_id": "tertukarKongres"
+   },
+   {
+    "id": "e",
+    "teks": "Kongres Pemuda I tahun 1926",
+    "skor": 0,
+    "pengecoh_id": "tertukarKongres"
+   }
+  ],
+  "pembahasan": "Sumpah Pemuda diikrarkan pada penutupan Kongres Pemuda II, 27–28 Oktober 1928, di Batavia (Jakarta). Pada kongres ini lagu Indonesia Raya karya W.R. Supratman pertama kali diperdengarkan.",
+  "cara_cepat": "Kongres I = 1926 (belum ada ikrar). Kongres II = 1928 (ikrar Sumpah Pemuda) (±15 detik).",
+  "jebakan": "Opsi sengaja memasangkan nomor kongres dan tahun secara silang; cocokkan keduanya, jangan hanya salah satu.",
+  "rujukan": "Poesponegoro & Notosusanto, Sejarah Nasional Indonesia Jilid V, Balai Pustaka",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TWK-NAS-0004",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Nasionalisme",
+  "subtopik": "Sejarah pergerakan",
+  "model_id": "TWK-NAS-01",
+  "tingkat": "sedang",
+  "teks": "Organisasi yang didirikan para pelajar Indonesia di Belanda pada 1908 dengan nama awal Indische Vereeniging kemudian dikenal sebagai …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Indische Partij",
+    "skor": 0,
+    "pengecoh_id": "namaMirip"
+   },
+   {
+    "id": "b",
+    "teks": "Perhimpunan Indonesia",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "Jong Java",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Indonesia Muda",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Partai Nasional Indonesia",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Indische Vereeniging (1908) berganti nama menjadi Indonesische Vereeniging (1922), lalu Perhimpunan Indonesia (1925). Tokohnya antara lain Mohammad Hatta. Organisasi ini mempopulerkan istilah 'Indonesia' dalam perjuangan politik.",
+  "cara_cepat": "Kata kunci 'pelajar di Belanda' → Perhimpunan Indonesia (±15 detik).",
+  "jebakan": "Indische Partij namanya mirip tetapi didirikan di Hindia Belanda pada 1912 oleh Tiga Serangkai.",
+  "rujukan": "Poesponegoro & Notosusanto, Sejarah Nasional Indonesia Jilid V, Balai Pustaka",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TWK-NAS-0005",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Nasionalisme",
+  "subtopik": "Nasionalisme di era digital",
+  "model_id": "TWK-NAS-02",
+  "tingkat": "sedang",
+  "teks": "Seorang konten kreator ingin menunjukkan sikap nasionalisme melalui media sosial. Tindakan yang paling tepat adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Mengajak pengikut memboikot semua produk luar negeri tanpa kecuali",
+    "skor": 0,
+    "pengecoh_id": "chauvinisme"
+   },
+   {
+    "id": "b",
+    "teks": "Membuat konten budaya daerah dengan klaim sejarah yang belum diverifikasi agar cepat viral",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Membagikan ulang ucapan selamat hari kemerdekaan setiap 17 Agustus",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Membuat konten yang memperkenalkan produk dan budaya daerah dengan informasi yang akurat",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Membuat konten yang membandingkan budaya Indonesia dengan budaya negara lain lalu merendahkannya",
+    "skor": 0,
+    "pengecoh_id": "chauvinisme"
+   }
+  ],
+  "pembahasan": "Nasionalisme yang tepat mengutamakan kepentingan bangsa tanpa merendahkan bangsa lain, diwujudkan dalam tindakan nyata dan bertanggung jawab. Memperkenalkan produk dan budaya daerah dengan informasi akurat memenuhi ketiganya.",
+  "cara_cepat": "1) Coret opsi yang merendahkan bangsa lain (chauvinisme). 2) Coret opsi pasif atau simbolik. 3) Pilih yang aktif dan akurat (±20 detik).",
+  "jebakan": "Opsi boikot dan merendahkan bangsa lain terdengar patriotik, tetapi termasuk chauvinisme. Opsi klaim belum terverifikasi aktif, tetapi menyebarkan informasi tidak benar.",
+  "kata_kunci": [
+   "paling tepat"
+  ],
+  "rujukan": "Pancasila sila ketiga; Pembukaan UUD NRI Tahun 1945 alinea IV",
+  "waktu_target_detik": 40
+ },
+ {
+  "id": "TWK-NAS-0006",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Nasionalisme",
+  "subtopik": "Sejarah pergerakan",
+  "model_id": "TWK-NAS-01",
+  "tingkat": "sulit",
+  "teks": "Partai Nasional Indonesia (PNI) yang didirikan Soekarno di Bandung pada 4 Juli 1927 menjalankan asas perjuangan …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Islam sebagai dasar perjuangan politik",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Memajukan pendidikan dan kebudayaan Jawa",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Kooperasi, yaitu berjuang melalui Volksraad",
+    "skor": 0,
+    "pengecoh_id": "terbalikKooperasi"
+   },
+   {
+    "id": "d",
+    "teks": "Nonkooperasi, yaitu tidak bekerja sama dengan pemerintah kolonial",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Menuntut otonomi Hindia Belanda di bawah Kerajaan Belanda",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "PNI (1927) memperjuangkan kemerdekaan penuh dengan asas nonkooperasi: tidak duduk di Volksraad dan tidak bekerja sama dengan pemerintah kolonial. Asas Islam adalah ciri Sarekat Islam; pendidikan kebudayaan Jawa adalah tujuan awal Budi Utomo.",
+  "cara_cepat": "Soekarno + PNI 1927 → kemerdekaan penuh → nonkooperasi (±15 detik).",
+  "jebakan": "Kooperasi lewat Volksraad dipakai organisasi lain yang lebih moderat; PNI justru menolaknya.",
+  "rujukan": "Poesponegoro & Notosusanto, Sejarah Nasional Indonesia Jilid V, Balai Pustaka",
+  "waktu_target_detik": 45
+ },
+ {
+  "id": "TWK-NAS-0007",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Nasionalisme",
+  "subtopik": "Menjelang proklamasi",
+  "model_id": "TWK-NAS-01",
+  "tingkat": "sedang",
+  "teks": "Peristiwa Rengasdengklok pada 16 Agustus 1945 terjadi karena …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "PPKI menolak mengesahkan rancangan undang-undang dasar",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Golongan muda ingin proklamasi kemerdekaan segera dilakukan tanpa menunggu Jepang",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "Golongan tua ingin proklamasi dipercepat, sedangkan golongan muda menolak",
+    "skor": 0,
+    "pengecoh_id": "terbalikGolongan"
+   },
+   {
+    "id": "d",
+    "teks": "Tentara Jepang menangkap Soekarno dan Hatta",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Pasukan Sekutu sudah mendarat di Jakarta",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Setelah Jepang menyerah kepada Sekutu, golongan muda (antara lain Soekarni, Wikana, Chaerul Saleh) mendesak proklamasi segera tanpa melalui PPKI bentukan Jepang. Golongan tua ingin menunggu prosedur PPKI. Soekarno dan Hatta lalu dibawa ke Rengasdengklok.",
+  "cara_cepat": "Rengasdengklok = golongan muda ingin cepat, golongan tua ingin menunggu PPKI (±15 detik).",
+  "jebakan": "Pengecoh membalik peran golongan tua dan muda. Jepang tidak menangkap Soekarno-Hatta; yang membawa mereka adalah golongan muda.",
+  "rujukan": "Poesponegoro & Notosusanto, Sejarah Nasional Indonesia Jilid V, Balai Pustaka",
+  "waktu_target_detik": 40
+ },
+ {
+  "id": "TWK-INT-0001",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Integritas",
+  "subtopik": "Nilai dasar ASN",
+  "model_id": "TWK-INT-02",
+  "tingkat": "mudah",
+  "teks": "Dalam nilai dasar ASN BerAKHLAK, huruf K yang pertama merupakan singkatan dari …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Kreatif",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Konsisten",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Kolaboratif",
+    "skor": 0,
+    "pengecoh_id": "tertukarUrutan"
+   },
+   {
+    "id": "d",
+    "teks": "Kompeten",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Komitmen",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "BerAKHLAK: Berorientasi pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif. Huruf K pertama = Kompeten; K kedua (terakhir) = Kolaboratif.",
+  "cara_cepat": "Eja urut: B-A-K-H-L-A-K → Berorientasi, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif (±10 detik).",
+  "jebakan": "Kolaboratif juga berhuruf K, tetapi letaknya di akhir.",
+  "kata_kunci": [
+   "pertama"
+  ],
+  "rujukan": "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara; SE Menteri PANRB No. 20 Tahun 2021 tentang Implementasi Core Values dan Employer Branding ASN",
+  "waktu_target_detik": 25
+ },
+ {
+  "id": "TWK-INT-0002",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Integritas",
+  "subtopik": "Gratifikasi",
+  "model_id": "TWK-INT-01",
+  "tingkat": "sedang",
+  "teks": "Penerima gratifikasi yang berhubungan dengan jabatannya wajib melaporkannya kepada KPK paling lambat …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "30 hari kalender sejak gratifikasi diterima",
+    "skor": 0,
+    "pengecoh_id": "hariKerjaVsKalender"
+   },
+   {
+    "id": "b",
+    "teks": "14 hari kerja sejak gratifikasi diterima",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "7 hari kerja sejak gratifikasi diterima",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "60 hari kerja sejak gratifikasi diterima",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "30 hari kerja sejak gratifikasi diterima",
+    "skor": 5
+   }
+  ],
+  "pembahasan": "UU No. 20 Tahun 2001 Pasal 12C ayat (2): penyampaian laporan gratifikasi wajib dilakukan paling lambat 30 hari kerja sejak tanggal gratifikasi diterima. Jika dilaporkan, penerima tidak dianggap menerima suap (Pasal 12C ayat (1)).",
+  "cara_cepat": "Hafal satu angka: 30 hari kerja (bukan kalender) (±10 detik).",
+  "jebakan": "Angka 30 benar, tetapi satuannya hari kerja, bukan hari kalender.",
+  "kata_kunci": [
+   "paling lambat"
+  ],
+  "rujukan": "UU No. 20 Tahun 2001 tentang Perubahan atas UU No. 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi, Pasal 12C",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TWK-INT-0003",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Integritas",
+  "subtopik": "Gratifikasi",
+  "model_id": "TWK-INT-01",
+  "tingkat": "sedang",
+  "teks": "Seorang pejabat pengadaan menerima parsel dari perusahaan yang sedang mengikuti tender di instansinya. Sikap yang paling tepat adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Mengembalikannya sambil meminta potongan harga untuk instansi",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Menerimanya lalu membagikan isinya kepada seluruh rekan kantor",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Menyimpannya dan baru menerimanya setelah tender selesai",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Menerimanya karena nilainya kecil dan diberikan saat hari raya",
+    "skor": 0,
+    "pengecoh_id": "gratifikasiKecil"
+   },
+   {
+    "id": "e",
+    "teks": "Menolak pemberian itu karena terkait jabatan, dan melaporkannya bila tidak dapat ditolak",
+    "skor": 5
+   }
+  ],
+  "pembahasan": "Pemberian dari peserta tender kepada pejabat pengadaan jelas berhubungan dengan jabatan sehingga termasuk gratifikasi yang harus ditolak. Bila tidak dapat ditolak, wajib dilaporkan ke KPK paling lambat 30 hari kerja.",
+  "cara_cepat": "Tanya: apakah pemberi punya kepentingan dengan jabatan saya? Ya → tolak/laporkan (±15 detik).",
+  "jebakan": "Nilai kecil dan momen hari raya tidak menghapus status gratifikasi; yang menentukan adalah hubungan dengan jabatan.",
+  "kata_kunci": [
+   "paling tepat"
+  ],
+  "rujukan": "UU No. 20 Tahun 2001, Pasal 12B dan 12C",
+  "waktu_target_detik": 40
+ },
+ {
+  "id": "TWK-INT-0004",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Integritas",
+  "subtopik": "Nilai antikorupsi",
+  "model_id": "TWK-INT-01",
+  "tingkat": "mudah",
+  "teks": "Berikut ini yang termasuk sembilan nilai antikorupsi yang dikampanyekan KPK adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Sederhana",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Harmonis",
+    "skor": 0,
+    "pengecoh_id": "tertukarBerakhlak"
+   },
+   {
+    "id": "c",
+    "teks": "Loyal",
+    "skor": 0,
+    "pengecoh_id": "tertukarBerakhlak"
+   },
+   {
+    "id": "d",
+    "teks": "Adaptif",
+    "skor": 0,
+    "pengecoh_id": "tertukarBerakhlak"
+   },
+   {
+    "id": "e",
+    "teks": "Kompeten",
+    "skor": 0,
+    "pengecoh_id": "tertukarBerakhlak"
+   }
+  ],
+  "pembahasan": "Sembilan nilai antikorupsi KPK: jujur, peduli, mandiri, disiplin, tanggung jawab, kerja keras, sederhana, berani, dan adil. Loyal, adaptif, harmonis, dan kompeten adalah nilai BerAKHLAK ASN.",
+  "cara_cepat": "Pisahkan dua daftar: 9 nilai antikorupsi (jujur … adil) vs 7 nilai BerAKHLAK (±10 detik).",
+  "jebakan": "Semua pengecoh adalah nilai BerAKHLAK sehingga terdengar benar dalam konteks integritas ASN.",
+  "rujukan": "KPK, Buku Saku Memahami untuk Membasmi / materi Pendidikan Antikorupsi (aclc.kpk.go.id)",
+  "waktu_target_detik": 25
+ },
+ {
+  "id": "TWK-INT-0005",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Integritas",
+  "subtopik": "Konflik kepentingan",
+  "model_id": "TWK-INT-01",
+  "tingkat": "sulit",
+  "teks": "Anda ditunjuk sebagai penilai wawancara seleksi pegawai, lalu mengetahui bahwa salah satu peserta adalah adik kandung Anda. Tindakan yang paling tepat adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Merahasiakan hubungan keluarga agar proses seleksi tidak terganggu",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Meminta adik Anda mengundurkan diri dari seleksi",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Tetap menilai karena Anda yakin dapat bersikap objektif",
+    "skor": 0,
+    "pengecoh_id": "merasaObjektif"
+   },
+   {
+    "id": "d",
+    "teks": "Menilai adik Anda lebih ketat agar tidak dianggap memihak",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Menyampaikan adanya konflik kepentingan dan tidak ikut menilai peserta tersebut",
+    "skor": 5
+   }
+  ],
+  "pembahasan": "Hubungan keluarga dengan peserta adalah konflik kepentingan. Pejabat yang berpotensi memiliki konflik kepentingan dilarang mengambil keputusan dan wajib menyampaikannya sehingga dapat digantikan.",
+  "cara_cepat": "Konflik kepentingan → ungkapkan dan mundur dari keputusan itu, bukan 'berusaha adil' (±15 detik).",
+  "jebakan": "Yakin objektif atau menilai lebih ketat tetap membuat keputusan dipengaruhi hubungan pribadi.",
+  "kata_kunci": [
+   "paling tepat"
+  ],
+  "rujukan": "UU No. 30 Tahun 2014 tentang Administrasi Pemerintahan, Pasal 42–43",
+  "waktu_target_detik": 50
+ },
+ {
+  "id": "TWK-INT-0006",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Integritas",
+  "subtopik": "Regulasi antikorupsi",
+  "model_id": "TWK-INT-01",
+  "tingkat": "sedang",
+  "teks": "Undang-undang yang mengatur penyelenggaraan negara yang bersih dan bebas dari korupsi, kolusi, dan nepotisme adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "UU No. 20 Tahun 2001",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "UU No. 28 Tahun 1999",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "UU No. 30 Tahun 2002",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "UU No. 8 Tahun 2010",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "UU No. 31 Tahun 1999",
+    "skor": 0,
+    "pengecoh_id": "tertukarUU"
+   }
+  ],
+  "pembahasan": "UU No. 28 Tahun 1999 mengatur Penyelenggaraan Negara yang Bersih dan Bebas dari KKN. UU 31/1999 jo. UU 20/2001 mengatur tindak pidana korupsi, UU 30/2002 tentang KPK, dan UU 8/2010 tentang pencucian uang.",
+  "cara_cepat": "1999 punya dua UU: No. 28 = penyelenggara bebas KKN; No. 31 = tindak pidana korupsi (±15 detik).",
+  "jebakan": "UU 31/1999 terbit di tahun yang sama dan sama-sama tentang korupsi, tetapi isinya tindak pidana, bukan penyelenggaraan negara.",
+  "rujukan": "UU No. 28 Tahun 1999 tentang Penyelenggaraan Negara yang Bersih dan Bebas dari Korupsi, Kolusi, dan Nepotisme",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TWK-BEL-0001",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Bela Negara",
+  "subtopik": "Dasar hukum",
+  "model_id": "TWK-BEL-01",
+  "tingkat": "mudah",
+  "teks": "Ketentuan \"Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara\" terdapat dalam UUD NRI 1945 …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Pasal 27 ayat (2)",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Pasal 30 ayat (1)",
+    "skor": 0,
+    "pengecoh_id": "tertukarPasal"
+   },
+   {
+    "id": "c",
+    "teks": "Pasal 31 ayat (1)",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Pasal 27 ayat (3)",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Pasal 28 ayat (1)",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Pasal 27 ayat (3): hak dan kewajiban ikut serta dalam upaya pembelaan negara. Pasal 30 ayat (1) mengatur hak dan kewajiban ikut serta dalam usaha pertahanan dan keamanan negara.",
+  "cara_cepat": "Kata 'pembelaan negara' → 27(3); kata 'pertahanan dan keamanan' → 30(1) (±10 detik).",
+  "jebakan": "Pasal 30 ayat (1) isinya mirip, tetapi objeknya pertahanan dan keamanan, bukan pembelaan negara.",
+  "rujukan": "UUD NRI Tahun 1945 Pasal 27 ayat (3)",
+  "waktu_target_detik": 25
+ },
+ {
+  "id": "TWK-BEL-0002",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Bela Negara",
+  "subtopik": "Sishankamrata",
+  "model_id": "TWK-BEL-01",
+  "tingkat": "sedang",
+  "teks": "Dalam sistem pertahanan dan keamanan rakyat semesta menurut UUD NRI 1945, kedudukan rakyat adalah sebagai …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Komponen pelaksana utama",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Komponen inti pertahanan",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Pengawas TNI dan Polri",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Kekuatan utama",
+    "skor": 0,
+    "pengecoh_id": "terbalikKedudukan"
+   },
+   {
+    "id": "e",
+    "teks": "Kekuatan pendukung",
+    "skor": 5
+   }
+  ],
+  "pembahasan": "Pasal 30 ayat (2): usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh TNI dan Polri sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung.",
+  "cara_cepat": "TNI + Polri = utama; rakyat = pendukung (±10 detik).",
+  "jebakan": "Kekuatan utama adalah TNI dan Polri, bukan rakyat.",
+  "rujukan": "UUD NRI Tahun 1945 Pasal 30 ayat (2)",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TWK-BEL-0003",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Bela Negara",
+  "subtopik": "Bentuk bela negara",
+  "model_id": "TWK-BEL-01",
+  "tingkat": "sulit",
+  "teks": "Berikut ini yang bukan bentuk keikutsertaan warga negara dalam upaya bela negara menurut UU No. 3 Tahun 2002 Pasal 9 ayat (2) adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Pendidikan kewarganegaraan",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Pengabdian sesuai dengan profesi",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Pengabdian sebagai prajurit TNI secara sukarela atau secara wajib",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Pelatihan dasar kemiliteran secara wajib",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Keanggotaan dalam partai politik",
+    "skor": 5
+   }
+  ],
+  "pembahasan": "UU No. 3 Tahun 2002 Pasal 9 ayat (2) menyebut empat bentuk: pendidikan kewarganegaraan; pelatihan dasar kemiliteran secara wajib; pengabdian sebagai prajurit TNI secara sukarela atau wajib; dan pengabdian sesuai dengan profesi. Keanggotaan partai politik tidak termasuk.",
+  "cara_cepat": "Hafal empat bentuk: pendidikan, pelatihan militer, prajurit TNI, profesi. Yang di luar itu = jawaban (±15 detik).",
+  "jebakan": "Kata 'bukan' mudah terlewat sehingga Anda memilih salah satu bentuk yang benar.",
+  "kata_kunci": [
+   "bukan"
+  ],
+  "rujukan": "UU No. 3 Tahun 2002 tentang Pertahanan Negara, Pasal 9 ayat (2)",
+  "waktu_target_detik": 45
+ },
+ {
+  "id": "TWK-BEL-0004",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Bela Negara",
+  "subtopik": "Hari Bela Negara",
+  "model_id": "TWK-BEL-02",
+  "tingkat": "mudah",
+  "teks": "Hari Bela Negara diperingati setiap tanggal …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "19 Desember",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "10 November",
+    "skor": 0,
+    "pengecoh_id": "tertukarHari"
+   },
+   {
+    "id": "c",
+    "teks": "20 Mei",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "1 Oktober",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "5 Oktober",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Hari Bela Negara ditetapkan 19 Desember untuk memperingati pembentukan Pemerintahan Darurat Republik Indonesia (PDRI) di Sumatra Barat pada 19 Desember 1948 yang dipimpin Sjafruddin Prawiranegara saat Agresi Militer Belanda II.",
+  "cara_cepat": "19 Desember 1948 = PDRI = Hari Bela Negara (±10 detik).",
+  "jebakan": "10 November adalah Hari Pahlawan; 5 Oktober Hari TNI; 1 Oktober Hari Kesaktian Pancasila; 20 Mei Hari Kebangkitan Nasional.",
+  "rujukan": "Keputusan Presiden No. 28 Tahun 2006 tentang Hari Bela Negara",
+  "waktu_target_detik": 25
+ },
+ {
+  "id": "TWK-BEL-0005",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Bela Negara",
+  "subtopik": "Nilai dasar bela negara",
+  "model_id": "TWK-BEL-02",
+  "tingkat": "sedang",
+  "teks": "Berikut ini yang termasuk nilai dasar bela negara menurut UU No. 23 Tahun 2019 adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Disiplin dalam menjalankan tugas",
+    "skor": 0,
+    "pengecoh_id": "nilaiMirip"
+   },
+   {
+    "id": "b",
+    "teks": "Cinta damai antarbangsa",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Setia pada Pancasila sebagai ideologi negara",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "Menguasai teknologi persenjataan",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Patuh pada perintah atasan",
+    "skor": 0,
+    "pengecoh_id": "nilaiMirip"
+   }
+  ],
+  "pembahasan": "UU No. 23 Tahun 2019 Pasal 7 ayat (3): nilai dasar bela negara meliputi cinta tanah air; sadar berbangsa dan bernegara; setia pada Pancasila sebagai ideologi negara; rela berkorban untuk bangsa dan negara; dan kemampuan awal bela negara.",
+  "cara_cepat": "Hafal lima nilai: cinta tanah air, sadar berbangsa-bernegara, setia Pancasila, rela berkorban, kemampuan awal bela negara (±15 detik).",
+  "jebakan": "Disiplin dan patuh terdengar seperti sikap bela negara, tetapi tidak termasuk lima nilai dasar dalam UU.",
+  "rujukan": "UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, Pasal 7 ayat (3)",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TWK-BEL-0006",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Bela Negara",
+  "subtopik": "Bela negara sesuai profesi",
+  "model_id": "TWK-BEL-02",
+  "tingkat": "sulit",
+  "teks": "Seorang tenaga kesehatan ASN ditempatkan di puskesmas daerah perbatasan. Wujud bela negara yang paling sesuai dengan kedudukannya adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Mengunggah konten patriotik setiap hari dari lokasi perbatasan",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Meminta dipindahkan ke kota agar dapat mengembangkan karier",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Memberikan pelayanan kesehatan terbaik kepada masyarakat perbatasan sesuai profesinya",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "Ikut berpatroli bersama TNI meskipun harus meninggalkan jam layanan puskesmas",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Mengikuti latihan militer agar siap menghadapi ancaman dari negara tetangga",
+    "skor": 0,
+    "pengecoh_id": "belaNegaraMiliter"
+   }
+  ],
+  "pembahasan": "Salah satu bentuk bela negara menurut UU No. 3 Tahun 2002 Pasal 9 ayat (2) adalah pengabdian sesuai dengan profesi. Bagi tenaga kesehatan di perbatasan, wujud paling nyata adalah melayani kesehatan masyarakat dengan optimal.",
+  "cara_cepat": "Bela negara tidak harus militer: cari opsi 'mengabdi lewat profesi' (±15 detik).",
+  "jebakan": "Latihan militer dan patroli terlihat heroik, tetapi bukan peran utama tenaga kesehatan dan patroli justru meninggalkan layanan.",
+  "kata_kunci": [
+   "paling sesuai"
+  ],
+  "rujukan": "UU No. 3 Tahun 2002 tentang Pertahanan Negara, Pasal 9 ayat (2) huruf d",
+  "waktu_target_detik": 50
+ },
+ {
+  "id": "TWK-BHS-0001",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Bahasa Negara",
+  "subtopik": "Kata baku",
+  "model_id": "TWK-BHS-01",
+  "tingkat": "mudah",
+  "teks": "Kelompok kata yang semuanya baku adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "analisis, risiko, praktik",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "analisis, risiko, praktek",
+    "skor": 0,
+    "pengecoh_id": "serapanPopuler"
+   },
+   {
+    "id": "c",
+    "teks": "analisis, resiko, praktik",
+    "skor": 0,
+    "pengecoh_id": "serapanPopuler"
+   },
+   {
+    "id": "d",
+    "teks": "analisa, risiko, praktik",
+    "skor": 0,
+    "pengecoh_id": "serapanPopuler"
+   },
+   {
+    "id": "e",
+    "teks": "analisa, resiko, praktek",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Menurut KBBI, bentuk baku adalah analisis, risiko, dan praktik. Analisa, resiko, dan praktek adalah bentuk tidak baku yang sering dipakai.",
+  "cara_cepat": "Cari satu kata tidak baku di tiap opsi; opsi tanpa kata tidak baku = jawaban (±15 detik).",
+  "jebakan": "Setiap pengecoh hanya mengganti satu kata dengan bentuk populer yang tidak baku.",
+  "kata_kunci": [
+   "semuanya baku"
+  ],
+  "rujukan": "KBBI Daring, Badan Pengembangan dan Pembinaan Bahasa (kbbi.kemdikbud.go.id)",
+  "waktu_target_detik": 30
+ },
+ {
+  "id": "TWK-BHS-0002",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Bahasa Negara",
+  "subtopik": "Ejaan",
+  "model_id": "TWK-BHS-01",
+  "tingkat": "sedang",
+  "teks": "Kalimat yang penulisan kata di-nya sesuai dengan EYD Edisi V adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Berkas itu diletakkan di atas meja.",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Berkas itu diletakan di atas meja.",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Berkas itu di letakkan diatas meja.",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Berkas itu di letakkan di atas meja.",
+    "skor": 0,
+    "pengecoh_id": "diAwalanVsKataDepan"
+   },
+   {
+    "id": "e",
+    "teks": "Berkas itu diletakkan diatas meja.",
+    "skor": 0,
+    "pengecoh_id": "diAwalanVsKataDepan"
+   }
+  ],
+  "pembahasan": "Di- sebagai awalan pembentuk kata kerja pasif ditulis serangkai (diletakkan). Di sebagai kata depan sebelum keterangan tempat ditulis terpisah (di atas). Kata dasar letak + -kan menjadi letakkan (dua k).",
+  "cara_cepat": "Uji: kata kerja → serangkai; tempat → pisah; lalu cek 'letakkan' berhuruf k ganda (±15 detik).",
+  "jebakan": "'diatas' dan 'di letakkan' adalah kesalahan tertukarnya awalan dan kata depan. 'diletakan' salah karena kehilangan satu k.",
+  "rujukan": "Pedoman EYD Edisi V, Badan Pengembangan dan Pembinaan Bahasa (2022)",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TWK-BHS-0003",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Bahasa Negara",
+  "subtopik": "Kalimat efektif",
+  "model_id": "TWK-BHS-02",
+  "tingkat": "sedang",
+  "teks": "Kalimat berikut yang efektif adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Para peserta diharapkan hadir tepat waktu.",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Bagi para peserta diharapkan hadir tepat waktu.",
+    "skor": 0,
+    "pengecoh_id": "preposisiDepanSubjek"
+   },
+   {
+    "id": "c",
+    "teks": "Para peserta-peserta diharapkan hadir tepat waktu.",
+    "skor": 0,
+    "pengecoh_id": "pemborosanKata"
+   },
+   {
+    "id": "d",
+    "teks": "Para peserta dimohon agar supaya hadir tepat waktu.",
+    "skor": 0,
+    "pengecoh_id": "pemborosanKata"
+   },
+   {
+    "id": "e",
+    "teks": "Kepada para peserta diharapkan agar hadir tepat waktu.",
+    "skor": 0,
+    "pengecoh_id": "preposisiDepanSubjek"
+   }
+  ],
+  "pembahasan": "Kalimat efektif memiliki subjek yang jelas dan tidak mubazir. 'Bagi/Kepada para peserta' membuat subjek hilang karena diawali preposisi. 'Para peserta-peserta' dan 'agar supaya' adalah pemborosan.",
+  "cara_cepat": "1) Coret opsi berawalan preposisi (bagi, kepada). 2) Coret yang punya kata ganda makna (para + ulang, agar supaya) (±20 detik).",
+  "jebakan": "Kalimat dengan 'bagi' di depan terdengar resmi, tetapi justru tidak bersubjek.",
+  "kata_kunci": [
+   "efektif"
+  ],
+  "rujukan": "Pedoman EYD Edisi V, Badan Pengembangan dan Pembinaan Bahasa (2022); Alwi dkk., Tata Bahasa Baku Bahasa Indonesia, Balai Pustaka",
+  "waktu_target_detik": 40
+ },
+ {
+  "id": "TWK-BHS-0004",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Bahasa Negara",
+  "subtopik": "Unsur kalimat",
+  "model_id": "TWK-BHS-02",
+  "tingkat": "sedang",
+  "teks": "\"Kepala dinas menyerahkan laporan tahunan kepada gubernur kemarin sore.\"\nFungsi frasa \"laporan tahunan\" dalam kalimat tersebut adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Predikat",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Objek",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "Keterangan",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Subjek",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Pelengkap",
+    "skor": 0,
+    "pengecoh_id": "objekVsPelengkap"
+   }
+  ],
+  "pembahasan": "Predikat 'menyerahkan' adalah verba transitif. 'Laporan tahunan' dapat menjadi subjek kalimat pasif ('Laporan tahunan diserahkan kepala dinas …'), jadi fungsinya objek. 'Kepada gubernur' dan 'kemarin sore' adalah keterangan.",
+  "cara_cepat": "Uji pasif: frasa yang bisa jadi subjek kalimat pasif = objek (±15 detik).",
+  "jebakan": "Pelengkap juga terletak setelah predikat, tetapi tidak bisa dijadikan subjek kalimat pasif.",
+  "rujukan": "Alwi dkk., Tata Bahasa Baku Bahasa Indonesia, Balai Pustaka",
+  "waktu_target_detik": 40
+ },
+ {
+  "id": "TWK-BHS-0005",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Bahasa Negara",
+  "subtopik": "Ide pokok",
+  "model_id": "TWK-BHS-03",
+  "tingkat": "sulit",
+  "teks": "Bacalah paragraf berikut.\n\"Digitalisasi layanan administrasi kependudukan memangkas waktu pengurusan dokumen dari beberapa hari menjadi beberapa jam. Warga tidak perlu lagi antre sejak pagi di kantor dinas. Petugas pun dapat mengalihkan waktunya untuk menangani kasus yang lebih rumit. Meski demikian, warga lanjut usia dan warga di daerah tanpa sinyal masih memerlukan layanan tatap muka.\"\nIde pokok paragraf tersebut adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Petugas dinas kini menangani kasus yang lebih rumit",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Warga tidak perlu lagi antre di kantor dinas",
+    "skor": 0,
+    "pengecoh_id": "rincianSempit"
+   },
+   {
+    "id": "c",
+    "teks": "Digitalisasi layanan kependudukan mempercepat pelayanan, tetapi layanan tatap muka masih diperlukan sebagian warga",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "Teknologi digital harus diterapkan di semua sektor pemerintahan",
+    "skor": 0,
+    "pengecoh_id": "simpulanTerlaluLuas"
+   },
+   {
+    "id": "e",
+    "teks": "Warga lanjut usia kesulitan memakai layanan digital",
+    "skor": 0,
+    "pengecoh_id": "rincianSempit"
+   }
+  ],
+  "pembahasan": "Kalimat pertama menyatakan gagasan utama (digitalisasi mempercepat layanan), kalimat kedua dan ketiga merinci manfaatnya, dan kalimat keempat memberi batasan. Ide pokok harus mencakup keduanya.",
+  "cara_cepat": "Cari kalimat umum, lalu periksa apakah ada kalimat 'meski demikian' yang ikut menjadi bagian gagasan (±25 detik).",
+  "jebakan": "Opsi antre dan lansia hanya mewakili satu kalimat. Opsi semua sektor pemerintahan lebih luas dari isi paragraf.",
+  "kata_kunci": [
+   "ide pokok"
+  ],
+  "rujukan": "Tarigan, Membaca sebagai Suatu Keterampilan Berbahasa, Angkasa; Pedoman EYD Edisi V, Badan Pengembangan dan Pembinaan Bahasa (2022)",
+  "waktu_target_detik": 60
+ },
+ {
+  "id": "TWK-BHS-0006",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Bahasa Negara",
+  "subtopik": "Kedudukan bahasa negara",
+  "model_id": "TWK-BHS-01",
+  "tingkat": "mudah",
+  "teks": "Ketentuan \"Bahasa Negara ialah Bahasa Indonesia\" terdapat dalam UUD NRI 1945 …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Pasal 36",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Pasal 32 ayat (2)",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Pasal 35",
+    "skor": 0,
+    "pengecoh_id": "tertukarPasal"
+   },
+   {
+    "id": "d",
+    "teks": "Pasal 36B",
+    "skor": 0,
+    "pengecoh_id": "tertukarPasal"
+   },
+   {
+    "id": "e",
+    "teks": "Pasal 36A",
+    "skor": 0,
+    "pengecoh_id": "tertukarPasal"
+   }
+  ],
+  "pembahasan": "Pasal 35: bendera Sang Merah Putih. Pasal 36: Bahasa Negara ialah Bahasa Indonesia. Pasal 36A: lambang negara Garuda Pancasila. Pasal 36B: lagu kebangsaan Indonesia Raya. Pasal 32 ayat (2) mengatur penghormatan bahasa daerah.",
+  "cara_cepat": "Urutan identitas: 35 bendera → 36 bahasa → 36A lambang → 36B lagu (±10 detik).",
+  "jebakan": "Pasal 35–36B berderet dan isinya sejenis sehingga mudah tertukar.",
+  "rujukan": "UUD NRI Tahun 1945 Pasal 35–36B",
+  "waktu_target_detik": 25
+ }
+]

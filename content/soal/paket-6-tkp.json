@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "TKP-PEL-0001",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Pelayanan Publik",
+  "subtopik": "Layanan saat ramai",
+  "model_id": "TKP-PEL",
+  "kerangka_id": "K-ANTRE",
+  "tingkat": "mudah",
+  "teks": "Antrean di loket Anda sangat panjang menjelang jam istirahat, sementara rekan di loket sebelah sedang cuti. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Meminta warga bersabar karena petugas hanya satu orang",
+    "skor": 3
+   },
+   {
+    "id": "b",
+    "teks": "Hanya melayani warga yang Anda kenal agar cepat selesai",
+    "skor": 1
+   },
+   {
+    "id": "c",
+    "teks": "Menunda istirahat, mempercepat layanan dengan memeriksa kelengkapan berkas warga di antrean lebih dulu",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "Tetap melayani sampai jam istirahat, lalu melanjutkan setelahnya",
+    "skor": 4
+   },
+   {
+    "id": "e",
+    "teks": "Menutup loket tepat waktu karena istirahat adalah hak pegawai",
+    "skor": 2
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (C): mendahulukan layanan dan mencari cara mempercepat 4 (D): tetap melayani, tetapi tidak berinisiatif mengurangi antrean 3 (A): netral, tidak menyelesaikan antrean 2 (E): menghindar dari beban layanan 1 (B): diskriminatif dan melanggar prinsip pelayanan Prinsip penentu: Opsi bernilai 5 bukan sekadar melayani lebih lama, tetapi juga mencari cara mempercepat layanan.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-PEL-0002",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Pelayanan Publik",
+  "subtopik": "Warga minta pengecualian prosedur",
+  "model_id": "TKP-PEL",
+  "kerangka_id": "K-ATURAN",
+  "tingkat": "sedang",
+  "teks": "Seorang warga lanjut usia datang mengurus dokumen, tetapi salah satu syaratnya kurang. Ia memohon agar dokumen tetap diproses karena rumahnya jauh. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menyarankan beliau menitipkan berkas kepada kerabat yang tinggal lebih dekat",
+    "skor": 3
+   },
+   {
+    "id": "b",
+    "teks": "Menjelaskan syarat dengan sabar, membantu mencari cara melengkapinya hari itu (misalnya lewat layanan daring), lalu memproses setelah lengkap",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "Memproses dokumen tanpa syarat lengkap karena kasihan",
+    "skor": 1
+   },
+   {
+    "id": "d",
+    "teks": "Menolak berkas karena tidak sesuai prosedur",
+    "skor": 2
+   },
+   {
+    "id": "e",
+    "teks": "Menjelaskan syarat yang kurang dan meminta beliau datang lagi setelah lengkap",
+    "skor": 4
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (B): tetap sesuai aturan sambil aktif membantu melengkapi 4 (E): sesuai aturan tetapi tidak membantu mencari solusi 3 (A): solusi tidak langsung dan menunda 2 (D): kaku dan pasif 1 (C): melanggar prosedur Prinsip penentu: Membantu tidak berarti melanggar aturan; skor 5 menggabungkan kepatuhan prosedur dan bantuan aktif.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-PEL-0003",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Pelayanan Publik",
+  "subtopik": "Menghadapi keluhan",
+  "model_id": "TKP-PEL",
+  "kerangka_id": "K-KELUHAN",
+  "tingkat": "mudah",
+  "teks": "Seorang warga marah-marah di depan loket karena permohonannya belum selesai melewati batas waktu yang dijanjikan. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Meminta maaf, mendengarkan dengan tenang, mengecek status berkasnya saat itu juga, lalu memberi kepastian waktu penyelesaian",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Meminta warga menurunkan suara karena mengganggu antrean",
+    "skor": 2
+   },
+   {
+    "id": "c",
+    "teks": "Meminta maaf dan berjanji akan menanyakan berkasnya kepada bagian terkait",
+    "skor": 4
+   },
+   {
+    "id": "d",
+    "teks": "Mempersilakan warga mengisi formulir pengaduan",
+    "skor": 3
+   },
+   {
+    "id": "e",
+    "teks": "Membalas dengan nada tinggi agar warga tidak semena-mena",
+    "skor": 1
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (A): menenangkan dan langsung memberi kepastian 4 (C): empatik tetapi tindak lanjutnya belum pasti 3 (D): prosedural tanpa penyelesaian 2 (B): fokus pada ketertiban, bukan masalah warga 1 (E): agresif Prinsip penentu: Keluhan diselesaikan dengan kepastian tindakan saat itu, bukan hanya permintaan maaf.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-PEL-0004",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Pelayanan Publik",
+  "subtopik": "Informasi di luar tugas",
+  "model_id": "TKP-PEL",
+  "kerangka_id": "K-INFO",
+  "tingkat": "sedang",
+  "teks": "Seorang warga bertanya kepada Anda tentang prosedur layanan yang ditangani bidang lain di kantor Anda. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menjelaskan informasi umum yang Anda ketahui lalu mengantarkan warga ke petugas bidang terkait",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Menyampaikan bahwa itu bukan tugas Anda",
+    "skor": 2
+   },
+   {
+    "id": "c",
+    "teks": "Menunjukkan letak ruangan bidang terkait dengan jelas",
+    "skor": 4
+   },
+   {
+    "id": "d",
+    "teks": "Menyarankan warga membaca papan informasi di lobi",
+    "skor": 3
+   },
+   {
+    "id": "e",
+    "teks": "Memberi jawaban asal agar warga cepat pergi",
+    "skor": 1
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (A): membantu tuntas sampai warga dilayani pihak yang tepat 4 (C): membantu tetapi tidak memastikan warga dilayani 3 (D): pasif, mengalihkan ke papan informasi 2 (B): menghindar 1 (E): menyesatkan warga Prinsip penentu: Pelayanan prima memastikan warga sampai ke petugas yang tepat, bukan sekadar ditunjukkan arah.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-PEL-0005",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Pelayanan Publik",
+  "subtopik": "Kerabat minta didahulukan",
+  "model_id": "TKP-PEL",
+  "kerangka_id": "K-ATURAN",
+  "tingkat": "sedang",
+  "teks": "Seorang kerabat datang ke kantor dan meminta berkasnya diproses lebih dulu daripada warga lain yang sudah antre. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Mengatakan akan mengusahakan, tetapi tetap memprosesnya sesuai urutan",
+    "skor": 3
+   },
+   {
+    "id": "b",
+    "teks": "Menyuruh kerabat datang lagi saat kantor sepi",
+    "skor": 2
+   },
+   {
+    "id": "c",
+    "teks": "Mendahulukan berkasnya karena ia keluarga sendiri",
+    "skor": 1
+   },
+   {
+    "id": "d",
+    "teks": "Meminta kerabat mengambil nomor antrean seperti warga lain",
+    "skor": 4
+   },
+   {
+    "id": "e",
+    "teks": "Menolak dengan sopan, menjelaskan aturan antrean, dan memastikan berkasnya diproses sesuai urutan dengan layanan yang sama baiknya",
+    "skor": 5
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (E): adil, sesuai aturan, dan tetap ramah 4 (D): adil tetapi kurang menjelaskan 3 (A): tidak jujur meski hasilnya adil 2 (B): menghindari situasi 1 (C): nepotisme Prinsip penentu: Keadilan pelayanan berlaku untuk semua; skor 5 menolak dengan penjelasan dan tetap melayani dengan baik.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-PEL-0006",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Pelayanan Publik",
+  "subtopik": "Sistem layanan bermasalah",
+  "model_id": "TKP-PEL",
+  "kerangka_id": "K-ANTRE",
+  "tingkat": "sulit",
+  "teks": "Sistem antrean daring mendadak error sehingga warga yang datang bingung urutan layanannya. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menghentikan layanan sampai sistem kembali normal",
+    "skor": 2
+   },
+   {
+    "id": "b",
+    "teks": "Melayani warga yang paling dekat dengan loket lebih dulu",
+    "skor": 3
+   },
+   {
+    "id": "c",
+    "teks": "Segera memberlakukan nomor antrean manual berdasarkan jam kedatangan, mengumumkannya, dan melaporkan gangguan ke tim TI",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "Melaporkan gangguan ke tim TI dan meminta warga menunggu sampai sistem pulih",
+    "skor": 4
+   },
+   {
+    "id": "e",
+    "teks": "Melayani warga yang memberi tambahan biaya agar didahulukan",
+    "skor": 1
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (C): menjaga layanan tetap berjalan adil sambil memperbaiki sistem 4 (D): melapor dengan benar tetapi layanan berhenti sementara 3 (B): layanan berjalan tetapi tidak adil 2 (A): pasif 1 (E): pungutan liar Prinsip penentu: Saat sistem gagal, skor 5 mencari cara sementara agar layanan tetap adil, bukan hanya menunggu perbaikan.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-PEL-0007",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Pelayanan Publik",
+  "subtopik": "Warga berkebutuhan khusus",
+  "model_id": "TKP-PEL",
+  "kerangka_id": "K-INFO",
+  "tingkat": "mudah",
+  "teks": "Seorang warga tunarungu datang ke loket dan kesulitan memahami penjelasan lisan Anda. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menuliskan penjelasan dengan bahasa sederhana atau memakai gambar, dan memastikan ia memahami setiap langkahnya",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Melewatinya dan melayani warga berikutnya",
+    "skor": 1
+   },
+   {
+    "id": "c",
+    "teks": "Meminta warga datang lagi bersama pendamping",
+    "skor": 3
+   },
+   {
+    "id": "d",
+    "teks": "Berbicara lebih pelan dan jelas agar gerak bibir mudah dibaca",
+    "skor": 4
+   },
+   {
+    "id": "e",
+    "teks": "Memberikan brosur dan mempersilakannya membaca sendiri",
+    "skor": 2
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (A): menyesuaikan cara layanan sampai warga paham 4 (D): berupaya tetapi belum tentu efektif 3 (C): menunda layanan 2 (E): pasif 1 (B): diskriminatif Prinsip penentu: Pelayanan inklusif menyesuaikan cara komunikasi dengan kebutuhan warga.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-PEL-0008",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Pelayanan Publik",
+  "subtopik": "Menyampaikan kabar buruk",
+  "model_id": "TKP-PEL",
+  "kerangka_id": "K-KELUHAN",
+  "tingkat": "sedang",
+  "teks": "Permohonan bantuan seorang warga ditolak karena tidak memenuhi kriteria. Warga tersebut meminta penjelasan kepada Anda. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Mengatakan bahwa keputusan bukan wewenang Anda",
+    "skor": 2
+   },
+   {
+    "id": "b",
+    "teks": "Menyarankan warga bertanya langsung kepada kepala bidang",
+    "skor": 3
+   },
+   {
+    "id": "c",
+    "teks": "Mengatakan permohonannya masih diproses agar warga tidak kecewa",
+    "skor": 1
+   },
+   {
+    "id": "d",
+    "teks": "Menjelaskan alasan penolakan secara jujur dan santun, lalu menginformasikan program lain atau jalur keberatan yang dapat ditempuh",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Menjelaskan alasan penolakan sesuai kriteria yang berlaku",
+    "skor": 4
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (D): jujur, empatik, dan memberi alternatif 4 (E): jujur tetapi tanpa solusi 3 (B): mengalihkan 2 (A): menghindar 1 (C): tidak jujur Prinsip penentu: Skor 5 tetap jujur tentang keputusan, tetapi menambahkan jalan keluar bagi warga.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-PEL-0009",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Pelayanan Publik",
+  "subtopik": "Gratifikasi dalam layanan",
+  "model_id": "TKP-PEL",
+  "kerangka_id": "K-ATURAN",
+  "tingkat": "sulit",
+  "teks": "Setelah dokumennya selesai, seorang warga memberikan amplop sebagai ucapan terima kasih karena merasa dilayani dengan cepat. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menolak dengan sopan, menjelaskan bahwa layanan tidak dipungut biaya, dan mempersilakan warga mengisi survei kepuasan",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Menerima amplop agar warga tidak tersinggung, lalu menyimpannya",
+    "skor": 2
+   },
+   {
+    "id": "c",
+    "teks": "Menyarankan warga menyumbangkannya ke kotak amal kantor",
+    "skor": 3
+   },
+   {
+    "id": "d",
+    "teks": "Menolak amplop dengan sopan",
+    "skor": 4
+   },
+   {
+    "id": "e",
+    "teks": "Menerima amplop dan menyarankan warga lain melakukan hal yang sama",
+    "skor": 1
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (A): menolak sambil mengedukasi dan mengarahkan apresiasi yang benar 4 (D): menolak tetapi tanpa edukasi 3 (C): tetap membuka peluang pemberian 2 (B): gratifikasi 1 (E): gratifikasi dan mendorong pungli Prinsip penentu: Menolak saja benar, tetapi skor 5 juga mencegah kejadian berulang dengan menjelaskan aturan.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-JEJ-0001",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Jejaring Kerja",
+  "subtopik": "Kerja lintas unit",
+  "model_id": "TKP-JEJ",
+  "kerangka_id": "K-TIM-BARU",
+  "tingkat": "mudah",
+  "teks": "Anda ditugaskan dalam tim lintas unit yang anggotanya belum saling mengenal. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Mengikuti arahan anggota yang paling senior",
+    "skor": 3
+   },
+   {
+    "id": "b",
+    "teks": "Memulai perkenalan, menawarkan pembagian peran sesuai keahlian, dan menyepakati cara komunikasi tim",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "Memperkenalkan diri dan menunggu ketua tim membagi tugas",
+    "skor": 4
+   },
+   {
+    "id": "d",
+    "teks": "Bekerja sendiri agar tidak bergantung pada anggota lain",
+    "skor": 2
+   },
+   {
+    "id": "e",
+    "teks": "Hanya mau bekerja sama dengan anggota dari unit sendiri",
+    "skor": 1
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (B): inisiatif membangun kerja sama 4 (C): terbuka tetapi menunggu 3 (A): pasif 2 (D): menghindari kolaborasi 1 (E): eksklusif Prinsip penentu: Jejaring kerja dibangun lewat inisiatif mengenal dan menyepakati cara kerja bersama.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-JEJ-0002",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Jejaring Kerja",
+  "subtopik": "Data dari unit lain terlambat",
+  "model_id": "TKP-JEJ",
+  "kerangka_id": "K-BERBAGI-INFO",
+  "tingkat": "sedang",
+  "teks": "Laporan Anda harus selesai besok, tetapi data dari unit lain belum dikirim. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menghubungi langsung penanggung jawab data, menanyakan kendalanya, dan menawarkan bantuan agar data dapat dikirim hari ini",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Mengarang data perkiraan agar laporan tepat waktu",
+    "skor": 1
+   },
+   {
+    "id": "c",
+    "teks": "Mengirim pesan pengingat resmi kepada unit tersebut",
+    "skor": 4
+   },
+   {
+    "id": "d",
+    "teks": "Menyusun laporan dengan data sementara dan memberi catatan",
+    "skor": 3
+   },
+   {
+    "id": "e",
+    "teks": "Melaporkan keterlambatan kepada atasan agar unit itu ditegur",
+    "skor": 2
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (A): komunikasi langsung dan solutif 4 (C): benar tetapi belum aktif menyelesaikan 3 (D): kompromi kualitas 2 (E): menyalahkan sebelum berkomunikasi 1 (B): manipulasi data Prinsip penentu: Skor 5 menyelesaikan hambatan bersama mitra, bukan sekadar mengingatkan atau melapor.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-JEJ-0003",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Jejaring Kerja",
+  "subtopik": "Konflik dengan rekan",
+  "model_id": "TKP-JEJ",
+  "kerangka_id": "K-REKAN-KONFLIK",
+  "tingkat": "sedang",
+  "teks": "Rekan satu tim sering menolak ide Anda dalam rapat sehingga hubungan kerja menjadi tegang. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Meminta atasan memindahkan Anda ke tim lain",
+    "skor": 2
+   },
+   {
+    "id": "b",
+    "teks": "Balas menolak setiap ide rekan tersebut",
+    "skor": 1
+   },
+   {
+    "id": "c",
+    "teks": "Mengalah dan tidak lagi menyampaikan ide",
+    "skor": 3
+   },
+   {
+    "id": "d",
+    "teks": "Mengajak rekan berdiskusi empat mata untuk memahami alasannya dan mencari titik temu demi tujuan tim",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Memperbaiki ide dengan data yang lebih kuat sebelum rapat berikutnya",
+    "skor": 4
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (D): menyelesaikan konflik secara langsung dan kolaboratif 4 (E): konstruktif tetapi tidak menyelesaikan hubungan 3 (C): menghindar 2 (A): lari dari masalah 1 (B): membalas Prinsip penentu: Konflik kerja diselesaikan dengan komunikasi langsung, bukan dihindari atau dibalas.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-JEJ-0004",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Jejaring Kerja",
+  "subtopik": "Berbagi pengetahuan",
+  "model_id": "TKP-JEJ",
+  "kerangka_id": "K-BERBAGI-INFO",
+  "tingkat": "mudah",
+  "teks": "Anda baru mengikuti pelatihan aplikasi pengelolaan arsip yang juga akan dipakai unit lain. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menyimpan materi untuk diri sendiri karena belum tentu dibutuhkan",
+    "skor": 2
+   },
+   {
+    "id": "b",
+    "teks": "Merahasiakan ilmu agar Anda tetap menjadi satu-satunya yang mahir",
+    "skor": 1
+   },
+   {
+    "id": "c",
+    "teks": "Menawarkan sesi berbagi singkat kepada unit lain dan menyiapkan panduan ringkas",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "Membagikan materi pelatihan kepada rekan yang meminta",
+    "skor": 4
+   },
+   {
+    "id": "e",
+    "teks": "Menjawab pertanyaan rekan jika ada yang bertanya",
+    "skor": 3
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (C): proaktif berbagi untuk kepentingan organisasi 4 (D): berbagi bila diminta 3 (E): reaktif 2 (A): pasif 1 (B): egois Prinsip penentu: Skor 5 berbagi sebelum diminta agar manfaat pelatihan meluas.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-JEJ-0005",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Jejaring Kerja",
+  "subtopik": "Kesalahan rekan berdampak tim",
+  "model_id": "TKP-JEJ",
+  "kerangka_id": "K-REKAN-KONFLIK",
+  "tingkat": "sulit",
+  "teks": "Anda menemukan kesalahan perhitungan dalam bagian laporan yang dikerjakan rekan, padahal laporan akan dikirim ke pimpinan sore ini. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Membiarkan karena itu tanggung jawab rekan",
+    "skor": 2
+   },
+   {
+    "id": "b",
+    "teks": "Memberi tahu rekan agar ia segera memperbaikinya",
+    "skor": 4
+   },
+   {
+    "id": "c",
+    "teks": "Melaporkan kesalahan rekan kepada pimpinan agar ia ditegur",
+    "skor": 1
+   },
+   {
+    "id": "d",
+    "teks": "Memperbaiki sendiri tanpa memberi tahu rekan",
+    "skor": 3
+   },
+   {
+    "id": "e",
+    "teks": "Segera memberi tahu rekan secara pribadi, membantunya memperbaiki, dan memastikan laporan tetap terkirim tepat waktu",
+    "skor": 5
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (E): kolaboratif, menjaga mutu dan tenggat 4 (B): benar tetapi belum ikut membantu 3 (D): menyelesaikan tetapi tidak transparan 2 (A): pasif 1 (C): menjatuhkan rekan Prinsip penentu: Memperbaiki diam-diam menyelesaikan masalah, tetapi tidak membangun kerja sama; skor 5 melibatkan rekan.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-JEJ-0006",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Jejaring Kerja",
+  "subtopik": "Koordinasi dengan instansi lain",
+  "model_id": "TKP-JEJ",
+  "kerangka_id": "K-TIM-BARU",
+  "tingkat": "sedang",
+  "teks": "Program Anda membutuhkan dukungan dari dinas lain, tetapi Anda belum punya kenalan di sana. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Mengirim surat resmi permohonan dukungan",
+    "skor": 4
+   },
+   {
+    "id": "b",
+    "teks": "Menjalankan program tanpa dukungan dinas lain",
+    "skor": 2
+   },
+   {
+    "id": "c",
+    "teks": "Menyerah karena koordinasi lintas instansi sulit",
+    "skor": 1
+   },
+   {
+    "id": "d",
+    "teks": "Meminta atasan yang menghubungi dinas tersebut",
+    "skor": 3
+   },
+   {
+    "id": "e",
+    "teks": "Mengirim surat resmi dan menindaklanjutinya dengan menghubungi pejabat terkait untuk menjadwalkan rapat koordinasi",
+    "skor": 5
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (E): formal sekaligus membangun hubungan aktif 4 (A): formal tetapi pasif menunggu 3 (D): bergantung pada atasan 2 (B): mengabaikan kebutuhan kolaborasi 1 (C): putus asa Prinsip penentu: Jejaring dibangun lewat jalur resmi yang ditindaklanjuti komunikasi langsung.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-JEJ-0007",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Jejaring Kerja",
+  "subtopik": "Rekan baru",
+  "model_id": "TKP-JEJ",
+  "kerangka_id": "K-TIM-BARU",
+  "tingkat": "mudah",
+  "teks": "Seorang pegawai pindahan baru bergabung di unit Anda dan terlihat canggung. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menyapa, memperkenalkannya kepada rekan lain, dan menjelaskan cara kerja unit",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Memberinya tugas-tugas yang tidak Anda sukai",
+    "skor": 1
+   },
+   {
+    "id": "c",
+    "teks": "Menunggu atasan memperkenalkannya",
+    "skor": 3
+   },
+   {
+    "id": "d",
+    "teks": "Menyapa dan mempersilakannya bertanya bila butuh bantuan",
+    "skor": 4
+   },
+   {
+    "id": "e",
+    "teks": "Membiarkannya beradaptasi sendiri",
+    "skor": 2
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (A): proaktif membantu adaptasi 4 (D): ramah tetapi menunggu 3 (C): pasif 2 (E): acuh 1 (B): memanfaatkan Prinsip penentu: Skor 5 mengambil inisiatif agar rekan baru cepat terlibat dalam tim.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-JEJ-0008",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Jejaring Kerja",
+  "subtopik": "Kesepakatan tim tidak dijalankan",
+  "model_id": "TKP-JEJ",
+  "kerangka_id": "K-REKAN-KONFLIK",
+  "tingkat": "sulit",
+  "teks": "Dalam proyek bersama, dua anggota tim tidak mengerjakan bagian yang sudah disepakati dan tenggat tinggal tiga hari. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Mengajak tim rapat singkat untuk memetakan kendala, membagi ulang tugas sesuai kemampuan, dan menyepakati target harian",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Melaporkan keduanya kepada atasan",
+    "skor": 2
+   },
+   {
+    "id": "c",
+    "teks": "Membiarkan proyek terlambat agar mereka mendapat teguran",
+    "skor": 1
+   },
+   {
+    "id": "d",
+    "teks": "Mengerjakan bagian mereka agar proyek selesai",
+    "skor": 3
+   },
+   {
+    "id": "e",
+    "teks": "Mengingatkan kedua anggota secara langsung tentang tenggat",
+    "skor": 4
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (A): menyelesaikan masalah tim secara kolaboratif 4 (E): benar tetapi belum menyelesaikan kendala 3 (D): menyelesaikan tugas tetapi membebani diri dan tidak mengatasi akar masalah 2 (B): melapor tanpa mencoba menyelesaikan 1 (C): mengorbankan tujuan tim Prinsip penentu: Skor 5 mengatasi akar masalah bersama tim, bukan mengambil alih atau melapor.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-SOS-0001",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Sosial Budaya",
+  "subtopik": "Adaptasi daerah baru",
+  "model_id": "TKP-SOS",
+  "kerangka_id": "K-BUDAYA-BARU",
+  "tingkat": "mudah",
+  "teks": "Anda ditempatkan di daerah dengan bahasa dan adat yang berbeda dari daerah asal Anda. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menghormati adat setempat dan bertanya bila ada yang tidak dipahami",
+    "skor": 4
+   },
+   {
+    "id": "b",
+    "teks": "Bergaul dengan sesama pendatang agar lebih nyaman",
+    "skor": 3
+   },
+   {
+    "id": "c",
+    "teks": "Membatasi interaksi hanya untuk urusan pekerjaan",
+    "skor": 2
+   },
+   {
+    "id": "d",
+    "teks": "Meminta warga menyesuaikan diri dengan kebiasaan Anda",
+    "skor": 1
+   },
+   {
+    "id": "e",
+    "teks": "Mempelajari bahasa dan adat setempat, aktif mengikuti kegiatan warga, dan menghormati kebiasaan mereka",
+    "skor": 5
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (E): adaptif dan aktif berbaur 4 (A): menghormati tetapi kurang aktif 3 (B): eksklusif 2 (C): menarik diri 1 (D): memaksakan budaya sendiri Prinsip penentu: Adaptasi terbaik adalah aktif mempelajari dan terlibat, bukan sekadar tidak melanggar.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-SOS-0002",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Sosial Budaya",
+  "subtopik": "Perbedaan keyakinan di kantor",
+  "model_id": "TKP-SOS",
+  "kerangka_id": "K-PERBEDAAN",
+  "tingkat": "sedang",
+  "teks": "Rekan kerja berbeda agama dengan sebagian besar pegawai dan merasa canggung saat jadwal rapat bertabrakan dengan waktu ibadahnya. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menganggap itu urusan pribadi rekan",
+    "skor": 2
+   },
+   {
+    "id": "b",
+    "teks": "Menyarankan rekan menyampaikannya sendiri kepada atasan",
+    "skor": 3
+   },
+   {
+    "id": "c",
+    "teks": "Meminta rekan mengikuti jadwal mayoritas",
+    "skor": 1
+   },
+   {
+    "id": "d",
+    "teks": "Memberi tahu rekan bahwa ia boleh izin sebentar untuk beribadah",
+    "skor": 4
+   },
+   {
+    "id": "e",
+    "teks": "Mengusulkan penyesuaian jadwal rapat agar semua pegawai dapat beribadah tanpa terganggu",
+    "skor": 5
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (E): toleran dan proaktif mencari solusi bersama 4 (D): toleran tetapi solusi sebatas izin 3 (B): pasif 2 (A): acuh 1 (C): intoleran Prinsip penentu: Skor 5 membuat lingkungan kerja yang menghormati semua keyakinan, bukan hanya memberi izin.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-SOS-0003",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Sosial Budaya",
+  "subtopik": "Candaan bernuansa SARA",
+  "model_id": "TKP-SOS",
+  "kerangka_id": "K-PERBEDAAN",
+  "tingkat": "sedang",
+  "teks": "Dalam grup percakapan kantor, seorang rekan mengirim candaan yang menyinggung suku tertentu, dan beberapa orang menertawakannya. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Tidak ikut menanggapi candaan itu",
+    "skor": 3
+   },
+   {
+    "id": "b",
+    "teks": "Keluar dari grup agar tidak terlibat",
+    "skor": 2
+   },
+   {
+    "id": "c",
+    "teks": "Ikut membalas dengan candaan tentang suku lain",
+    "skor": 1
+   },
+   {
+    "id": "d",
+    "teks": "Mengingatkan dengan sopan di grup bahwa candaan itu dapat menyinggung, lalu mengajak rekan tersebut berbicara secara pribadi",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Menegur rekan tersebut secara pribadi",
+    "skor": 4
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (D): tegas tetapi santun dan mencegah penyebaran 4 (E): menegur tetapi tidak meredam suasana grup 3 (A): diam 2 (B): menghindar 1 (C): memperkeruh Prinsip penentu: Skor 5 meluruskan di tempat kejadian dengan cara yang menjaga hubungan.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-SOS-0004",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Sosial Budaya",
+  "subtopik": "Kegiatan gotong royong",
+  "model_id": "TKP-SOS",
+  "kerangka_id": "K-BUDAYA-BARU",
+  "tingkat": "mudah",
+  "teks": "Warga sekitar kantor mengadakan kerja bakti membersihkan saluran air pada hari libur. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menyumbang konsumsi tanpa ikut bekerja",
+    "skor": 3
+   },
+   {
+    "id": "b",
+    "teks": "Ikut serta bila tidak ada acara keluarga",
+    "skor": 4
+   },
+   {
+    "id": "c",
+    "teks": "Tidak ikut karena bukan warga setempat",
+    "skor": 2
+   },
+   {
+    "id": "d",
+    "teks": "Mengeluh karena kegiatan itu mengganggu hari libur",
+    "skor": 1
+   },
+   {
+    "id": "e",
+    "teks": "Ikut serta dan mengajak rekan kantor terlibat sebagai bentuk kepedulian",
+    "skor": 5
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (E): peduli dan menggerakkan orang lain 4 (B): peduli bersyarat 3 (A): membantu tidak langsung 2 (C): menarik diri 1 (D): negatif Prinsip penentu: Skor 5 terlibat langsung dan mengajak orang lain.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-SOS-0005",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Sosial Budaya",
+  "subtopik": "Perbedaan pendapat dengan tokoh masyarakat",
+  "model_id": "TKP-SOS",
+  "kerangka_id": "K-PERBEDAAN",
+  "tingkat": "sulit",
+  "teks": "Saat sosialisasi program, seorang tokoh masyarakat menolak program karena dianggap tidak sesuai adat. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menunda sosialisasi sampai suasana tenang",
+    "skor": 2
+   },
+   {
+    "id": "b",
+    "teks": "Mendengarkan keberatannya, mempelajari nilai adat yang dimaksud, lalu berdiskusi bersama untuk menyesuaikan pelaksanaan tanpa melanggar aturan",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "Menjelaskan ulang manfaat program secara lebih rinci",
+    "skor": 4
+   },
+   {
+    "id": "d",
+    "teks": "Tetap menjalankan program karena sudah diputuskan pemerintah",
+    "skor": 1
+   },
+   {
+    "id": "e",
+    "teks": "Meminta kepala desa membujuk tokoh tersebut",
+    "skor": 3
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (B): menghormati adat dan mencari titik temu 4 (C): komunikatif tetapi satu arah 3 (E): bergantung pada pihak lain 2 (A): menunda 1 (D): memaksakan Prinsip penentu: Skor 5 menghormati budaya lokal sambil tetap mencapai tujuan program.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-SOS-0006",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Sosial Budaya",
+  "subtopik": "Rekan dari generasi berbeda",
+  "model_id": "TKP-SOS",
+  "kerangka_id": "K-PERBEDAAN",
+  "tingkat": "sedang",
+  "teks": "Rekan senior di unit Anda lebih suka rapat tatap muka, sedangkan rekan muda lebih suka koordinasi lewat pesan. Hal ini sering membuat informasi terlewat. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menyampaikan informasi penting melalui kedua cara",
+    "skor": 4
+   },
+   {
+    "id": "b",
+    "teks": "Mengikuti cara yang diinginkan atasan",
+    "skor": 3
+   },
+   {
+    "id": "c",
+    "teks": "Mengusulkan kesepakatan bersama: rapat singkat tatap muka untuk keputusan dan ringkasan tertulis di grup agar semua terinformasi",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "Menganggap rekan senior kurang mau beradaptasi",
+    "skor": 1
+   },
+   {
+    "id": "e",
+    "teks": "Membiarkan setiap orang memakai caranya sendiri",
+    "skor": 2
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (C): menjembatani perbedaan dengan solusi bersama 4 (A): solutif secara pribadi saja 3 (B): bergantung pada atasan 2 (E): membiarkan masalah 1 (D): berprasangka Prinsip penentu: Perbedaan generasi dijembatani dengan kesepakatan, bukan dipilih salah satu.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-SOS-0007",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Sosial Budaya",
+  "subtopik": "Bantuan sosial di lingkungan",
+  "model_id": "TKP-SOS",
+  "kerangka_id": "K-BUDAYA-BARU",
+  "tingkat": "mudah",
+  "teks": "Tetangga kos Anda yang juga perantau jatuh sakit dan tinggal sendirian. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menunggu ia meminta bantuan",
+    "skor": 2
+   },
+   {
+    "id": "b",
+    "teks": "Menjenguk, membantu memeriksakannya ke fasilitas kesehatan, dan memberi tahu keluarganya",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "Menjenguk dan membawakan makanan",
+    "skor": 4
+   },
+   {
+    "id": "d",
+    "teks": "Menghindarinya agar tidak tertular",
+    "skor": 1
+   },
+   {
+    "id": "e",
+    "teks": "Menanyakan kabarnya lewat pesan",
+    "skor": 3
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (B): peduli dan bertindak tuntas 4 (C): peduli tetapi belum tuntas 3 (E): perhatian minimal 2 (A): pasif 1 (D): egois Prinsip penentu: Skor 5 memastikan orang yang membutuhkan benar-benar tertolong.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-SOS-0008",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Sosial Budaya",
+  "subtopik": "Kebiasaan lokal di kantor",
+  "model_id": "TKP-SOS",
+  "kerangka_id": "K-BUDAYA-BARU",
+  "tingkat": "sulit",
+  "teks": "Di kantor baru Anda, pegawai terbiasa makan bersama sambil membahas pekerjaan saat istirahat, padahal Anda terbiasa istirahat sendiri. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Ikut bergabung sesekali untuk membangun keakraban, sambil tetap menjaga waktu istirahat yang Anda butuhkan",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Ikut bergabung setiap hari meskipun merasa kurang nyaman",
+    "skor": 4
+   },
+   {
+    "id": "c",
+    "teks": "Menyarankan kebiasaan itu dihentikan karena tidak profesional",
+    "skor": 1
+   },
+   {
+    "id": "d",
+    "teks": "Bergabung hanya bila diajak",
+    "skor": 3
+   },
+   {
+    "id": "e",
+    "teks": "Tetap istirahat sendiri karena itu hak Anda",
+    "skor": 2
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (A): adaptif dan seimbang 4 (B): adaptif tetapi mengabaikan kebutuhan diri 3 (D): pasif 2 (E): menarik diri 1 (C): menolak budaya setempat Prinsip penentu: Skor 5 beradaptasi dengan lingkungan tanpa kehilangan keseimbangan diri.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ }
+]

@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "TWK-NKR-0001",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Pilar Negara",
+  "subtopik": "Bhinneka Tunggal Ika",
+  "model_id": "TWK-NKR-01",
+  "tingkat": "mudah",
+  "teks": "Semboyan Bhinneka Tunggal Ika diambil dari kitab …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Arjunawiwaha karya Mpu Kanwa",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Sutasoma karya Mpu Tantular",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "Negarakertagama karya Mpu Tantular",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Negarakertagama karya Mpu Prapanca",
+    "skor": 0,
+    "pengecoh_id": "tertukarKitab"
+   },
+   {
+    "id": "e",
+    "teks": "Sutasoma karya Mpu Prapanca",
+    "skor": 0,
+    "pengecoh_id": "tertukarKitab"
+   }
+  ],
+  "pembahasan": "Semboyan Bhinneka Tunggal Ika berasal dari Kakawin Sutasoma karya Mpu Tantular pada masa Majapahit. Negarakertagama adalah karya Mpu Prapanca.",
+  "cara_cepat": "Pasangan hafalan: Sutasoma–Tantular, Negarakertagama–Prapanca (±10 detik).",
+  "jebakan": "Pengecoh menyilangkan nama kitab dan pengarang dari era Majapahit yang sama.",
+  "rujukan": "UUD NRI Tahun 1945 Pasal 36A; Kakawin Sutasoma (Mpu Tantular)",
+  "waktu_target_detik": 20
+ },
+ {
+  "id": "TWK-NKR-0002",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Pilar Negara",
+  "subtopik": "Pasal identitas negara",
+  "model_id": "TWK-NKR-01",
+  "tingkat": "mudah",
+  "teks": "Ketentuan \"Negara Indonesia adalah negara hukum\" terdapat dalam UUD NRI 1945 …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Pasal 28D ayat (1)",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Pasal 1 ayat (3)",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "Pasal 1 ayat (2)",
+    "skor": 0,
+    "pengecoh_id": "tertukarAyat"
+   },
+   {
+    "id": "d",
+    "teks": "Pasal 1 ayat (1)",
+    "skor": 0,
+    "pengecoh_id": "tertukarAyat"
+   },
+   {
+    "id": "e",
+    "teks": "Pasal 27 ayat (1)",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Pasal 1 ayat (1): negara kesatuan berbentuk republik; ayat (2): kedaulatan di tangan rakyat dan dilaksanakan menurut UUD; ayat (3): Negara Indonesia adalah negara hukum.",
+  "cara_cepat": "Urutan Pasal 1: bentuk → kedaulatan → negara hukum (±10 detik).",
+  "jebakan": "Ketiga ayat Pasal 1 berurutan dan sering tertukar.",
+  "rujukan": "UUD NRI Tahun 1945 Pasal 1",
+  "waktu_target_detik": 20
+ },
+ {
+  "id": "TWK-NKR-0003",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Pilar Negara",
+  "subtopik": "Wilayah negara",
+  "model_id": "TWK-NKR-01",
+  "tingkat": "sulit",
+  "teks": "Deklarasi Djuanda pada 13 Desember 1957 penting bagi keutuhan NKRI karena …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menetapkan zona ekonomi eksklusif selebar 200 mil laut",
+    "skor": 0,
+    "pengecoh_id": "tertukarPeristiwa"
+   },
+   {
+    "id": "b",
+    "teks": "Mengembalikan Irian Barat ke pangkuan Indonesia",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Menetapkan batas darat Indonesia dengan Malaysia",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Membubarkan negara Republik Indonesia Serikat",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Menyatakan laut di antara dan di sekitar pulau-pulau Indonesia sebagai bagian wilayah negara",
+    "skor": 5
+   }
+  ],
+  "pembahasan": "Deklarasi Djuanda menyatakan bahwa laut di antara dan di sekitar pulau-pulau Indonesia merupakan satu kesatuan wilayah, sehingga Indonesia menjadi negara kepulauan. Konsep ini kemudian dikukuhkan dalam Pasal 25A UUD NRI 1945.",
+  "cara_cepat": "Djuanda = laut antarpulau jadi wilayah = negara kepulauan (±10 detik).",
+  "jebakan": "Zona ekonomi eksklusif juga soal laut, tetapi diatur kemudian melalui UU No. 5 Tahun 1983.",
+  "rujukan": "UUD NRI Tahun 1945 Pasal 25A; UU No. 4 Prp Tahun 1960 tentang Perairan Indonesia",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TWK-NAS-0008",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Nasionalisme",
+  "subtopik": "Lagu kebangsaan",
+  "model_id": "TWK-NAS-01",
+  "tingkat": "mudah",
+  "teks": "Pencipta lagu kebangsaan Indonesia Raya adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Wage Rudolf Supratman",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Kusbini",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Husein Mutahar",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Ismail Marzuki",
+    "skor": 0,
+    "pengecoh_id": "tertukarTokoh"
+   },
+   {
+    "id": "e",
+    "teks": "Cornel Simanjuntak",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Indonesia Raya diciptakan W.R. Supratman dan pertama kali diperdengarkan pada Kongres Pemuda II, 28 Oktober 1928. Ismail Marzuki, Cornel Simanjuntak, Kusbini, dan H. Mutahar adalah pencipta lagu nasional lain.",
+  "cara_cepat": "Indonesia Raya = W.R. Supratman = Kongres Pemuda II (±5 detik).",
+  "jebakan": "Pengecoh semuanya pencipta lagu perjuangan atau lagu nasional.",
+  "rujukan": "UU No. 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan",
+  "waktu_target_detik": 15
+ },
+ {
+  "id": "TWK-INT-0007",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Integritas",
+  "subtopik": "Nilai dasar ASN",
+  "model_id": "TWK-INT-02",
+  "tingkat": "sedang",
+  "teks": "Panduan perilaku \"melaksanakan tugas dengan jujur, bertanggung jawab, cermat, disiplin, dan berintegritas tinggi\" merupakan wujud nilai BerAKHLAK …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Akuntabel",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Kompeten",
+    "skor": 0,
+    "pengecoh_id": "tertukarBerakhlak"
+   },
+   {
+    "id": "c",
+    "teks": "Loyal",
+    "skor": 0,
+    "pengecoh_id": "tertukarBerakhlak"
+   },
+   {
+    "id": "d",
+    "teks": "Berorientasi pelayanan",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Harmonis",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Dalam panduan perilaku BerAKHLAK, Akuntabel berarti melaksanakan tugas dengan jujur, bertanggung jawab, cermat, disiplin, dan berintegritas tinggi; menggunakan barang milik negara secara bertanggung jawab; dan tidak menyalahgunakan kewenangan.",
+  "cara_cepat": "Kata kunci 'jujur, bertanggung jawab, berintegritas' → Akuntabel; 'terus belajar' → Kompeten (±10 detik).",
+  "jebakan": "Kompeten berkaitan dengan peningkatan kemampuan, bukan kejujuran dan tanggung jawab.",
+  "rujukan": "SE Menteri PANRB No. 20 Tahun 2021 tentang Implementasi Core Values dan Employer Branding ASN",
+  "waktu_target_detik": 30
+ },
+ {
+  "id": "TWK-BEL-0007",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Bela Negara",
+  "subtopik": "Dasar hukum",
+  "model_id": "TWK-BEL-01",
+  "tingkat": "sedang",
+  "teks": "Ketentuan \"Tiap-tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara\" terdapat dalam UUD NRI 1945 …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Pasal 31 ayat (2)",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Pasal 30 ayat (2)",
+    "skor": 0,
+    "pengecoh_id": "tertukarAyat"
+   },
+   {
+    "id": "c",
+    "teks": "Pasal 27 ayat (3)",
+    "skor": 0,
+    "pengecoh_id": "tertukarPasal"
+   },
+   {
+    "id": "d",
+    "teks": "Pasal 30 ayat (1)",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Pasal 30 ayat (3)",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Pasal 30 ayat (1) mengatur hak dan kewajiban ikut serta dalam usaha pertahanan dan keamanan negara. Pasal 27 ayat (3) mengatur upaya pembelaan negara.",
+  "cara_cepat": "'Pertahanan dan keamanan' → 30(1); 'pembelaan negara' → 27(3) (±10 detik).",
+  "jebakan": "Pasal 27 ayat (3) isinya mirip, tetapi objeknya pembelaan negara.",
+  "rujukan": "UUD NRI Tahun 1945 Pasal 30 ayat (1)",
+  "waktu_target_detik": 25
+ },
+ {
+  "id": "TWK-BHS-0007",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Bahasa Negara",
+  "subtopik": "Kata baku",
+  "model_id": "TWK-BHS-01",
+  "tingkat": "mudah",
+  "teks": "Kelompok kata yang semuanya baku adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "jadwal, kualitas, obyek",
+    "skor": 0,
+    "pengecoh_id": "serapanPopuler"
+   },
+   {
+    "id": "b",
+    "teks": "jadual, kwalitas, obyek",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "jadwal, kualitas, objek",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "jadual, kualitas, objek",
+    "skor": 0,
+    "pengecoh_id": "serapanPopuler"
+   },
+   {
+    "id": "e",
+    "teks": "jadwal, kwalitas, objek",
+    "skor": 0,
+    "pengecoh_id": "serapanPopuler"
+   }
+  ],
+  "pembahasan": "Menurut KBBI, bentuk baku adalah jadwal, kualitas, dan objek. Jadual, kwalitas, dan obyek adalah bentuk tidak baku.",
+  "cara_cepat": "Cari satu kata tidak baku di setiap opsi (±10 detik).",
+  "jebakan": "Setiap pengecoh hanya mengganti satu kata dengan ejaan lama yang tidak baku.",
+  "kata_kunci": [
+   "semuanya baku"
+  ],
+  "rujukan": "KBBI Daring, Badan Pengembangan dan Pembinaan Bahasa (kbbi.kemdikbud.go.id)",
+  "waktu_target_detik": 20
+ },
+ {
+  "id": "TWK-BHS-0008",
+  "versi": 1,
+  "subtes": "TWK",
+  "topik": "Bahasa Negara",
+  "subtopik": "Huruf kapital",
+  "model_id": "TWK-BHS-01",
+  "tingkat": "sedang",
+  "teks": "Kalimat yang penggunaan huruf kapitalnya sesuai dengan EYD Edisi V adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Kami berangkat ke Bandung pada hari senin.",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "Kami berangkat ke Bandung pada hari Senin.",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "Kami berangkat ke Bandung pada Hari Senin.",
+    "skor": 0,
+    "pengecoh_id": "kapitalBerlebih"
+   },
+   {
+    "id": "d",
+    "teks": "Kami Berangkat ke Bandung pada hari Senin.",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Kami berangkat ke bandung pada hari Senin.",
+    "skor": 0,
+    "pengecoh_id": "kapitalKurang"
+   }
+  ],
+  "pembahasan": "Huruf kapital dipakai pada huruf pertama nama geografi (Bandung) dan nama hari (Senin). Kata 'hari' bukan bagian nama sehingga ditulis kecil.",
+  "cara_cepat": "Cek tiga hal: nama kota kapital, nama hari kapital, kata umum ('hari', 'berangkat') kecil (±15 detik).",
+  "jebakan": "'Hari Senin' dengan H kapital adalah kesalahan paling umum.",
+  "rujukan": "Pedoman EYD Edisi V, Badan Pengembangan dan Pembinaan Bahasa (2022)",
+  "waktu_target_detik": 30
+ },
+ {
+  "id": "TIU-ANA-0010",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analogi verbal",
+  "model_id": "VER-ANA-01",
+  "tingkat": "mudah",
+  "teks": "GURU : MENGAJAR = HAKIM : …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "HUKUM",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "PENGADILAN",
+    "skor": 0,
+    "pengecoh_id": "hubunganBeda"
+   },
+   {
+    "id": "c",
+    "teks": "MENGADILI",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "TERDAKWA",
+    "skor": 0,
+    "pengecoh_id": "hubunganBeda"
+   },
+   {
+    "id": "e",
+    "teks": "PALU",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Hubungan: guru melakukan pekerjaan mengajar (profesi → kegiatan). Hakim melakukan pekerjaan mengadili.",
+  "cara_cepat": "Kalimat uji 'tugas A adalah B' (±10 detik).",
+  "jebakan": "Pengadilan adalah tempat, terdakwa adalah pihak yang diadili, palu adalah alat.",
+  "waktu_target_detik": 20
+ },
+ {
+  "id": "TIU-SIL-0009",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Silogisme",
+  "model_id": "VER-SIL-02",
+  "tingkat": "sedang",
+  "teks": "Jika rapat sudah dimulai, pintu ruang rapat ditutup.\nPintu ruang rapat tidak ditutup.\nSimpulan yang tepat adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Rapat belum dimulai",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Pintu ruang rapat rusak",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "Rapat sudah dimulai",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "Rapat dibatalkan",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "Tidak dapat ditarik simpulan yang pasti",
+    "skor": 0,
+    "pengecoh_id": "tollensDiragukan"
+   }
+  ],
+  "pembahasan": "Modus tollens: jika p maka q; q tidak terjadi → p tidak terjadi. Pintu tidak ditutup, maka rapat belum dimulai.",
+  "cara_cepat": "p → q, q ✗ → p ✗ (±10 detik).",
+  "jebakan": "'Rapat dibatalkan' terlalu jauh; yang pasti hanya rapat belum dimulai.",
+  "waktu_target_detik": 30
+ },
+ {
+  "id": "TIU-ANL-0009",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Verbal",
+  "subtopik": "Analitis",
+  "model_id": "VER-ANL-01",
+  "tingkat": "mudah",
+  "teks": "Empat toko (A, B, C, D) buka pada jam yang berbeda.\n• Toko A buka lebih awal daripada toko B.\n• Toko C buka paling akhir.\n• Toko D buka lebih awal daripada toko A.\nToko yang buka paling awal adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "A",
+    "skor": 0,
+    "pengecoh_id": "salahHitungUrutan"
+   },
+   {
+    "id": "b",
+    "teks": "Tidak dapat ditentukan",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "D",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "C",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "B",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "D < A < B, dan C paling akhir. Urutan buka: D, A, B, C.",
+  "cara_cepat": "Rangkai tanda '<' menjadi satu garis (±15 detik).",
+  "jebakan": "A buka lebih awal dari B, tetapi D lebih awal lagi.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TIU-HIT-0007",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Numerik",
+  "subtopik": "Berhitung",
+  "model_id": "NUM-HIT-01",
+  "tingkat": "mudah",
+  "teks": "Hasil dari 25% × 360 + 1/3 × 120 adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "150",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "125",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "teks": "120",
+    "skor": 0,
+    "pengecoh_id": "salahHitung"
+   },
+   {
+    "id": "d",
+    "teks": "140",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "teks": "130",
+    "skor": 5
+   }
+  ],
+  "pembahasan": "25% × 360 = 360 ÷ 4 = 90. 1/3 × 120 = 40. Jumlah 90 + 40 = 130.",
+  "cara_cepat": "Ubah 25% menjadi 1/4, lalu bagi langsung (±10 detik).",
+  "jebakan": "120 muncul bila 1/3 × 120 dihitung dengan membagi 4 (90 + 30); pakai pecahan yang tertulis untuk setiap suku.",
+  "waktu_target_detik": 25
+ },
+ {
+  "id": "TIU-DER-0006",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Numerik",
+  "subtopik": "Deret",
+  "model_id": "NUM-DER-02",
+  "tingkat": "mudah",
+  "teks": "3, 6, 12, 24, …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "42",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "36",
+    "skor": 0,
+    "pengecoh_id": "dikiraAritmetika"
+   },
+   {
+    "id": "c",
+    "teks": "50",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "48",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "46",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Setiap suku dikali 2: 3 × 2 = 6, 6 × 2 = 12, 12 × 2 = 24, 24 × 2 = 48.",
+  "cara_cepat": "Bandingkan rasio, bukan selisih: 6/3 = 12/6 = 2 (±10 detik).",
+  "jebakan": "36 diperoleh bila deret dianggap bertambah 12 (selisih terakhir), padahal selisihnya berlipat.",
+  "waktu_target_detik": 20
+ },
+ {
+  "id": "TIU-SC-0008",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Numerik",
+  "subtopik": "Soal cerita",
+  "model_id": "NUM-SC-03",
+  "tingkat": "sedang",
+  "teks": "Perbandingan umur Ayu dan Bima adalah 3 : 5. Jumlah umur mereka 32 tahun. Umur Bima adalah …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "24 tahun",
+    "skor": 0
+   },
+   {
+    "id": "b",
+    "teks": "12 tahun",
+    "skor": 0,
+    "pengecoh_id": "tertukarBagian"
+   },
+   {
+    "id": "c",
+    "teks": "16 tahun",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "teks": "20 tahun",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "18 tahun",
+    "skor": 0
+   }
+  ],
+  "pembahasan": "Jumlah bagian 3 + 5 = 8. Satu bagian = 32 ÷ 8 = 4 tahun. Umur Bima = 5 × 4 = 20 tahun (Ayu 12 tahun).",
+  "cara_cepat": "Satu bagian = total ÷ jumlah perbandingan, lalu kalikan bagian yang ditanya (±15 detik).",
+  "jebakan": "12 tahun adalah umur Ayu; pastikan bagian yang dikalikan adalah milik Bima.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TIU-FIG-0026",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Figural",
+  "subtopik": "Serial figural",
+  "model_id": "FIG-SER-01",
+  "tingkat": "mudah",
+  "teks": "Gambar yang tepat untuk melanjutkan pola berikut adalah …",
+  "gambar_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 556 100\" role=\"img\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><line x1=\"34.4\" y1=\"65.6\" x2=\"67.0\" y2=\"33.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"75.5,24.5 57.8,29.5 70.5,42.2\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"117\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><line x1=\"148.4\" y1=\"34.4\" x2=\"181.0\" y2=\"67.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"189.5,75.5 184.5,57.8 171.8,70.5\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"231\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><line x1=\"293.6\" y1=\"34.4\" x2=\"261.0\" y2=\"67.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"252.5,75.5 270.2,70.5 257.5,57.8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"345\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><line x1=\"407.6\" y1=\"65.6\" x2=\"375.0\" y2=\"33.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"366.5,24.5 371.5,42.2 384.2,29.5\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"459\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><text x=\"506\" y=\"64\" text-anchor=\"middle\" font-size=\"44\" font-family=\"sans-serif\" fill=\"currentColor\">?</text></svg>",
+  "opsi": [
+   {
+    "id": "a",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><line x1=\"34.4\" y1=\"65.6\" x2=\"67.0\" y2=\"33.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"75.5,24.5 57.8,29.5 70.5,42.2\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><line x1=\"65.6\" y1=\"65.6\" x2=\"33.0\" y2=\"33.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"24.5,24.5 29.5,42.2 42.2,29.5\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><line x1=\"34.4\" y1=\"34.4\" x2=\"67.0\" y2=\"67.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"75.5,75.5 70.5,57.8 57.8,70.5\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+    "skor": 0
+   },
+   {
+    "id": "d",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><line x1=\"65.6\" y1=\"34.4\" x2=\"33.0\" y2=\"67.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"24.5,75.5 42.2,70.5 29.5,57.8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+    "skor": 0,
+    "pengecoh_id": "rotasiArahTerbalik"
+   },
+   {
+    "id": "e",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"72.0\" x2=\"50.0\" y2=\"26.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"50.0,14.0 41.0,30.0 59.0,30.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+    "skor": 0,
+    "pengecoh_id": "salahSudut"
+   }
+  ],
+  "pembahasan": "Panah berputar 90° searah jarum jam setiap langkah: kanan atas → kanan bawah → kiri bawah → kiri atas → kembali ke kanan atas.",
+  "cara_cepat": "Empat langkah 90° = satu putaran penuh; langkah ke-5 sama dengan langkah ke-1 (±10 detik).",
+  "jebakan": "Panah ke atas (0°) adalah hasil memutar 45°, bukan 90°.",
+  "waktu_target_detik": 30
+ },
+ {
+  "id": "TIU-FIG-0027",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Figural",
+  "subtopik": "Ketidaksamaan figural",
+  "model_id": "FIG-BED-01",
+  "tingkat": "sulit",
+  "teks": "Di antara lima gambar berikut, gambar yang berbeda dari yang lain adalah …",
+  "gambar_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 556 130\" role=\"img\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><text x=\"50\" y=\"120\" text-anchor=\"middle\" font-size=\"15\" font-family=\"sans-serif\" fill=\"currentColor\">1</text><line x1=\"82.0\" y1=\"36.0\" x2=\"16.0\" y2=\"36.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"82.0,36.0 70.0,70.0 58.0,36.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"117\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><text x=\"164\" y=\"120\" text-anchor=\"middle\" font-size=\"15\" font-family=\"sans-serif\" fill=\"currentColor\">2</text><line x1=\"150.0\" y1=\"18.0\" x2=\"150.0\" y2=\"84.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"150.0,18.0 184.0,30.0 150.0,42.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"231\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><text x=\"278\" y=\"120\" text-anchor=\"middle\" font-size=\"15\" font-family=\"sans-serif\" fill=\"currentColor\">3</text><line x1=\"292.0\" y1=\"82.0\" x2=\"292.0\" y2=\"16.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"292.0,82.0 258.0,70.0 292.0,58.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"345\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><text x=\"392\" y=\"120\" text-anchor=\"middle\" font-size=\"15\" font-family=\"sans-serif\" fill=\"currentColor\">4</text><line x1=\"360.0\" y1=\"36.0\" x2=\"426.0\" y2=\"36.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"360.0,36.0 372.0,70.0 384.0,36.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"459\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><text x=\"506\" y=\"120\" text-anchor=\"middle\" font-size=\"15\" font-family=\"sans-serif\" fill=\"currentColor\">5</text><line x1=\"474.0\" y1=\"64.0\" x2=\"540.0\" y2=\"64.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"474.0,64.0 486.0,30.0 498.0,64.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Gambar 2",
+    "skor": 0,
+    "pengecoh_id": "rotasiDianggapBeda"
+   },
+   {
+    "id": "b",
+    "teks": "Gambar 1",
+    "skor": 0,
+    "pengecoh_id": "rotasiDianggapBeda"
+   },
+   {
+    "id": "c",
+    "teks": "Gambar 4",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "Gambar 3",
+    "skor": 0,
+    "pengecoh_id": "rotasiDianggapBeda"
+   },
+   {
+    "id": "e",
+    "teks": "Gambar 5",
+    "skor": 0,
+    "pengecoh_id": "rotasiDianggapBeda"
+   }
+  ],
+  "pembahasan": "Empat gambar adalah bendera yang sama dengan rotasi berbeda. Gambar 4 adalah bendera yang dicerminkan lalu diputar sehingga kainnya berada di sisi lain tiang.",
+  "cara_cepat": "Putar setiap gambar dalam bayangan sampai tiangnya tegak; bendera asli berkibar ke kanan (±20 detik).",
+  "jebakan": "Gambar 4 dan 5 sama-sama diputar 270°, sehingga yang berbeda mudah dikira gambar 5.",
+  "kata_kunci": [
+   "berbeda"
+  ],
+  "waktu_target_detik": 45
+ },
+ {
+  "id": "TIU-FIG-0028",
+  "versi": 1,
+  "subtes": "TIU",
+  "topik": "Figural",
+  "subtopik": "Analogi figural",
+  "model_id": "FIG-ANA-01",
+  "tingkat": "sedang",
+  "teks": "Gambar 1 berhubungan dengan gambar 2. Gambar yang tepat menggantikan tanda tanya agar gambar 3 berhubungan dengan cara yang sama adalah …",
+  "gambar_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 442 100\" role=\"img\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><line x1=\"36.0\" y1=\"18.0\" x2=\"36.0\" y2=\"84.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"36.0,18.0 70.0,30.0 36.0,42.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"107.0\" y=\"58\" text-anchor=\"middle\" font-size=\"18\" font-family=\"sans-serif\" fill=\"currentColor\">:</text><rect x=\"117\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><line x1=\"178.0\" y1=\"82.0\" x2=\"178.0\" y2=\"16.0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"178.0,82.0 144.0,70.0 178.0,58.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"221.0\" y=\"58\" text-anchor=\"middle\" font-size=\"18\" font-family=\"sans-serif\" fill=\"currentColor\">=</text><rect x=\"231\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><polygon points=\"260.0,20.0 274.0,20.0 274.0,64.0 298.0,64.0 298.0,80.0 260.0,80.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"335.0\" y=\"58\" text-anchor=\"middle\" font-size=\"18\" font-family=\"sans-serif\" fill=\"currentColor\">:</text><rect x=\"345\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><text x=\"392\" y=\"64\" text-anchor=\"middle\" font-size=\"44\" font-family=\"sans-serif\" fill=\"currentColor\">?</text></svg>",
+  "opsi": [
+   {
+    "id": "a",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><polygon points=\"68.0,80.0 54.0,80.0 54.0,36.0 30.0,36.0 30.0,20.0 68.0,20.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><polygon points=\"32.0,20.0 46.0,20.0 46.0,64.0 70.0,64.0 70.0,80.0 32.0,80.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+    "skor": 0
+   },
+   {
+    "id": "c",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><polygon points=\"68.0,20.0 54.0,20.0 54.0,64.0 30.0,64.0 30.0,80.0 68.0,80.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+    "skor": 0,
+    "pengecoh_id": "cerminBukanRotasi"
+   },
+   {
+    "id": "d",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><polygon points=\"20.0,68.0 20.0,54.0 64.0,54.0 64.0,30.0 80.0,30.0 80.0,68.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+    "skor": 0
+   },
+   {
+    "id": "e",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\" stroke-width=\"2\"/><polygon points=\"80.0,32.0 80.0,46.0 36.0,46.0 36.0,70.0 20.0,70.0 20.0,32.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+    "skor": 0,
+    "pengecoh_id": "salahSudut"
+   }
+  ],
+  "pembahasan": "Aturan: gambar diputar 180°. Bendera menghadap kanan atas menjadi menghadap kiri bawah; bentuk L diputar 180° sehingga kakinya berada di kiri atas.",
+  "cara_cepat": "Rotasi 180° = atas jadi bawah dan kiri jadi kanan sekaligus (±15 detik).",
+  "jebakan": "Cermin tegak hanya menukar kiri-kanan; atas-bawah tetap.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-PEL-0010",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Pelayanan Publik",
+  "subtopik": "Layanan di luar jam kerja",
+  "model_id": "TKP-PEL",
+  "kerangka_id": "K-ANTRE",
+  "tingkat": "mudah",
+  "teks": "Lima menit sebelum jam layanan berakhir, seorang warga datang tergesa-gesa untuk mengambil dokumen yang sudah selesai. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Melayaninya sambil mengingatkan jam layanan untuk lain kali",
+    "skor": 4
+   },
+   {
+    "id": "b",
+    "teks": "Memintanya datang besok pagi sebagai antrean pertama",
+    "skor": 3
+   },
+   {
+    "id": "c",
+    "teks": "Melayaninya dengan ramah sampai dokumen diterima",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "Meminta biaya tambahan karena di luar jam sibuk",
+    "skor": 1
+   },
+   {
+    "id": "e",
+    "teks": "Menolak karena loket akan segera ditutup",
+    "skor": 2
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (C): mengutamakan layanan 4 (A): melayani tetapi kurang ramah 3 (B): menunda 2 (E): kaku 1 (D): pungutan liar Prinsip penentu: Selama masih dalam jam layanan, skor 5 melayani tuntas dengan ramah.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 25
+ },
+ {
+  "id": "TKP-JEJ-0009",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Jejaring Kerja",
+  "subtopik": "Berbagi kontak mitra",
+  "model_id": "TKP-JEJ",
+  "kerangka_id": "K-BERBAGI-INFO",
+  "tingkat": "sedang",
+  "teks": "Rekan dari unit lain membutuhkan kontak narasumber yang pernah bekerja sama dengan unit Anda. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Mengatakan Anda tidak menyimpan kontaknya",
+    "skor": 2
+   },
+   {
+    "id": "b",
+    "teks": "Menyarankan rekan mencari kontak itu di internet",
+    "skor": 3
+   },
+   {
+    "id": "c",
+    "teks": "Memberikan kontak narasumber kepada rekan",
+    "skor": 4
+   },
+   {
+    "id": "d",
+    "teks": "Menghubungi narasumber lebih dulu untuk meminta izin, lalu memperkenalkan rekan Anda kepadanya",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Menolak karena narasumber itu mitra unit Anda",
+    "skor": 1
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (D): membangun jejaring dan menghormati privasi mitra 4 (C): membantu tetapi tanpa izin pemilik kontak 3 (B): mengalihkan 2 (A): tidak jujur 1 (E): egois Prinsip penentu: Skor 5 membantu sambil menjaga kepercayaan mitra.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 30
+ },
+ {
+  "id": "TKP-SOS-0009",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Sosial Budaya",
+  "subtopik": "Perbedaan makanan",
+  "model_id": "TKP-SOS",
+  "kerangka_id": "K-PERBEDAAN",
+  "tingkat": "mudah",
+  "teks": "Unit Anda akan mengadakan makan bersama, dan beberapa rekan memiliki pantangan makanan karena alasan agama dan kesehatan. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Meminta rekan yang berpantangan membawa makanan sendiri",
+    "skor": 3
+   },
+   {
+    "id": "b",
+    "teks": "Memilih menu yang umumnya disukai banyak orang",
+    "skor": 4
+   },
+   {
+    "id": "c",
+    "teks": "Menanyakan kebutuhan setiap rekan dan memastikan menu yang disediakan aman untuk semua",
+    "skor": 5
+   },
+   {
+    "id": "d",
+    "teks": "Menyerahkan pemilihan menu kepada katering",
+    "skor": 2
+   },
+   {
+    "id": "e",
+    "teks": "Memesan menu favorit Anda sendiri",
+    "skor": 1
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (C): inklusif dan proaktif 4 (B): baik tetapi tidak memastikan semua terlayani 3 (A): membebani rekan 2 (D): pasif 1 (E): egois Prinsip penentu: Skor 5 memastikan kegiatan bersama nyaman bagi semua.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 25
+ },
+ {
+  "id": "TKP-TIK-0005",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "TIK",
+  "subtopik": "Digitalisasi arsip",
+  "model_id": "TKP-TIK",
+  "kerangka_id": "K-TEKNO-BARU",
+  "tingkat": "sedang",
+  "teks": "Arsip unit Anda masih berupa kertas dan sering sulit dicari. Kantor belum memiliki program digitalisasi. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Merapikan arsip kertas dengan sistem penomoran yang lebih baik",
+    "skor": 4
+   },
+   {
+    "id": "b",
+    "teks": "Mengusulkan digitalisasi arsip bertahap kepada atasan, lengkap dengan contoh penyimpanan daring yang aman dan sesuai aturan",
+    "skor": 5
+   },
+   {
+    "id": "c",
+    "teks": "Memotret arsip penting dengan ponsel pribadi agar mudah dicari",
+    "skor": 3
+   },
+   {
+    "id": "d",
+    "teks": "Membuang arsip lama agar lemari tidak penuh",
+    "skor": 1
+   },
+   {
+    "id": "e",
+    "teks": "Menunggu kantor membuat program digitalisasi",
+    "skor": 2
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (B): inovatif dan tetap sesuai aturan 4 (A): perbaikan tanpa teknologi 3 (C): berisiko bagi keamanan data 2 (E): pasif 1 (D): melanggar aturan kearsipan Prinsip penentu: Inovasi teknologi diusulkan melalui jalur resmi dan memperhatikan keamanan data.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 30
+ },
+ {
+  "id": "TKP-INF-0005",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "TIK",
+  "subtopik": "Kata sandi bersama",
+  "model_id": "TKP-INF",
+  "kerangka_id": "K-DATA-MINTA",
+  "tingkat": "sulit",
+  "teks": "Rekan meminta kata sandi akun sistem kepegawaian milik Anda agar dapat mengunggah data saat Anda cuti. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menolak dan menyarankan rekan meminta akses kepada admin",
+    "skor": 4
+   },
+   {
+    "id": "b",
+    "teks": "Memberikan kata sandi dan menuliskannya di meja agar mudah diingat",
+    "skor": 1
+   },
+   {
+    "id": "c",
+    "teks": "Memberikan kata sandi lalu menggantinya setelah kembali",
+    "skor": 2
+   },
+   {
+    "id": "d",
+    "teks": "Menolak berbagi kata sandi dan membantu rekan mengajukan hak akses sendiri kepada admin sebelum Anda cuti",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Menyelesaikan unggahan sebelum cuti agar rekan tidak perlu akses",
+    "skor": 3
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (D): menjaga keamanan dan memberi solusi resmi 4 (A): aman tetapi kurang membantu 3 (E): solusi sementara tanpa akses resmi 2 (C): melanggar keamanan 1 (B): melanggar dan membuka risiko lebih luas Prinsip penentu: Akun bersifat pribadi; kebutuhan akses diselesaikan melalui pemberian hak akses resmi.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-PRO-0006",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Profesionalisme",
+  "subtopik": "Tugas di luar keahlian",
+  "model_id": "TKP-PRO",
+  "kerangka_id": "K-TENGGAT",
+  "tingkat": "sulit",
+  "teks": "Atasan menugaskan Anda menyusun analisis anggaran, padahal latar belakang Anda bukan keuangan. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Menerima tugas, mempelajari dasar analisis anggaran, dan meminta masukan rekan dari bagian keuangan agar hasilnya akurat",
+    "skor": 5
+   },
+   {
+    "id": "b",
+    "teks": "Menerima tugas dan mengerjakannya sebisa mungkin",
+    "skor": 4
+   },
+   {
+    "id": "c",
+    "teks": "Menolak tugas karena bukan bidang Anda",
+    "skor": 1
+   },
+   {
+    "id": "d",
+    "teks": "Meminta atasan memberikan contoh analisis tahun lalu untuk ditiru",
+    "skor": 3
+   },
+   {
+    "id": "e",
+    "teks": "Meminta atasan mengalihkan tugas kepada pegawai bagian keuangan",
+    "skor": 2
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (A): kompeten: belajar dan berkolaborasi 4 (B): bertanggung jawab tetapi berisiko kurang akurat 3 (D): bergantung pada contoh 2 (E): menghindar 1 (C): menolak tanggung jawab Prinsip penentu: Nilai kompeten: terus belajar dan memanfaatkan keahlian rekan untuk hasil terbaik.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 35
+ },
+ {
+  "id": "TKP-NET-0005",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Profesionalisme",
+  "subtopik": "Grup politik",
+  "model_id": "TKP-NET",
+  "kerangka_id": "K-NETRAL-MEDSOS",
+  "tingkat": "sedang",
+  "teks": "Anda dimasukkan ke grup percakapan relawan salah satu calon kepala daerah tanpa persetujuan Anda. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Aktif membagikan materi kampanye di grup",
+    "skor": 1
+   },
+   {
+    "id": "b",
+    "teks": "Keluar dari grup tanpa memberi komentar",
+    "skor": 4
+   },
+   {
+    "id": "c",
+    "teks": "Tetap di grup untuk mengikuti informasi kampanye",
+    "skor": 2
+   },
+   {
+    "id": "d",
+    "teks": "Keluar dari grup dan menyampaikan kepada pembuat grup bahwa sebagai ASN Anda wajib netral",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Tetap di grup tetapi tidak pernah membalas pesan",
+    "skor": 3
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (D): netral dan menegaskan sikap 4 (B): netral tetapi tanpa penegasan 3 (E): pasif, nama tetap tercatat 2 (C): melanggar netralitas 1 (A): melanggar secara aktif Prinsip penentu: ASN menjaga jarak dari kegiatan politik praktis, termasuk keanggotaan grup kampanye.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 30
+ },
+ {
+  "id": "TKP-RAD-0009",
+  "versi": 1,
+  "subtes": "TKP",
+  "topik": "Anti Radikalisme",
+  "subtopik": "Ajakan menolak upacara",
+  "model_id": "TKP-RAD",
+  "kerangka_id": "K-RADIKAL-REKAN",
+  "tingkat": "sedang",
+  "teks": "Seorang kenalan mengajak Anda tidak mengikuti upacara bendera karena menganggap menghormat bendera bertentangan dengan keyakinan. Sikap Anda …",
+  "opsi": [
+   {
+    "id": "a",
+    "teks": "Ikut tidak mengikuti upacara",
+    "skor": 1
+   },
+   {
+    "id": "b",
+    "teks": "Tidak menanggapi ajakannya",
+    "skor": 3
+   },
+   {
+    "id": "c",
+    "teks": "Mengikuti upacara tetapi tidak menghormat bendera",
+    "skor": 2
+   },
+   {
+    "id": "d",
+    "teks": "Menolak ajakan dan menjelaskan bahwa menghormat bendera adalah wujud cinta tanah air, sambil mengajaknya berdiskusi dengan tokoh agama yang moderat",
+    "skor": 5
+   },
+   {
+    "id": "e",
+    "teks": "Menolak ajakan dan tetap mengikuti upacara",
+    "skor": 4
+   }
+  ],
+  "pembahasan": "Urutan skor 5 → 1. 5 (D): menolak, meluruskan, dan merangkul 4 (E): menolak tanpa meluruskan 3 (B): pasif 2 (C): terpengaruh sebagian 1 (A): terpengaruh Prinsip penentu: Skor 5 menolak paham yang bertentangan dengan Pancasila sekaligus meluruskannya dengan dialog.",
+  "cara_cepat": "1) Coret opsi yang melanggar aturan atau egois (skor 1–2). 2) Dari sisanya, pilih yang bertindak tuntas sendiri, bukan sekadar melapor atau menunda. 3) Utamakan yang melibatkan pihak terkait (±30 detik).",
+  "jebakan": "Opsi yang hanya melapor atau menunggu arahan terlihat aman, tetapi skornya di bawah opsi yang bertindak tuntas sesuai aturan.",
+  "waktu_target_detik": 30
+ }
+]

@@ -68,9 +68,9 @@ export function BelajarView() {
       jumlah_kunjungan: 1,
       pertama_dibuka_at: now,
       dijawab_at: now,
-      // Saran hanya ditandai; penyebab tetap dipilih sendiri agar datanya mencerminkan penilaian Anda.
+      // PRD §4.3 N / §4.6: pengecoh bernama → "Terjebak pengecoh" langsung terpilih sebagai saran, bisa diganti.
       penyebab_disarankan: base.benar ? null : saran,
-      penyebab_salah: null,
+      penyebab_salah: base.benar ? null : saran,
     });
   }
 
