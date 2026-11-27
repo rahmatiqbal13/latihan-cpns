@@ -112,6 +112,8 @@ export interface AttemptAnswer {
   penyebab_disarankan: PenyebabSalah | null;
   pertama_kali: boolean;
   dijawab_at: string | null;
+  /** Diisi store setiap baris berubah; dasar sinkronisasi last-write-wins. */
+  updated_at?: string;
 }
 
 export interface Attempt {
@@ -134,6 +136,7 @@ export interface Attempt {
   urutan_opsi: string[][];
   /** pertama_kali per soal, ditentukan saat sesi dibuat. */
   baru: boolean[];
+  updated_at?: string;
 }
 
 export interface Settings {
@@ -141,6 +144,7 @@ export interface Settings {
   ambang_tiu: number;
   ambang_tkp: number;
   ambang_hari_belajar_menit: number;
+  updated_at?: string;
 }
 
 export const DEFAULT_SETTINGS: Settings = {

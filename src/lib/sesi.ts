@@ -261,7 +261,11 @@ export function selesaikan(attemptId: string): Attempt | null {
   const a = store.attempt(attemptId);
   if (!a) return null;
   if (a.status === "selesai") return a;
-  const now = new Date().toISOString();
+  // Simulasi yang dikumpulkan setelah batas waktu (mis. tab ditutup) dicatat selesai pada batasnya,
+  // agar jawaban kosongnya tidak tercatat di hari aplikasi dibuka lagi.
+  const t = Date.now();
+  const batas = a.batas_waktu_at ? new Date(a.batas_waktu_at).getTime() : Infinity;
+  const now = new Date(Math.min(t, batas)).toISOString();
   const db = store.get();
   const ans = store.answersOf(a.id);
   if (a.mode === "simulasi") {
@@ -280,6 +284,19 @@ export function selesaikan(attemptId: string): Attempt | null {
   };
   store.upsertAttempt(done);
   return done;
+}
+
+/** Selesaikan simulasi yang batas waktunya sudah lewat tapi belum dikumpulkan. */
+export function selesaikanKedaluwarsa(kecuali?: string): number {
+  const t = Date.now();
+  const lewat = store
+    .get()
+    .attempts.filter(
+      (a) => a.mode === "simulasi" && a.status === "berjalan" && a.id !== kecuali &&
+        a.batas_waktu_at && new Date(a.batas_waktu_at).getTime() <= t,
+    );
+  for (const a of lewat) selesaikan(a.id);
+  return lewat.length;
 }
 
 // ---------- Kueri riwayat ----------

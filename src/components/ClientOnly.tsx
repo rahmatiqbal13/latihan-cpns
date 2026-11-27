@@ -1,13 +1,26 @@
 "use client";
-// Data latihan ada di localStorage, jadi layar dirender hanya di browser.
+// Data latihan ada di localStorage (disinkronkan ke Supabase bila dikonfigurasi), jadi layar dirender hanya di browser.
 // Pola dari docs Next 16 (guides/single-page-applications): use(browser()) di bawah <Suspense>.
-import { Suspense, use } from "react";
+import { Suspense, use, useEffect } from "react";
 import { browser } from "react-dom";
 import { Reveal } from "@/lib/motion";
+import { selesaikanKedaluwarsa } from "@/lib/sesi";
+import { useSync } from "@/lib/sync";
+import { Masuk } from "./Masuk";
 
 function Gate({ children }: { children: React.ReactNode }) {
   use(browser("Data latihan disimpan di localStorage perangkat ini."));
-  return children;
+  const { fase } = useSync();
+  const siap = fase === "siap" || fase === "lokal";
+
+  // Simulasi yang waktunya habis saat tab tertutup dikumpulkan otomatis.
+  useEffect(() => {
+    if (siap) selesaikanKedaluwarsa();
+  }, [siap]);
+
+  if (fase === "perlu_masuk") return <Masuk />;
+  if (!siap) return <Memuat />;
+  return <Reveal>{children}</Reveal>;
 }
 
 export function Memuat() {
@@ -27,9 +40,7 @@ export function Memuat() {
 export function ClientOnly({ children }: { children: React.ReactNode }) {
   return (
     <Suspense fallback={<Memuat />}>
-      <Gate>
-        <Reveal>{children}</Reveal>
-      </Gate>
+      <Gate>{children}</Gate>
     </Suspense>
   );
 }

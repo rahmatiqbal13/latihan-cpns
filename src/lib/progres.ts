@@ -72,7 +72,9 @@ export function kelompokkan<K extends string>(
   const m = new Map<K, AttemptAnswer[]>();
   for (const a of answers) {
     const k = key(a);
-    m.set(k, [...(m.get(k) ?? []), a]);
+    const xs = m.get(k);
+    if (xs) xs.push(a);
+    else m.set(k, [a]);
   }
   return m;
 }
