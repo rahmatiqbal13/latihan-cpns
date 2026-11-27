@@ -5,7 +5,7 @@ import { useMemo, useState } from "react";
 import { Check, Minus } from "lucide-react";
 import { analisisWaktu } from "@/lib/analisis-waktu";
 import { BLUEPRINT, MODELS, PAKET, namaModel, punyaGenerator } from "@/lib/content";
-import { labelPenyebab, PENYEBAB_TKP, PENYEBAB_UMUM } from "@/lib/penyebab";
+import { labelPenyebab, SEMUA_PENYEBAB } from "@/lib/penyebab";
 import {
   awalMinggu,
   geserHari,
@@ -303,7 +303,8 @@ function DistribusiPenyebab({ answers }: { answers: AttemptAnswer[] }) {
   const mingguIni = new Set(tglIni);
   const lalu = new Set(tglIni.map((t) => geserHari(t, -7)));
   const xs = answers.filter((a) => a.penyebab_salah && (!subtes || a.subtes === subtes));
-  const opsi = subtes === "TKP" ? PENYEBAB_TKP : subtes ? PENYEBAB_UMUM : [...PENYEBAB_UMUM, ...PENYEBAB_TKP];
+  // Hanya penyebab yang muncul di data yang ditampilkan (filter n > 0 di bawah).
+  const opsi = SEMUA_PENYEBAB;
   const di = (set: Set<string>) => xs.filter((a) => a.dijawab_at && set.has(tanggalJakarta(a.dijawab_at)));
   const ini = di(mingguIni);
   const kemarin = di(lalu);

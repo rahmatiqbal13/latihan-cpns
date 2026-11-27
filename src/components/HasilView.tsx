@@ -151,7 +151,7 @@ export function TindakanPenyebab({ penyebab, answers }: { penyebab: PenyebabSala
   return (
     <div className="space-y-2 text-[15px]">
       <p>{TINDAKAN[p]}</p>
-      {p === "konsep" && (
+      {(p === "konsep" || p === "lupa" || p === "aturan" || p === "simpul") && (
         <ul className="flex flex-wrap gap-2">
           {models.map((m) => (
             <li key={m}>
@@ -162,7 +162,7 @@ export function TindakanPenyebab({ penyebab, answers }: { penyebab: PenyebabSala
           ))}
         </ul>
       )}
-      {p === "hitung" && (
+      {(p === "hitung" || p === "pola") && (
         <div className="flex flex-wrap gap-2">
           {models.map((m) =>
             punyaGenerator(m) ? (
@@ -178,7 +178,7 @@ export function TindakanPenyebab({ penyebab, answers }: { penyebab: PenyebabSala
         </div>
       )}
       {p === "baca" && <KataKunciTerlewat answers={xs} />}
-      {p === "pengecoh" && (
+      {(p === "pengecoh" || p === "tertukar") && (
         <ul className="space-y-2">
           {models.map((m) => (
             <li key={m} className="rounded-xl border border-line-strong bg-background p-3">
@@ -296,7 +296,7 @@ function ItemSoal({ a, attempt, penyebabOpsional }: { a: AttemptAnswer; attempt:
           <Pembahasan q={q} opsi={opsi} />
           {!a.benar && (penyebabOpsional || a.penyebab_salah) && (
             <PilihPenyebab
-              subtes={q.subtes}
+              q={q}
               nilai={a.penyebab_salah}
               disarankan={a.penyebab_disarankan}
               onPilih={(p) => store.addAnswer({ ...a, penyebab_salah: p })}

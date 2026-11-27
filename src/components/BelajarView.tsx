@@ -68,8 +68,9 @@ export function BelajarView() {
       jumlah_kunjungan: 1,
       pertama_dibuka_at: now,
       dijawab_at: now,
+      // Saran hanya ditandai; penyebab tetap dipilih sendiri agar datanya mencerminkan penilaian Anda.
       penyebab_disarankan: base.benar ? null : saran,
-      penyebab_salah: base.benar ? null : saran,
+      penyebab_salah: null,
     });
   }
 
@@ -164,7 +165,7 @@ export function BelajarView() {
             <Pembahasan q={q} opsi={opsi} />
             {!ans.benar && (
               <PilihPenyebab
-                subtes={q.subtes}
+                q={q}
                 nilai={ans.penyebab_salah}
                 disarankan={ans.penyebab_disarankan}
                 onPilih={pilihPenyebab}

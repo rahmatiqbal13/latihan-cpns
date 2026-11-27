@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { AlertTriangle, Check, Flag, X } from "lucide-react";
 import { namaModel } from "@/lib/content";
-import { pilihanPenyebab } from "@/lib/penyebab";
+import { labelPenyebab, pilihanPenyebab } from "@/lib/penyebab";
 import { opsiKunci } from "@/lib/scoring";
 import { store, uid, useDb, type QuestionReport } from "@/lib/store";
 import { isGenerated, type AnyQuestion, type Opsi, type PenyebabSalah } from "@/lib/types";
@@ -184,25 +184,31 @@ export function Pembahasan({ q, opsi }: { q: AnyQuestion; opsi: Opsi[] }) {
 
 /** "Kenapa salah?" — 1 ketukan, saran sistem sudah terpilih (§4.3 N, §5). */
 export function PilihPenyebab({
-  subtes,
+  q,
   nilai,
   disarankan,
   onPilih,
   opsional = false,
 }: {
-  subtes: AnyQuestion["subtes"];
+  q: AnyQuestion;
   nilai: PenyebabSalah | null;
   disarankan: PenyebabSalah | null;
   onPilih: (p: PenyebabSalah) => void;
   opsional?: boolean;
 }) {
+  const daftar = pilihanPenyebab(q.subtes, q.model_id, q.topik);
+  // Jawaban lama bisa memakai penyebab dari daftar sebelumnya (mis. "Salah hitung" di soal TWK): tetap ditampilkan.
+  const pilihan =
+    nilai && !daftar.some((p) => p.id === nilai)
+      ? [...daftar, { id: nilai, label: labelPenyebab(nilai), hint: "Pilihan lama" }]
+      : daftar;
   return (
     <fieldset>
       <legend className="mb-2 text-[15px] font-semibold">
         Kenapa salah?{opsional && <span className="ml-1 font-normal text-muted">(opsional)</span>}
       </legend>
       <div className="flex flex-col gap-2">
-        {pilihanPenyebab(subtes).map((p) => {
+        {pilihan.map((p) => {
           const aktif = nilai === p.id;
           return (
             <button

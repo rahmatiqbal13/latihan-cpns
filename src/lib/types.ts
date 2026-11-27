@@ -6,7 +6,12 @@ export type Keyakinan = "yakin" | "ragu" | "menebak";
 export type Mode = "belajar" | "simulasi" | "kelemahan" | "drill";
 export type SumberSoal = "bank" | "generator";
 
-export type PenyebabUmum = "konsep" | "hitung" | "baca" | "pengecoh" | "waktu";
+/** Hitungan: konsep, hitung. Pengetahuan (TWK): lupa, tertukar. Penalaran (TIU verbal/figural): aturan, pola, simpul. */
+export type PenyebabUmum =
+  | "konsep" | "hitung"
+  | "lupa" | "tertukar"
+  | "aturan" | "pola" | "simpul"
+  | "baca" | "pengecoh" | "waktu";
 export type PenyebabTkp = "tkp_prioritas" | "tkp_pasif" | "tkp_kaku" | "tkp_situasi";
 export type PenyebabSalah = PenyebabUmum | PenyebabTkp;
 
