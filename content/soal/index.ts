@@ -8,6 +8,7 @@ import paket_5_tiu_figural from "./paket-5-tiu-figural.json";
 import paket_6_tkp from "./paket-6-tkp.json";
 import paket_7_tkp from "./paket-7-tkp.json";
 import paket_8_speed_drill from "./paket-8-speed-drill.json";
+import tryout_1 from "./tryout-1.json";
 
 export const FILE_SOAL = {
   "paket-1-twk.json": paket_1_twk,
@@ -18,4 +19,5 @@ export const FILE_SOAL = {
   "paket-6-tkp.json": paket_6_tkp,
   "paket-7-tkp.json": paket_7_tkp,
   "paket-8-speed-drill.json": paket_8_speed_drill,
+  "tryout-1.json": tryout_1,
 };
