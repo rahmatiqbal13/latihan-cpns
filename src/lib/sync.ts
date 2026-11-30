@@ -126,44 +126,67 @@ async function tarik(pertamaKali: boolean) {
 
 // ---------- Kirim ----------
 
+/** Galat Supabase → pesan yang bisa ditindaklanjuti di layar Pengaturan. */
+function galatTabel(tabel: string, e: { message?: string; code?: string }) {
+  const m = e.message ?? String(e);
+  // PGRST204/42703: kolom tidak dikenal → skema database tertinggal dari aplikasi.
+  const skema = e.code === "PGRST204" || e.code === "42703" || /column .* does not exist|Could not find the '.*' column/i.test(m);
+  return new Error(skema ? `Skema database ${tabel} belum lengkap; jalankan migrasi terbaru di supabase/migrations (${m})` : `${tabel}: ${m}`);
+}
+
+async function kirimTabel(db: SupabaseClient, tabel: Tabel, rows: { id: string; updated_at?: string }[]) {
+  for (let i = 0; i < rows.length; i += UKURAN_BATCH) {
+    const batch = rows.slice(i, i + UKURAN_BATCH);
+    const { error } = await db.from(TABEL_DB[tabel]).upsert(batch);
+    if (error?.code === "23503" && tabel === "answers") {
+      // Ada jawaban yang sesinya sudah tidak ada di server (di-reset dari perangkat lain).
+      // Kirim satu per satu; yang yatim dibuang, sisanya tetap tersimpan.
+      for (const row of batch) {
+        const r = await db.from(TABEL_DB[tabel]).upsert(row);
+        if (r.error?.code === "23503") console.warn("Jawaban tanpa sesi di server dibuang:", row.id);
+        else if (r.error) throw galatTabel(TABEL_DB[tabel], r.error);
+      }
+    } else if (error) {
+      throw galatTabel(TABEL_DB[tabel], error);
+    }
+    syncStore.terkirim({ tabel, rows: batch });
+  }
+}
+
 async function kirimSekali() {
   const db = supabase();
   if (!db || !userId) return;
   const ob = syncStore.outbox();
+  const galat: Error[] = [];
 
+  // Reset harus terkirim lebih dulu: baris setelah reset tidak boleh ikut terhapus.
   if (ob.reset) {
     const { error } = await db.rpc("reset_progres", { p_reset_at: ob.reset });
-    if (error) throw error;
+    if (error) throw galatTabel("reset_progres", error);
     syncStore.terkirim({ reset: ob.reset });
   }
+  // Pengaturan berdiri sendiri: kegagalannya tidak boleh menahan sesi dan jawaban.
   if (ob.settings) {
     const { updated_at, ambang_twk, ambang_tiu, ambang_tkp, ambang_hari_belajar_menit } = ob.settings;
     const { error } = await db
       .from("settings")
       .upsert({ user_id: userId, ambang_twk, ambang_tiu, ambang_tkp, ambang_hari_belajar_menit, updated_at });
-    if (error) throw error;
-    syncStore.terkirim({ settings: ob.settings });
+    if (error) galat.push(galatTabel("settings", error));
+    else syncStore.terkirim({ settings: ob.settings });
   }
-  // Urutan penting: sesi sebelum jawaban (foreign key).
-  for (const tabel of ["attempts", "answers", "reports"] as Tabel[]) {
-    const rows = Object.values(ob[tabel]) as { id: string; updated_at?: string }[];
-    for (let i = 0; i < rows.length; i += UKURAN_BATCH) {
-      const batch = rows.slice(i, i + UKURAN_BATCH);
-      const { error } = await db.from(TABEL_DB[tabel]).upsert(batch);
-      if (error?.code === "23503" && tabel === "answers") {
-        // Ada jawaban yang sesinya sudah tidak ada di server (di-reset dari perangkat lain).
-        // Kirim satu per satu; yang yatim dibuang, sisanya tetap tersimpan.
-        for (const row of batch) {
-          const r = await db.from(TABEL_DB[tabel]).upsert(row);
-          if (r.error?.code === "23503") console.warn("Jawaban tanpa sesi di server dibuang:", row.id);
-          else if (r.error) throw r.error;
-        }
-      } else if (error) {
-        throw error;
-      }
-      syncStore.terkirim({ tabel, rows: batch });
-    }
+  // Sesi sebelum jawaban (foreign key); jawaban hanya dikirim bila sesinya berhasil.
+  try {
+    await kirimTabel(db, "attempts", Object.values(ob.attempts));
+    await kirimTabel(db, "answers", Object.values(ob.answers));
+  } catch (e) {
+    galat.push(e as Error);
   }
+  try {
+    await kirimTabel(db, "reports", Object.values(ob.reports));
+  } catch (e) {
+    galat.push(e as Error);
+  }
+  if (galat.length) throw new Error(galat.map((e) => e.message).join(" · "));
 }
 
 /** Kirim outbox sekarang. Pemanggilan bersamaan digabung. */
