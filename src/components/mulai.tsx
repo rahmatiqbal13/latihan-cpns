@@ -3,15 +3,11 @@
 import { useRouter } from "next/navigation";
 import { mulaiDrill, mulaiKelemahan, mulaiPaket, mulaiUlangiSalah, pathSesi } from "@/lib/sesi";
 import type { Attempt } from "@/lib/types";
+import { GAYA_TOMBOL, PanahTombol } from "./ui";
 
-type Varian = "primary" | "secondary" | "small";
+type Varian = keyof typeof GAYA_TOMBOL;
 
-const GAYA: Record<Varian, string> = {
-  primary:
-    "min-h-11 rounded-xl bg-accent px-4 text-[15px] font-medium text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.12)] hover:bg-accent-hover",
-  secondary: "min-h-11 rounded-xl bg-surface px-4 text-[15px] font-medium ring-1 ring-line-strong hover:bg-surface-2",
-  small: "min-h-9 rounded-lg bg-surface px-3 text-sm font-medium ring-1 ring-line-strong hover:text-accent hover:ring-accent/40",
-};
+const GAYA: Record<Varian, string> = GAYA_TOMBOL;
 
 function Tombol({
   buat,
@@ -28,14 +24,21 @@ function Tombol({
   return (
     <button
       type="button"
-      className={`inline-flex items-center justify-center gap-1.5 ${GAYA[varian]} ${className}`}
+      className={`${GAYA[varian]} ${className}`}
       onClick={() => {
         const a = buat();
         if (a) router.push(pathSesi(a));
         else window.alert("Belum ada soal latihan untuk pilihan ini.");
       }}
     >
-      {children}
+      {varian === "primary" || varian === "inverse" ? (
+        <>
+          <span className="text-left">{children}</span>
+          <PanahTombol terang={varian === "primary"} />
+        </>
+      ) : (
+        children
+      )}
     </button>
   );
 }

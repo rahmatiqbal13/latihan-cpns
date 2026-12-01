@@ -149,6 +149,13 @@ export interface Settings {
   ambang_tiu: number;
   ambang_tkp: number;
   ambang_hari_belajar_menit: number;
+  /** Profil peserta (opsional, untuk sapaan dan hitung mundur di Beranda). */
+  nama_peserta: string;
+  target_formasi: string;
+  /** YYYY-MM-DD, kosong bila belum ditentukan. */
+  tanggal_ujian: string;
+  /** Target hari belajar per minggu. */
+  target_hari_minggu: number;
   updated_at?: string;
 }
 
@@ -157,4 +164,8 @@ export const DEFAULT_SETTINGS: Settings = {
   ambang_tiu: 80,
   ambang_tkp: 166,
   ambang_hari_belajar_menit: 20,
+  nama_peserta: "",
+  target_formasi: "",
+  tanggal_ujian: "",
+  target_hari_minggu: 4,
 };

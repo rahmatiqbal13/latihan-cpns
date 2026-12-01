@@ -5,48 +5,58 @@ import { BarChart3, BookOpen, Home, Lightbulb, Settings } from "lucide-react";
 
 const MENU = [
   { href: "/", label: "Beranda", icon: Home },
-  { href: "/paket", label: "Paket", icon: BookOpen },
-  { href: "/progres", label: "Progres", icon: BarChart3 },
+  { href: "/paket", label: "Bank Soal", icon: BookOpen },
   { href: "/strategi", label: "Strategi", icon: Lightbulb },
+  { href: "/progres", label: "Progres", icon: BarChart3 },
 ];
 
-const isAktif = (path: string, href: string) => (href === "/" ? path === "/" : path.startsWith(href));
+const isAktif = (path: string, href: string) =>
+  href === "/" ? path === "/" || path.startsWith("/hasil") || path.startsWith("/belajar") : path.startsWith(href);
 
-function Sidebar({ path }: { path: string }) {
-  const kelas = (href: string) =>
-    `group relative flex min-h-10 items-center gap-3 rounded-xl px-3 text-[14.5px] ${
-      isAktif(path, href)
-        ? "bg-surface font-medium text-foreground shadow-card ring-1 ring-line/70"
-        : "text-muted hover:bg-surface/60 hover:text-foreground"
-    }`;
-  const ikon = (href: string) => (isAktif(path, href) ? "text-accent" : "text-muted group-hover:text-foreground");
+/** Navigasi segmen di header (md ke atas). */
+function Segmen({ path }: { path: string }) {
   return (
-    <>
-      <nav className="flex flex-col gap-1" aria-label="Menu utama">
-        {MENU.map(({ href, label, icon: Icon }) => (
-          <Link key={href} href={href} aria-current={isAktif(path, href) ? "page" : undefined} className={kelas(href)}>
-            <Icon size={17} strokeWidth={1.75} className={ikon(href)} aria-hidden />
+    <nav aria-label="Menu utama" className="hidden gap-0.5 rounded-[14px] bg-[#eef1f7] p-1 md:flex">
+      {MENU.map(({ href, label }) => {
+        const aktif = isAktif(path, href);
+        return (
+          <Link
+            key={href}
+            href={href}
+            aria-current={aktif ? "page" : undefined}
+            className={`flex min-h-9 items-center whitespace-nowrap rounded-[10px] px-4 text-[14px] transition-[background-color,color,box-shadow] duration-200 ${
+              aktif ? "bg-surface font-bold text-accent-hover shadow-[0_1px_2px_rgb(11_21_51/0.08),0_0_0_1px_var(--line)]" : "font-medium text-ink-2 hover:text-foreground"
+            }`}
+          >
             {label}
           </Link>
-        ))}
-      </nav>
-      <Link
-        href="/pengaturan"
-        aria-current={isAktif(path, "/pengaturan") ? "page" : undefined}
-        className={`mt-auto ${kelas("/pengaturan")}`}
-      >
-        <Settings size={17} strokeWidth={1.75} className={ikon("/pengaturan")} aria-hidden />
-        Pengaturan
-      </Link>
-    </>
+        );
+      })}
+    </nav>
   );
 }
 
-export function NavSidebar() {
-  return <Sidebar path={usePathname()} />;
+export function NavHeader() {
+  return <Segmen path={usePathname()} />;
 }
-export function NavSidebarFallback() {
-  return <Sidebar path="" />;
+export function NavHeaderFallback() {
+  return <Segmen path="" />;
+}
+
+export function TautanPengaturan() {
+  const aktif = usePathname().startsWith("/pengaturan");
+  return (
+    <Link
+      href="/pengaturan"
+      aria-label="Pengaturan"
+      aria-current={aktif ? "page" : undefined}
+      className={`flex h-10 w-10 items-center justify-center rounded-full transition-colors duration-200 ${
+        aktif ? "bg-accent-soft text-accent-hover" : "bg-[#eef1f7] text-ink-2 hover:bg-line"
+      }`}
+    >
+      <Settings size={18} aria-hidden />
+    </Link>
+  );
 }
 
 export function NavBawah() {
@@ -56,24 +66,31 @@ export function NavBawah() {
   return (
     <nav
       aria-label="Menu utama"
-      className="fixed inset-x-0 bottom-0 z-20 grid grid-cols-4 border-t border-line bg-surface/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-md md:hidden"
+      className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface/95 px-2 pt-1.5 pb-[calc(0.375rem+env(safe-area-inset-bottom))] backdrop-blur-xl md:hidden"
     >
-      {MENU.map(({ href, label, icon: Icon }) => {
-        const aktif = isAktif(path, href);
-        return (
-          <Link
-            key={href}
-            href={href}
-            aria-current={aktif ? "page" : undefined}
-            className={`flex h-16 flex-col items-center justify-center gap-1 text-[11.5px] ${aktif ? "font-semibold text-accent" : "text-muted"}`}
-          >
-            <span className={`flex h-7 w-12 items-center justify-center rounded-full ${aktif ? "bg-accent-soft" : ""}`}>
-              <Icon size={19} strokeWidth={aktif ? 2 : 1.75} aria-hidden />
-            </span>
-            {label}
-          </Link>
-        );
-      })}
+      <ul className="grid grid-cols-4">
+        {MENU.map(({ href, label, icon: Icon }) => {
+          const aktif = isAktif(path, href);
+          return (
+            <li key={href}>
+              <Link
+                href={href}
+                aria-current={aktif ? "page" : undefined}
+                className={`flex min-h-[54px] flex-col items-center justify-center gap-1 text-[11.5px] ${
+                  aktif ? "font-bold text-accent-hover" : "font-medium text-muted"
+                }`}
+              >
+                <span
+                  className={`flex h-[26px] w-10 items-center justify-center rounded-full transition-colors duration-200 ${aktif ? "bg-accent-soft" : ""}`}
+                >
+                  <Icon size={17} aria-hidden />
+                </span>
+                {label}
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
     </nav>
   );
 }

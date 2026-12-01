@@ -149,3 +149,30 @@ export function geserHari(tgl: string, n: number): string {
   d.setUTCDate(d.getUTCDate() + n);
   return d.toISOString().slice(0, 10);
 }
+
+/** Streak: jumlah hari belajar berturut-turut sampai hari ini (atau kemarin, bila hari ini belum tercapai). */
+export function streakHari(hari: Set<string>, now: Date = new Date()): number {
+  const d = new Date(`${tanggalJakarta(now.toISOString())}T00:00:00Z`);
+  if (!hari.has(d.toISOString().slice(0, 10))) d.setUTCDate(d.getUTCDate() - 1);
+  let n = 0;
+  while (hari.has(d.toISOString().slice(0, 10))) {
+    n++;
+    d.setUTCDate(d.getUTCDate() - 1);
+  }
+  return n;
+}
+
+/** Sisa hari kalender (Asia/Jakarta) sampai tanggal ujian YYYY-MM-DD; null bila belum diisi/tidak valid. */
+export function sisaHariUjian(tanggal: string, now: Date = new Date()): number | null {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(tanggal)) return null;
+  const a = Date.parse(`${tanggalJakarta(now.toISOString())}T00:00:00Z`);
+  const b = Date.parse(`${tanggal}T00:00:00Z`);
+  return Number.isNaN(b) ? null : Math.round((b - a) / 86_400_000);
+}
+
+/** Porsi soal bank (id statis) yang pernah dijawab minimal sekali: 0–1. */
+export function kurikulumTuntas(answers: AttemptAnswer[], semuaId: string[]): number {
+  if (!semuaId.length) return 0;
+  const sudah = new Set(answers.map((a) => a.question_id).filter(Boolean));
+  return semuaId.filter((id) => sudah.has(id)).length / semuaId.length;
+}

@@ -114,6 +114,10 @@ async function tarik(pertamaKali: boolean) {
           ambang_tiu: s.ambang_tiu,
           ambang_tkp: s.ambang_tkp,
           ambang_hari_belajar_menit: s.ambang_hari_belajar_menit,
+          nama_peserta: s.nama_peserta ?? "",
+          target_formasi: s.target_formasi ?? "",
+          tanggal_ujian: s.tanggal_ujian ?? "",
+          target_hari_minggu: s.target_hari_minggu ?? 4,
           updated_at: s.updated_at,
         }
       : null,
@@ -168,9 +172,15 @@ async function kirimSekali() {
   // Pengaturan berdiri sendiri: kegagalannya tidak boleh menahan sesi dan jawaban.
   if (ob.settings) {
     const { updated_at, ambang_twk, ambang_tiu, ambang_tkp, ambang_hari_belajar_menit } = ob.settings;
-    const { error } = await db
+    const { nama_peserta, target_formasi, tanggal_ujian, target_hari_minggu } = ob.settings;
+    const dasar = { user_id: userId, ambang_twk, ambang_tiu, ambang_tkp, ambang_hari_belajar_menit, updated_at };
+    let { error } = await db
       .from("settings")
-      .upsert({ user_id: userId, ambang_twk, ambang_tiu, ambang_tkp, ambang_hari_belajar_menit, updated_at });
+      .upsert({ ...dasar, nama_peserta, target_formasi, tanggal_ujian: tanggal_ujian || null, target_hari_minggu });
+    // Kolom profil belum ada (migrasi 20261201 belum dijalankan): kirim ambang saja, profil tetap di perangkat.
+    if (error && (error.code === "PGRST204" || error.code === "42703")) {
+      ({ error } = await db.from("settings").upsert(dasar));
+    }
     if (error) galat.push(galatTabel("settings", error));
     else syncStore.terkirim({ settings: ob.settings });
   }

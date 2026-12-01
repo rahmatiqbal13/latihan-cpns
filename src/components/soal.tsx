@@ -7,6 +7,7 @@ import { namaModel } from "@/lib/content";
 import { labelPenyebab, pilihanPenyebab } from "@/lib/penyebab";
 import { opsiKunci } from "@/lib/scoring";
 import { store, uid, useDb, type QuestionReport } from "@/lib/store";
+import { ChipSubtes } from "./ui";
 import { isGenerated, type AnyQuestion, type Opsi, type PenyebabSalah } from "@/lib/types";
 
 const HURUF = ["A", "B", "C", "D", "E"];
@@ -19,18 +20,18 @@ function Svg({ markup, className = "" }: { markup: string; className?: string })
 export function TeksSoal({ q, nomor, total }: { q: AnyQuestion; nomor?: number; total?: number }) {
   return (
     <div>
-      <div className="mb-4 flex flex-wrap items-center gap-x-2.5 gap-y-1.5 text-[13px] text-muted">
+      <div className="mb-5 flex flex-wrap items-center gap-2">
         {nomor != null && (
-          <span className="font-mono text-[13px] font-semibold text-foreground tabular">
-            {String(nomor).padStart(2, "0")}
-            {total ? <span className="font-normal text-muted"> / {total}</span> : null}
+          <span className="rounded-xl bg-accent px-3.5 py-2 text-[15px] font-bold tracking-[-0.01em] text-white tabular">
+            Soal No. {String(nomor).padStart(2, "0")}
+            {total ? <span className="font-medium text-white/70"> / {total}</span> : null}
           </span>
         )}
-        <span className="rounded-full bg-surface-2 px-2 py-0.5 font-medium text-foreground">{q.subtes}</span>
-        <span>{namaModel(q.model_id)}</span>
-        {isGenerated(q) && <span className="rounded-full bg-accent-soft px-2 py-0.5 text-xs font-medium text-accent">Generator</span>}
+        <ChipSubtes subtes={q.subtes} />
+        <span className="rounded-lg bg-surface-2 px-2.5 py-1 text-[13px] text-ink-2">{namaModel(q.model_id)}</span>
+        {isGenerated(q) && <span className="rounded-lg bg-accent-soft px-2.5 py-1 text-xs font-semibold text-accent-hover">Generator</span>}
       </div>
-      <p className="max-w-[68ch] whitespace-pre-line text-[17px] leading-[1.65] md:text-[18px]">{q.teks}</p>
+      <p className="max-w-[64ch] whitespace-pre-line text-[17px] leading-[1.6] md:text-[19px]">{q.teks}</p>
       {q.gambar_svg && <Svg markup={q.gambar_svg} className="mt-4 w-full min-w-[280px] max-w-md" />}
     </div>
   );
@@ -63,20 +64,20 @@ export function DaftarOpsi({
         const pilih = dipilih === o.id;
         const isKunci = reveal && o.id === kunci;
         const salah = reveal && pilih && o.id !== kunci;
-        // Bulatan LJK: kosong → terisi tinta saat dipilih; hijau/merah hanya setelah pembahasan dibuka.
-        let gaya = "bg-surface ring-1 ring-line-strong/80 hover:ring-foreground/30 enabled:hover:bg-surface-2/50";
-        let bulat = "ring-[1.5px] ring-foreground/35 text-foreground";
+        // Bulatan LJK: kosong → terisi biru saat dipilih; hijau/merah hanya setelah pembahasan dibuka.
+        let gaya = "bg-surface shadow-[0_0_0_1px_var(--line)] enabled:hover:bg-surface-3";
+        let bulat = "bg-surface-2 text-ink-2 shadow-[inset_0_0_0_1.5px_#cfd5e3]";
         if (pilih && !reveal) {
-          gaya = "bg-accent-soft/60 ring-2 ring-accent";
-          bulat = "bg-accent text-white";
+          gaya = "bg-[#eef3ff] font-semibold shadow-[0_0_0_2px_var(--accent)]";
+          bulat = "bg-accent text-white shadow-[0_4px_10px_-4px_rgb(36_80_230/0.7)]";
         }
         if (isKunci) {
-          gaya = "bg-success-soft ring-2 ring-success/70";
-          bulat = "bg-success text-white";
+          gaya = "bg-success-soft shadow-[0_0_0_2px_var(--success-fill)]";
+          bulat = "bg-success-fill text-white";
         }
         if (salah) {
-          gaya = "bg-danger-soft ring-2 ring-danger/70";
-          bulat = "bg-danger text-white";
+          gaya = "bg-danger-soft shadow-[0_0_0_2px_var(--danger-fill)]";
+          bulat = "bg-danger-fill text-white";
         }
         return (
           <button
@@ -86,19 +87,19 @@ export function DaftarOpsi({
             aria-checked={pilih}
             disabled={disabled}
             onClick={() => onPilih?.(o.id)}
-            className={`flex min-h-[56px] items-start gap-3.5 rounded-2xl px-3.5 py-3.5 text-left text-[16px] leading-snug disabled:cursor-default ${gaya} ${
-              figural ? "flex-col" : ""
+            className={`flex min-h-[62px] items-center gap-4 rounded-[18px] py-2.5 pr-4 pl-3.5 text-left text-[15.5px] leading-snug disabled:cursor-default md:text-[16.5px] ${gaya} ${
+              figural ? "flex-col items-start" : ""
             }`}
           >
             <span
-              className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full font-mono text-[13px] font-semibold transition-[background-color,color,box-shadow] duration-200 ${bulat}`}
+              className={`flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-full text-[15px] font-bold transition-[background-color,color,box-shadow] duration-200 ${bulat}`}
             >
               {HURUF[i]}
             </span>
-            <span className="flex-1 pt-[3px]">
+            <span className="min-w-0 flex-1">
               {o.svg ? <Svg markup={o.svg} className="w-full" /> : o.teks}
               {reveal && (q.subtes === "TKP" || isKunci || salah) && (
-                <span className="mt-1 flex flex-wrap items-center gap-2 text-sm font-medium">
+                <span className="mt-1 flex flex-wrap items-center gap-2 text-sm font-semibold">
                   {isKunci && (
                     <span className="inline-flex items-center gap-1 text-success">
                       <Check size={15} aria-hidden /> {q.subtes === "TKP" ? "Skor tertinggi" : "Kunci"}
@@ -109,10 +110,13 @@ export function DaftarOpsi({
                       <X size={15} aria-hidden /> Pilihan Anda
                     </span>
                   )}
-                  {q.subtes === "TKP" && <span className="text-muted tabular">Skor {o.skor}</span>}
+                  {q.subtes === "TKP" && <span className="font-medium text-muted tabular">Skor {o.skor}</span>}
                 </span>
               )}
             </span>
+            {pilih && !reveal && !figural && (
+              <span className="hidden text-xs font-semibold text-accent sm:inline">Pilihan Anda</span>
+            )}
           </button>
         );
       })}
@@ -123,7 +127,7 @@ export function DaftarOpsi({
 function Bagian({ judul, children }: { judul: string; children: React.ReactNode }) {
   return (
     <div>
-      <h3 className="mb-1.5 text-[13px] font-semibold text-muted">{judul}</h3>
+      <h3 className="mb-1.5 text-[12px] font-bold uppercase tracking-[0.06em] text-muted">{judul}</h3>
       <div className="max-w-[68ch] whitespace-pre-line text-[15.5px] leading-relaxed">{children}</div>
     </div>
   );
@@ -139,7 +143,7 @@ export function Pembahasan({ q, opsi }: { q: AnyQuestion; opsi: Opsi[] }) {
   if (q.subtes === "TKP") {
     const urut = [...opsi].sort((a, b) => b.skor - a.skor);
     return (
-      <div className="space-y-5 rounded-2xl bg-surface-2/60 p-5 ring-1 ring-line/70">
+      <div className="space-y-5 rounded-[20px] bg-surface-3 p-5 shadow-[inset_0_0_0_1px_#e8ecf4]">
         <Bagian judul="Urutan skor opsi">
           <ol className="space-y-1">
             {urut.map((o) => (
@@ -161,7 +165,7 @@ export function Pembahasan({ q, opsi }: { q: AnyQuestion; opsi: Opsi[] }) {
   }
   const kunci = opsi.find((o) => o.skor === 5);
   return (
-    <div className="space-y-5 rounded-2xl bg-surface-2/60 p-5 ring-1 ring-line/70">
+    <div className="space-y-5 rounded-[20px] bg-surface-3 p-5 shadow-[inset_0_0_0_1px_#e8ecf4]">
       <Bagian judul={`Jawaban benar: ${HURUF[opsi.indexOf(kunci!)]}`}>{q.pembahasan}</Bagian>
       <Bagian judul="Cara cepat">{q.cara_cepat}</Bagian>
       {q.jebakan && <Bagian judul="Jebakan umum">{q.jebakan}</Bagian>}
@@ -216,8 +220,8 @@ export function PilihPenyebab({
               type="button"
               aria-pressed={aktif}
               onClick={() => onPilih(p.id)}
-              className={`flex min-h-12 items-center justify-between gap-3 rounded-xl px-3.5 py-2.5 text-left text-[15px] ${
-                aktif ? "bg-accent-soft font-medium text-accent ring-2 ring-accent" : "bg-surface ring-1 ring-line-strong/80 hover:ring-foreground/30"
+              className={`flex min-h-12 items-center justify-between gap-3 rounded-2xl px-4 py-2.5 text-left text-[15px] ${
+                aktif ? "bg-[#eef3ff] font-semibold text-accent-hover shadow-[0_0_0_2px_var(--accent)]" : "bg-surface shadow-[0_0_0_1px_var(--line)] hover:bg-surface-3"
               }`}
             >
               <span>
@@ -284,7 +288,7 @@ export function LaporkanSoal({ q }: { q: AnyQuestion }) {
           <Flag size={14} aria-hidden /> Laporkan soal
         </button>
       ) : (
-        <div className="space-y-3 rounded-2xl bg-surface p-4 shadow-card ring-1 ring-line/70">
+        <div className="space-y-3 rounded-[20px] bg-surface p-4 shadow-card">
           <div className="flex flex-wrap gap-2">
             {ALASAN.map((a) => (
               <button
@@ -306,10 +310,10 @@ export function LaporkanSoal({ q }: { q: AnyQuestion }) {
             className="w-full rounded-xl bg-surface-2/60 p-3 ring-1 ring-line placeholder:text-muted focus:bg-surface"
           />
           <div className="flex gap-2">
-            <button type="button" onClick={kirim} className="min-h-10 rounded-xl bg-accent px-4 font-medium text-white hover:bg-accent-hover">
+            <button type="button" onClick={kirim} className="min-h-10 rounded-full bg-accent px-4 font-medium text-white hover:bg-accent-hover">
               Kirim laporan
             </button>
-            <button type="button" onClick={() => setBuka(false)} className="min-h-10 rounded-xl px-4 ring-1 ring-line-strong hover:bg-surface-2">
+            <button type="button" onClick={() => setBuka(false)} className="min-h-10 rounded-full px-4 ring-1 ring-line-strong hover:bg-surface-2">
               Batal
             </button>
           </div>

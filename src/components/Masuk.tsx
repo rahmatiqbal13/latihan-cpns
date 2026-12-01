@@ -31,7 +31,7 @@ export function Masuk() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="min-h-11 w-full rounded-xl border border-line-strong bg-background px-3"
+              className="min-h-11 w-full rounded-xl bg-surface-3 px-3 shadow-[inset_0_0_0_1px_var(--line)]"
             />
           </label>
           <label className="block text-sm">
@@ -42,7 +42,7 @@ export function Masuk() {
               required
               value={sandi}
               onChange={(e) => setSandi(e.target.value)}
-              className="min-h-11 w-full rounded-xl border border-line-strong bg-background px-3"
+              className="min-h-11 w-full rounded-xl bg-surface-3 px-3 shadow-[inset_0_0_0_1px_var(--line)]"
             />
           </label>
           {galat && (
@@ -53,7 +53,7 @@ export function Masuk() {
           <button
             type="submit"
             disabled={proses}
-            className="min-h-11 w-full rounded-xl bg-accent font-medium text-white hover:bg-accent-hover disabled:opacity-50"
+            className="min-h-12 w-full rounded-full bg-accent font-bold font-medium text-white hover:bg-accent-hover disabled:opacity-50"
           >
             {proses ? "Memproses…" : "Masuk"}
           </button>

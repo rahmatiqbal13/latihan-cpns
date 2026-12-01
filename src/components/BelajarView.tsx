@@ -96,7 +96,7 @@ export function BelajarView() {
   const waktuTampil = terjawab ? ans!.waktu_detik : detik();
 
   return (
-    <div className="pb-24">
+    <div className="mx-auto max-w-3xl pb-24">
       {/* Header sesi */}
       <div className="sticky top-0 z-10 -mx-4 mb-6 border-b border-line bg-background/90 px-4 py-3 backdrop-blur-md md:-mx-10 md:px-10">
         <div className="flex items-center justify-between gap-3">
@@ -136,7 +136,7 @@ export function BelajarView() {
                   key={k.id}
                   type="button"
                   onClick={() => jawab(k.id)}
-                  className="min-h-12 rounded-xl bg-surface font-medium ring-1 ring-line-strong hover:text-accent hover:ring-accent/50"
+                  className="min-h-12 rounded-full bg-surface font-medium ring-1 ring-line-strong hover:text-accent hover:ring-accent/50"
                 >
                   {k.label}
                 </button>
@@ -177,13 +177,13 @@ export function BelajarView() {
       </SwapIn>
 
       {terjawab && (
-        <div className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-surface/90 px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-md md:left-56">
+        <div className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-surface/90 px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-md">
           <div className="mx-auto max-w-3xl">
             <button
               type="button"
               onClick={lanjut}
               disabled={!tuntas(ans)}
-              className="min-h-12 w-full rounded-xl bg-accent font-medium text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.12)] hover:bg-accent-hover disabled:cursor-not-allowed disabled:opacity-40"
+              className="min-h-12 w-full rounded-full bg-accent font-medium text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.12)] hover:bg-accent-hover disabled:cursor-not-allowed disabled:opacity-40"
             >
               {selesaiCount >= total ? "Lihat ringkasan sesi" : "Soal berikutnya"}
             </button>

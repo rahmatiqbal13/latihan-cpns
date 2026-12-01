@@ -1,32 +1,51 @@
 @import "tailwindcss";
 
 /*
-  Arah visual: "Lembar Jawaban".
-  Kertas hangat, tinta gelap, satu aksen biru pulpen. Opsi jawaban = bulatan LJK.
-  Hijau/merah/kuning hanya untuk status (benar/salah/ragu), tidak pernah untuk dekorasi.
+  Arah visual v2: "Portal CAT".
+  Latar abu kebiruan, kartu putih bercincin tipis, navy untuk permukaan utama, satu aksen biru.
+  Hijau/biru/oranye = identitas subtes TWK/TIU/TKP. Status (benar/salah/ragu) selalu warna + ikon + teks.
+  Aksen tipografi: Instrument Serif miring untuk satu kata di judul (<em>).
 */
 :root {
   color-scheme: light;
-  --background: #f5f4ef;       /* kertas */
-  --surface: #fffefb;          /* lembar */
-  --surface-2: #efeee8;        /* blok sekunder, kolom isian */
-  --foreground: #18191b;       /* tinta */
-  --muted: #5f605b;            /* 5.9:1 di kertas */
-  --line: #e1dfd7;
-  --line-strong: #cdcbc1;
-  --accent: #1d3f7c;           /* biru pulpen, 9.6:1 di putih */
-  --accent-hover: #17336a;
-  --accent-soft: #e7edf7;
-  --success: #1f6b3d;
-  --success-soft: #e8f3ec;
-  --danger: #a3261c;
-  --danger-soft: #fbecea;
-  --warn: #8a5a00;
-  --warn-soft: #fbf1dc;
+  --background: #f2f4f9;       /* latar */
+  --surface: #ffffff;          /* kartu */
+  --surface-2: #f2f4f9;        /* blok sekunder */
+  --surface-3: #f6f8fc;        /* blok di dalam kartu */
+  --foreground: #0b1533;       /* navy */
+  --muted: #5a6380;
+  --ink-2: #2a3352;
+  --line: #e3e7f0;
+  --line-strong: #d9deea;
+  --accent: #2450e6;
+  --accent-hover: #1a3bb3;
+  --accent-soft: #e6edff;
+  --navy-2: #13296e;
+  --success: #0b6b43;
+  --success-fill: #0d8a55;
+  --success-soft: #e3f5ec;
+  --danger: #b3311b;
+  --danger-fill: #d6402a;
+  --danger-soft: #fff0ec;
+  --warn: #8a5500;
+  --warn-fill: #f0a020;
+  --warn-soft: #fff4dc;
 
-  --shadow-card: 0 1px 0 rgb(24 25 27 / 0.03), 0 1px 2px rgb(60 52 30 / 0.05), 0 8px 24px -16px rgb(60 52 30 / 0.18);
-  --shadow-raise: 0 1px 0 rgb(24 25 27 / 0.04), 0 2px 6px rgb(60 52 30 / 0.08), 0 18px 40px -20px rgb(60 52 30 / 0.28);
+  /* Warna identitas subtes (kategori, bukan status). */
+  --twk: #0d8a55;
+  --twk-soft: #e3f5ec;
+  --twk-ink: #0b6b43;
+  --tiu: #2450e6;
+  --tiu-soft: #e6edff;
+  --tiu-ink: #1a3bb3;
+  --tkp: #e08a00;
+  --tkp-soft: #fff2d9;
+  --tkp-ink: #8a5500;
+
+  --shadow-card: 0 0 0 1px var(--line), 0 1px 2px rgb(11 21 51 / 0.04);
+  --shadow-raise: 0 0 0 1px var(--line), 0 24px 48px -28px rgb(11 21 51 / 0.3);
   --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-spring: cubic-bezier(0.32, 0.72, 0, 1);
 }
 
 @theme inline {
@@ -40,6 +59,21 @@
   --color-accent: var(--accent);
   --color-accent-hover: var(--accent-hover);
   --color-accent-soft: var(--accent-soft);
+  --color-surface-3: var(--surface-3);
+  --color-ink-2: var(--ink-2);
+  --color-navy-2: var(--navy-2);
+  --color-success-fill: var(--success-fill);
+  --color-danger-fill: var(--danger-fill);
+  --color-warn-fill: var(--warn-fill);
+  --color-twk: var(--twk);
+  --color-twk-soft: var(--twk-soft);
+  --color-twk-ink: var(--twk-ink);
+  --color-tiu: var(--tiu);
+  --color-tiu-soft: var(--tiu-soft);
+  --color-tiu-ink: var(--tiu-ink);
+  --color-tkp: var(--tkp);
+  --color-tkp-soft: var(--tkp-soft);
+  --color-tkp-ink: var(--tkp-ink);
   --color-success: var(--success);
   --color-success-soft: var(--success-soft);
   --color-danger: var(--danger);
@@ -48,15 +82,16 @@
   --color-warn-soft: var(--warn-soft);
   --shadow-card: var(--shadow-card);
   --shadow-raise: var(--shadow-raise);
+  --ease-spring: var(--ease-spring);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-instrument-serif);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), system-ui, sans-serif;
-  font-feature-settings: "ss01", "cv11";
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -76,12 +111,33 @@ p, li { text-wrap: pretty; }
 /* Umpan balik tekan: halus, bisa diinterupsi. */
 :where(button, a[data-press]) {
   transition-property: scale, background-color, border-color, color, box-shadow, opacity;
-  transition-duration: 160ms;
-  transition-timing-function: var(--ease-out);
+  transition-duration: 240ms;
+  transition-timing-function: var(--ease-spring);
 }
 :where(button:not(:disabled), a[data-press]):active { scale: 0.97; }
 
-::selection { background: var(--accent-soft); color: var(--accent); }
+/* Ikon garis tipis: lucide default (stroke 2) dibuat 1.5 agar lebih presisi. */
+.lucide[stroke-width="2"] { stroke-width: 1.5; }
+
+html { scroll-behavior: smooth; }
+
+::selection { background: var(--accent-soft); color: var(--foreground); }
+
+/* Kata aksen di judul. */
+.aksen, h1 em, h2 em {
+  font-family: var(--font-instrument-serif), Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+@keyframes denyut { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+.denyut { animation: denyut 1s ease-in-out infinite; }
+
+/* Jilid spiral: garis putus vertikal di tepi kartu. */
+.jilid {
+  background: repeating-linear-gradient(to bottom, transparent 0 14px, currentColor 14px 20px);
+}
 
 /* Elemen yang dianimasikan GSAP saat masuk: tetap terlihat bila JS mati. */
 @media (prefers-reduced-motion: reduce) {

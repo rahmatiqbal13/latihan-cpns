@@ -40,10 +40,11 @@ export function PengaturanView() {
   const baru = laporan.filter((r) => r.status === "baru");
 
   return (
-    <div className="space-y-5">
+    <div className="mx-auto max-w-3xl space-y-5">
       <H1>Pengaturan</H1>
 
       {/* Di-key dengan updated_at: bila pengaturan berubah dari perangkat lain, form ikut diperbarui. */}
+      <FormProfil key={`p${db.settings.updated_at ?? "awal"}`} settings={db.settings} />
       <FormAmbang key={db.settings.updated_at ?? "awal"} settings={db.settings} />
 
       {tersinkron && <KartuSinkron />}
@@ -115,7 +116,7 @@ export function PengaturanView() {
               <input
                 value={ketik}
                 onChange={(e) => setKetik(e.target.value)}
-                className="mt-1 block min-h-11 w-40 rounded-xl border border-line-strong bg-background px-3"
+                className="mt-1 block min-h-11 w-40 rounded-xl bg-surface-3 px-3 shadow-[inset_0_0_0_1px_var(--line)]"
               />
             </label>
             <div className="flex gap-2">
@@ -146,6 +147,76 @@ export function PengaturanView() {
         )}
       </Card>
     </div>
+  );
+}
+
+const INPUT = "min-h-11 w-full rounded-xl bg-surface-3 px-3 shadow-[inset_0_0_0_1px_var(--line)]";
+
+/** Profil peserta: sapaan, target formasi, tanggal ujian (hitung mundur), target hari belajar per minggu. */
+function FormProfil({ settings }: { settings: Settings }) {
+  const [form, setForm] = useState({
+    nama_peserta: settings.nama_peserta,
+    target_formasi: settings.target_formasi,
+    tanggal_ujian: settings.tanggal_ujian,
+    target_hari_minggu: settings.target_hari_minggu,
+  });
+  const [tersimpan, setTersimpan] = useState(false);
+  const ubah = <K extends keyof typeof form>(k: K, v: (typeof form)[K]) => {
+    setForm({ ...form, [k]: v });
+    setTersimpan(false);
+  };
+  const valid = form.target_hari_minggu >= 1 && form.target_hari_minggu <= 7;
+  return (
+    <Card>
+      <H2>Profil &amp; target</H2>
+      <p className="mb-3 text-sm text-muted">Dipakai untuk sapaan, hitung mundur ujian, dan target mingguan di Beranda.</p>
+      <form
+        className="space-y-3"
+        onSubmit={(e) => {
+          e.preventDefault();
+          if (!valid) return;
+          store.saveSettings({ ...settings, ...form, nama_peserta: form.nama_peserta.trim(), target_formasi: form.target_formasi.trim() });
+          setTersimpan(true);
+        }}
+      >
+        <div className="grid gap-3 sm:grid-cols-2">
+          <label className="text-sm">
+            <span className="mb-1 block font-medium">Nama panggilan</span>
+            <input value={form.nama_peserta} maxLength={40} onChange={(e) => ubah("nama_peserta", e.target.value)} className={INPUT} placeholder="mis. Rahmat" />
+          </label>
+          <label className="text-sm">
+            <span className="mb-1 block font-medium">Target formasi</span>
+            <input value={form.target_formasi} maxLength={80} onChange={(e) => ubah("target_formasi", e.target.value)} className={INPUT} placeholder="mis. Analis Kebijakan Ahli Pertama" />
+          </label>
+          <label className="text-sm">
+            <span className="mb-1 block font-medium">Tanggal ujian SKD</span>
+            <input type="date" value={form.tanggal_ujian} onChange={(e) => ubah("tanggal_ujian", e.target.value)} className={`${INPUT} tabular`} />
+          </label>
+          <label className="text-sm">
+            <span className="mb-1 block font-medium">Target hari belajar per minggu</span>
+            <input
+              type="number"
+              inputMode="numeric"
+              min={1}
+              max={7}
+              value={form.target_hari_minggu}
+              onChange={(e) => ubah("target_hari_minggu", Number(e.target.value))}
+              className={`${INPUT} tabular`}
+            />
+          </label>
+        </div>
+        <div className="flex flex-wrap items-center gap-3">
+          <button type="submit" disabled={!valid} className="min-h-11 rounded-full bg-accent px-5 font-bold text-white hover:bg-accent-hover disabled:opacity-40">
+            Simpan profil
+          </button>
+          {tersimpan && (
+            <span className="inline-flex items-center gap-1 text-sm text-success">
+              <Check size={15} aria-hidden /> Tersimpan
+            </span>
+          )}
+        </div>
+      </form>
+    </Card>
   );
 }
 
@@ -196,7 +267,7 @@ function FormAmbang({ settings }: { settings: Settings }) {
                   max={maks}
                   value={form[k]}
                   onChange={(e) => ubah(k, e.target.value)}
-                  className="min-h-11 w-full rounded-xl border border-line-strong bg-background px-3 tabular"
+                  className="min-h-11 w-full rounded-xl bg-surface-3 px-3 shadow-[inset_0_0_0_1px_var(--line)] tabular"
                 />
               </label>
             ))}
@@ -209,17 +280,17 @@ function FormAmbang({ settings }: { settings: Settings }) {
               min={1}
               value={form.ambang_hari_belajar_menit}
               onChange={(e) => ubah("ambang_hari_belajar_menit", e.target.value)}
-              className="min-h-11 w-32 rounded-xl border border-line-strong bg-background px-3 tabular"
+              className="min-h-11 w-32 rounded-xl bg-surface-3 px-3 shadow-[inset_0_0_0_1px_var(--line)] tabular"
             />
           </label>
           <div className="flex flex-wrap items-center gap-3">
-            <button type="submit" disabled={!valid} className="min-h-11 rounded-lg bg-accent px-4 font-medium text-white disabled:opacity-40">
+            <button type="submit" disabled={!valid} className="min-h-11 rounded-full bg-accent px-5 font-bold text-white hover:bg-accent-hover disabled:opacity-40">
               Simpan
             </button>
             <button
               type="button"
               onClick={() => {
-                setForm(DEFAULT_SETTINGS);
+                setForm({ ...DEFAULT_SETTINGS, nama_peserta: form.nama_peserta, target_formasi: form.target_formasi, tanggal_ujian: form.tanggal_ujian, target_hari_minggu: form.target_hari_minggu });
                 setTersimpan(false);
               }}
               className="text-sm text-muted underline"

@@ -2,15 +2,16 @@
 // Animasi masuk & transisi kecil berbasis GSAP. Semua dihormati prefers-reduced-motion.
 import { useRef } from "react";
 import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 
-gsap.registerPlugin(useGSAP);
+gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 const EASE = "power3.out";
 
 /**
  * Anak bertanda [data-reveal] muncul berurutan (stagger) saat komponen dipasang.
- * Hanya transform + opacity; tanpa scroll-jacking.
+ * Dipicu ScrollTrigger saat elemen masuk layar; tanpa scroll-jacking.
  */
 export function Reveal({
   children,
@@ -29,13 +30,22 @@ export function Reveal({
       if (!targets?.length) return;
       const mm = gsap.matchMedia();
       mm.add("(prefers-reduced-motion: no-preference)", () => {
-        gsap.from(targets, {
-          y: 14,
-          autoAlpha: 0,
-          duration: 0.55,
-          ease: EASE,
-          stagger: 0.07,
-          clearProps: "transform,opacity,visibility",
+        // Masuk saat terlihat: naik pelan + blur memudar, dikumpulkan per batch agar stagger rapi.
+        const els = Array.from(targets) as HTMLElement[];
+        gsap.set(els, { y: 28, autoAlpha: 0, filter: "blur(8px)" });
+        ScrollTrigger.batch(els, {
+          start: "top 94%",
+          once: true,
+          onEnter: (batch) =>
+            gsap.to(batch, {
+              y: 0,
+              autoAlpha: 1,
+              filter: "blur(0px)",
+              duration: 0.9,
+              ease: "expo.out",
+              stagger: 0.08,
+              clearProps: "transform,filter,opacity,visibility",
+            }),
         });
       });
       return () => mm.revert();

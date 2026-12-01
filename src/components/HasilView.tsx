@@ -12,8 +12,9 @@ import { isTryout, opsiTampil, skorAttempt, soalDariJawaban } from "@/lib/sesi";
 import { store, useDb } from "@/lib/store";
 import { formatMenitDetik } from "@/lib/stopwatch";
 import type { Attempt, AttemptAnswer, PenyebabSalah, PenyebabUmum } from "@/lib/types";
-import { MulaiDrill, UlangiSalah } from "./mulai";
+import { MulaiDrill, MulaiPaket, UlangiSalah } from "./mulai";
 import { DaftarOpsi, LaporkanSoal, Pembahasan, PilihPenyebab, TeksSoal } from "./soal";
+import { RaporSkor } from "./rapor";
 import { BtnLink, Card, H1, H2, persen } from "./ui";
 
 export function HasilView() {
@@ -181,7 +182,7 @@ export function TindakanPenyebab({ penyebab, answers }: { penyebab: PenyebabSala
       {(p === "pengecoh" || p === "tertukar") && (
         <ul className="space-y-2">
           {models.map((m) => (
-            <li key={m} className="rounded-xl border border-line-strong bg-background p-3">
+            <li key={m} className="rounded-2xl bg-surface-3 p-3 shadow-[inset_0_0_0_1px_var(--line)]">
               <p className="mb-1 text-sm font-semibold">{namaModel(m)}: jebakan umum</p>
               <ul className="list-disc pl-5 text-sm">
                 {MODEL_BY_ID.get(m)?.jebakan_umum.map((j) => <li key={j}>{j}</li>)}
@@ -320,18 +321,15 @@ function HasilSimulasi({ attempt, answers }: { attempt: Attempt; answers: Attemp
   const [tab, setTab] = useState<(typeof TABS)[number]>("Skor");
   return (
     <div className="space-y-5">
-      <div>
-        <p className="text-sm text-muted">{attempt.judul}</p>
-        <H1>Hasil simulasi</H1>
-      </div>
-      <div role="tablist" className="grid grid-cols-3 rounded-xl border border-line-strong bg-surface p-1">
+      <HeroHasil attempt={attempt} answers={answers} />
+      <div role="tablist" className="grid grid-cols-3 rounded-[14px] bg-surface p-1 shadow-card">
         {TABS.map((t) => (
           <button
             key={t}
             role="tab"
             aria-selected={tab === t}
             onClick={() => setTab(t)}
-            className={`min-h-10 rounded-md text-sm font-medium ${tab === t ? "bg-accent text-white" : "text-muted hover:text-foreground"}`}
+            className={`min-h-10 rounded-[10px] text-sm font-semibold ${tab === t ? "bg-foreground text-white" : "text-ink-2 hover:text-foreground"}`}
           >
             {t}
           </button>
@@ -344,6 +342,77 @@ function HasilSimulasi({ attempt, answers }: { attempt: Attempt; answers: Attemp
   );
 }
 
+/** Hero hasil simulasi: vonis, skor besar, aksi, dan empat angka ringkas. */
+function HeroHasil({ attempt, answers }: { attempt: Attempt; answers: AttemptAnswer[] }) {
+  const { settings } = useDb();
+  const tryout = isTryout(attempt);
+  const skor = skorAttempt(answers, settings);
+  const ada = new Set(answers.map((a) => a.subtes));
+  const maks = tryout ? 550 : [...ada].reduce((n, x) => n + answers.filter((a) => a.subtes === x).length * 5, 0);
+  const kosong = answers.filter((a) => a.opsi_dipilih_id == null).length;
+  const benar = answers.filter((a) => a.benar).length;
+  const salah = answers.length - benar - kosong;
+  const pct = answers.length ? benar / answers.length : 0;
+  const durasi = formatMenitDetik(
+    (new Date(attempt.selesai_at ?? attempt.mulai_at).getTime() - new Date(attempt.mulai_at).getTime()) / 1000,
+  );
+  const baik = tryout ? skor.lulusSemua : pct >= 0.6;
+  const vonis = tryout
+    ? skor.lulusSemua
+      ? "Lolos semua ambang"
+      : "Belum lolos ambang"
+    : pct >= 0.8
+      ? "Sangat baik"
+      : pct >= 0.6
+        ? "Cukup · perlu penguatan"
+        : "Perlu latihan ulang";
+  const angka: [string, React.ReactNode, string][] = [
+    ["Benar", benar, "text-[#6ee7a8]"],
+    ["Salah", salah, "text-[#ff9a86]"],
+    ["Kosong", kosong, ""],
+    ["Waktu", <span key="w" className="font-mono text-[26px] font-semibold">{durasi}</span>, ""],
+  ];
+  return (
+    <section
+      data-reveal
+      className="grid gap-6 overflow-hidden rounded-[32px] bg-[linear-gradient(115deg,#0b1533_0%,#13296e_55%,#2450e6_100%)] px-5 py-7 text-white sm:px-10 sm:py-9 lg:grid-cols-2"
+    >
+      <div className="flex min-w-0 flex-col gap-3.5">
+        <span
+          className={`self-start rounded-full px-3 py-1.5 text-[12.5px] font-bold tracking-[0.04em] uppercase ${
+            baik ? "bg-[#6ee7a8]/[0.16] text-[#a7f3cc]" : "bg-[#ff9a86]/[0.18] text-[#ffb4a6]"
+          }`}
+        >
+          {vonis}
+        </span>
+        <p className="text-[15px] text-[#c9d4f5]">{attempt.judul}</p>
+        <p className="text-[76px] leading-[0.85] font-extrabold tracking-[-0.06em] tabular sm:text-[112px]">
+          {skor.total}
+          <span className="text-[26px] font-medium tracking-normal text-[#9fb0dc]"> / {maks}</span>
+        </p>
+        <div className="mt-2 flex flex-wrap gap-2.5">
+          {attempt.package_id && (
+            <MulaiPaket paketId={attempt.package_id} mode="simulasi" varian="inverse">
+              Ulangi paket
+            </MulaiPaket>
+          )}
+          <BtnLink href="/" variant="ghostInverse">
+            Ke beranda
+          </BtnLink>
+        </div>
+      </div>
+      <div className="grid grid-cols-2 content-center gap-2.5">
+        {angka.map(([l, v, c]) => (
+          <div key={l} className="rounded-[20px] bg-white/[0.08] p-4.5 shadow-[inset_0_0_0_1px_rgb(255_255_255/0.12)]">
+            <p className="text-[12.5px] text-[#9fb0dc]">{l}</p>
+            <p className={`mt-1 text-[36px] font-extrabold tracking-[-0.04em] tabular ${c}`}>{v}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function TabSkor({ attempt, answers }: { attempt: Attempt; answers: AttemptAnswer[] }) {
   const { settings } = useDb();
   // Dihitung ulang dengan ambang batas terbaru (§4.6).
@@ -351,49 +420,45 @@ function TabSkor({ attempt, answers }: { attempt: Attempt; answers: AttemptAnswe
   const ada = new Set(answers.map((a) => a.subtes));
   const tryout = isTryout(attempt);
   const per = s.per.filter((p) => ada.has(p.subtes));
+  const maksPer = tryout
+    ? undefined
+    : Object.fromEntries(per.map((p) => [p.subtes, answers.filter((a) => a.subtes === p.subtes).length * 5]));
+  const durasi = formatMenitDetik(
+    (new Date(attempt.selesai_at ?? attempt.mulai_at).getTime() - new Date(attempt.mulai_at).getTime()) / 1000,
+  );
+  const dijawab = answers.filter((a) => a.opsi_dipilih_id != null).length;
   return (
-    <div className="space-y-4">
-      <div className="grid gap-3 sm:grid-cols-3">
-        {per.map((p) => (
-          <Card key={p.subtes}>
-            <p className="text-sm font-semibold text-muted">{p.subtes}</p>
-            <p className="text-[28px] font-bold leading-tight tabular">
-              {p.skor}
-              <span className="text-base font-normal text-muted">/{tryout ? p.maks : answers.filter((a) => a.subtes === p.subtes).length * 5}</span>
-            </p>
+    <Card className="md:!p-7">
+      <RaporSkor
+        per={per}
+        ambangAktif={tryout}
+        maksPer={maksPer}
+        tanpaTotal
+        judul={tryout ? "Skor SKD" : "Skor latihan simulasi (tanpa ambang batas)"}
+        keterangan={
+          <dl className="grid grid-cols-2 gap-4 border-t border-line pt-4 sm:grid-cols-3">
+            <div>
+              <dt>Waktu pengerjaan</dt>
+              <dd className="mt-0.5 font-mono text-base font-semibold text-foreground tabular">{durasi}</dd>
+            </div>
+            <div>
+              <dt>Soal dijawab</dt>
+              <dd className="mt-0.5 font-mono text-base font-semibold text-foreground tabular">
+                {dijawab}/{answers.length}
+              </dd>
+            </div>
             {tryout && (
-              <>
-                <p className="text-sm text-muted tabular">Ambang batas {p.ambang}</p>
-                <p className={`mt-1 inline-flex items-center gap-1 text-sm font-semibold ${p.lulus ? "text-success" : "text-danger"}`}>
-                  {p.lulus ? <Check size={15} aria-hidden /> : <X size={15} aria-hidden />}
-                  {p.lulus ? "Lulus" : "Tidak lulus"} ({p.selisih >= 0 ? `+${p.selisih} di atas` : `${p.selisih} di bawah`} ambang)
-                </p>
-              </>
+              <div>
+                <dt>Ambang batas</dt>
+                <dd className="mt-0.5 font-mono text-base font-semibold text-foreground tabular">
+                  {per.map((p) => p.ambang).join(" · ")}
+                </dd>
+              </div>
             )}
-          </Card>
-        ))}
-      </div>
-      <Card>
-        <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <p className="font-semibold">Total</p>
-          <p className="text-2xl font-bold tabular">{per.reduce((n, p) => n + p.skor, 0)}</p>
-        </div>
-        {tryout && (
-          <p className={`mt-1 text-sm font-medium ${s.lulusSemua ? "text-success" : "text-danger"}`}>
-            {s.lulusSemua ? "Ketiga subtes di atas ambang batas." : "Belum semua subtes mencapai ambang batas."}
-          </p>
-        )}
-        <p className="mt-2 text-sm text-muted tabular">
-          Dikerjakan dalam{" "}
-          {formatMenitDetik(
-            (new Date(attempt.selesai_at ?? attempt.mulai_at).getTime() - new Date(attempt.mulai_at).getTime()) /
-              1000,
-          )}
-          {" · "}
-          {answers.filter((a) => a.opsi_dipilih_id != null).length}/{answers.length} soal dijawab
-        </p>
-      </Card>
-    </div>
+          </dl>
+        }
+      />
+    </Card>
   );
 }
 
